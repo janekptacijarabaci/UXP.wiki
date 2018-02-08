@@ -140,6 +140,7 @@
 * https://github.com/MoonchildProductions/moebius/pull/231
 * https://github.com/MoonchildProductions/moebius/pull/211
 * https://github.com/MoonchildProductions/moebius/pull/243
+* https://bugzilla.mozilla.org/show_bug.cgi?id=1386683
 
 ---
 
