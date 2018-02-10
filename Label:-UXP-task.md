@@ -26,8 +26,8 @@
 * https://github.com/MoonchildProductions/moebius/pull/50 (DevTools)
 * https://github.com/MoonchildProductions/moebius/pull/54 (DevTools)
 * https://github.com/MoonchildProductions/moebius/pull/55 (DevTools; + fix typo: `gcli.` vs. `l10n.`)
-  * ~~\+https://github.com/MoonchildProductions/moebius/commit/dbfcdcda8a4fa44d066469543743f6371801664a~~
-  * ~~\+https://github.com/MoonchildProductions/UXP/commit/56bd82c6fce2bce285baeec700a1eb3ecee2c7c6~~
+  * ~~\+ https://github.com/MoonchildProductions/moebius/commit/dbfcdcda8a4fa44d066469543743f6371801664a~~
+  * ~~\+ https://github.com/MoonchildProductions/UXP/commit/56bd82c6fce2bce285baeec700a1eb3ecee2c7c6~~
 * https://github.com/MoonchildProductions/moebius/pull/57 (Application/Toolkit)
 * https://github.com/MoonchildProductions/moebius/pull/58 (DevTools)
 * https://github.com/MoonchildProductions/moebius/pull/63 (DevTools)
@@ -143,6 +143,7 @@
 * https://github.com/MoonchildProductions/moebius/pull/211
 * https://github.com/MoonchildProductions/moebius/pull/243
 * https://bugzilla.mozilla.org/show_bug.cgi?id=1386683
+
 ---
 
 ## 4) Old UXP-task
