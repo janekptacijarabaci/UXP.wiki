@@ -7,8 +7,11 @@
 * https://github.com/MoonchildProductions/Pale-Moon/pull/1203 (Toolkit)
   * https://bugzilla.mozilla.org/show_bug.cgi?id=1142224
 * ~~https://bugzilla.mozilla.org/show_bug.cgi?id=1323193 (DevTools)~~
+  * ~~https://github.com/MoonchildProductions/UXP/pull/5~~
 * ~~https://bugzilla.mozilla.org/show_bug.cgi?id=1323700 (DevTools)~~
+  * ~~https://github.com/MoonchildProductions/UXP/pull/6~~
 * ~~https://bugzilla.mozilla.org/show_bug.cgi?id=1310681 (DevTools)~~
+  * ~~https://github.com/MoonchildProductions/UXP/pull/7~~
 
 ## 1) Application/Toolkit, DevTools
 * https://github.com/MoonchildProductions/moebius/pull/30 (Application/Toolkit; + fix: tests)
@@ -24,6 +27,7 @@
 * https://github.com/MoonchildProductions/moebius/pull/54 (DevTools)
 * https://github.com/MoonchildProductions/moebius/pull/55 (DevTools; + fix typo: `gcli.` vs. `l10n.`)
   * ~~\+https://github.com/MoonchildProductions/moebius/commit/dbfcdcda8a4fa44d066469543743f6371801664a~~
+  * ~~\+https://github.com/MoonchildProductions/UXP/commit/56bd82c6fce2bce285baeec700a1eb3ecee2c7c6~~
 * https://github.com/MoonchildProductions/moebius/pull/57 (Application/Toolkit)
 * https://github.com/MoonchildProductions/moebius/pull/58 (DevTools)
 * https://github.com/MoonchildProductions/moebius/pull/63 (DevTools)
@@ -72,8 +76,6 @@
 * https://github.com/MoonchildProductions/moebius/pull/350 (DevTools)
 * https://github.com/MoonchildProductions/moebius/pull/352 (DevTools)
 * devtools_storage_refresh_1 (DevTools)
-* https://github.com/MoonchildProductions/Pale-Moon/commit/25752a3bc20c3b436d8c2fb85082b27540c3833f (Application/Toolkit)
-  * https://github.com/MoonchildProductions/Pale-Moon/pull/578
 * https://bugzilla.mozilla.org/show_bug.cgi?id=1420982 (DevTools)
 
 ## 2) WebExtensions
@@ -141,7 +143,6 @@
 * https://github.com/MoonchildProductions/moebius/pull/211
 * https://github.com/MoonchildProductions/moebius/pull/243
 * https://bugzilla.mozilla.org/show_bug.cgi?id=1386683
-
 ---
 
 ## 4) Old UXP-task
