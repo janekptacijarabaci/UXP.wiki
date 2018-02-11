@@ -14,16 +14,26 @@
   * ~~https://github.com/MoonchildProductions/UXP/pull/7~~
 
 ## 1) Installer bustage
-* https://github.com/MoonchildProductions/moebius/issues/98
-  * https://github.com/MoonchildProductions/moebius/commit/e1d8eea7a6f423c920324360eb54f61cb2cad363
-* https://github.com/MoonchildProductions/moebius/issues/104
-  * https://github.com/MoonchildProductions/moebius/commit/bdfbbe7916eaac5c52c79ccec93691312913e734
-* https://github.com/MoonchildProductions/moebius/issues/170
-  * https://github.com/MoonchildProductions/moebius/commit/a1685e0e934c4cb1d6db29a030f6067608943e29
-* https://github.com/MoonchildProductions/moebius/issues/271
-  * https://github.com/MoonchildProductions/moebius/commit/cdef1d75eabfe6927aa0f4e0c18869653c9f1955
-  * https://github.com/MoonchildProductions/moebius/commit/a3dbd8e5b1da0277e6bee31d5ff560cd6645539e
-  * https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5
+
+* https://github.com/janekptacijarabaci/UXP/tree/bustage_installer_1
+  * Are `Software\Mozilla\` and `Software\\Mozilla\\` correct?
+    * http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5CMozilla%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk
+    * http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5C%5C%5CMozilla%5C%5C%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk
+  * https://github.com/MoonchildProductions/moebius/issues/227
+  * https://github.com/MoonchildProductions/UXP/commit/3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981
+
+  * __or__
+
+  * https://github.com/MoonchildProductions/moebius/issues/98
+    * https://github.com/MoonchildProductions/moebius/commit/e1d8eea7a6f423c920324360eb54f61cb2cad363
+  * https://github.com/MoonchildProductions/moebius/issues/104
+    * https://github.com/MoonchildProductions/moebius/commit/bdfbbe7916eaac5c52c79ccec93691312913e734
+  * https://github.com/MoonchildProductions/moebius/issues/170
+    * https://github.com/MoonchildProductions/moebius/commit/a1685e0e934c4cb1d6db29a030f6067608943e29
+  * https://github.com/MoonchildProductions/moebius/issues/271
+    * https://github.com/MoonchildProductions/moebius/commit/cdef1d75eabfe6927aa0f4e0c18869653c9f1955
+    * https://github.com/MoonchildProductions/moebius/commit/a3dbd8e5b1da0277e6bee31d5ff560cd6645539e
+    * https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5
 
 ## 2) Application/Toolkit, DevTools
 * https://github.com/MoonchildProductions/moebius/pull/30 (Application/Toolkit; + fix: tests)
