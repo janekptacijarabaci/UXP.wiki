@@ -13,7 +13,19 @@
 * ~~https://bugzilla.mozilla.org/show_bug.cgi?id=1310681 (DevTools)~~
   * ~~https://github.com/MoonchildProductions/UXP/pull/7~~
 
-## 1) Application/Toolkit, DevTools
+## 1) Installer bustage
+* https://github.com/MoonchildProductions/moebius/issues/98
+  * https://github.com/MoonchildProductions/moebius/commit/e1d8eea7a6f423c920324360eb54f61cb2cad363
+* https://github.com/MoonchildProductions/moebius/issues/104
+  * https://github.com/MoonchildProductions/moebius/commit/bdfbbe7916eaac5c52c79ccec93691312913e734
+* https://github.com/MoonchildProductions/moebius/issues/170
+  * https://github.com/MoonchildProductions/moebius/commit/a1685e0e934c4cb1d6db29a030f6067608943e29
+* https://github.com/MoonchildProductions/moebius/issues/271
+  * https://github.com/MoonchildProductions/moebius/commit/cdef1d75eabfe6927aa0f4e0c18869653c9f1955
+  * https://github.com/MoonchildProductions/moebius/commit/a3dbd8e5b1da0277e6bee31d5ff560cd6645539e
+  * https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5
+
+## 2) Application/Toolkit, DevTools
 * https://github.com/MoonchildProductions/moebius/pull/30 (Application/Toolkit; + fix: tests)
 * https://github.com/MoonchildProductions/moebius/pull/37 (Application/Toolkit)
 * https://github.com/MoonchildProductions/moebius/pull/40 (Application/Toolkit)
@@ -78,14 +90,14 @@
 * devtools_storage_refresh_1 (DevTools)
 * https://bugzilla.mozilla.org/show_bug.cgi?id=1420982 (DevTools)
 
-## 2) WebExtensions
+## 3) WebExtensions
 * https://github.com/MoonchildProductions/moebius/pull/217
 * https://github.com/MoonchildProductions/moebius/pull/219
 * https://github.com/MoonchildProductions/moebius/pull/221
 * https://github.com/MoonchildProductions/moebius/pull/234
 * https://github.com/MoonchildProductions/moebius/pull/328
 
-## 3) The core
+## 4) The core
 * https://github.com/MoonchildProductions/moebius/pull/45
 * https://github.com/MoonchildProductions/moebius/pull/49
 * https://github.com/MoonchildProductions/moebius/pull/52
@@ -148,7 +160,7 @@
 
 ---
 
-## 4) Old UXP-task
+## 5) Old UXP-task
 * https://github.com/MoonchildProductions/Pale-Moon/pull/335
 * https://github.com/MoonchildProductions/Pale-Moon/pull/583
 * https://github.com/MoonchildProductions/Pale-Moon/pull/588
