@@ -92,6 +92,8 @@
 * https://github.com/MoonchildProductions/moebius/pull/53
 * https://github.com/MoonchildProductions/moebius/pull/56
 * https://github.com/MoonchildProductions/moebius/pull/62
+  * \+ https://bugzilla.mozilla.org/show_bug.cgi?id=1420060
+    * https://github.com/MoonchildProductions/UXP/issues/15#issuecomment-364631782
 * https://github.com/MoonchildProductions/moebius/pull/71
 * https://github.com/MoonchildProductions/moebius/pull/73
 * https://github.com/MoonchildProductions/moebius/pull/76
