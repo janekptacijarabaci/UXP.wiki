@@ -109,7 +109,7 @@
 * devtools_storage_refresh_1 (DevTools: Storage - refresh)
   * [Bug 1305103](https://bugzilla.mozilla.org/show_bug.cgi?id=1305103)
 * [Bug 1420982](https://bugzilla.mozilla.org/show_bug.cgi?id=1420982) (DevTools: Network - `Copy as cURL`)
-* [UXP#inspector.properties#L69](https://github.com/MoonchildProductions/UXP/blob/Checkpoint_1/devtools/client/locales/en-US/inspector.properties#L69) (DevTools: typo)
+* [UXP#inspector.properties#L69](https://github.com/MoonchildProductions/UXP/blob/Checkpoint_1/devtools/client/locales/en-US/inspector.properties#L69) (DevTools: typo - in a comment)
 
 ## 3) WebExtensions
 * [moebius#217](https://github.com/MoonchildProductions/moebius/pull/217) (`runtime.onMessageExternal/onConnectExternal`)
