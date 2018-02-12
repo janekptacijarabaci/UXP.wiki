@@ -39,69 +39,70 @@
   * [moebius@commit#2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5](https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5)
 
 ## 2) Application/Toolkit, DevTools
-* https://github.com/MoonchildProductions/moebius/pull/30 (Application/Toolkit: ForgetAboutSite; + fix: tests)
-* https://github.com/MoonchildProductions/moebius/pull/37 (Application/Toolkit: ForgetAboutSite)
-* https://github.com/MoonchildProductions/moebius/pull/40 (Application/Toolkit: Build - the updater)
-  * https://github.com/MoonchildProductions/Pale-Moon/commit/61ce72d7ad1702a784960680e1f4bff16db53a04
-* https://github.com/MoonchildProductions/moebius/pull/41 (Application/Toolkit: Places - bookmarks)
-* https://github.com/MoonchildProductions/moebius/pull/42 (Application/Toolkit: about:license)
-* https://github.com/MoonchildProductions/moebius/pull/43 (DevTools: Network - "Copy as cURL")
-* https://github.com/MoonchildProductions/moebius/pull/46 (Application/Toolkit: Notifications - Desktop Notifications)
-* https://github.com/MoonchildProductions/moebius/pull/47 (Application/Toolkit: Crypto Services (utils) - SHA224-512)
-* https://github.com/MoonchildProductions/moebius/pull/50 (DevTools: Scratchpad - "Reload and Run")
-* https://github.com/MoonchildProductions/moebius/pull/54 (DevTools: Inspector - tooltip get element width/height)
-* https://github.com/MoonchildProductions/moebius/pull/55 (DevTools: gcli commands - cookie; + fix typo: `gcli.` vs. `l10n.`)
-  * ~~\+ https://github.com/MoonchildProductions/moebius/commit/dbfcdcda8a4fa44d066469543743f6371801664a~~
-  * ~~\+ https://github.com/MoonchildProductions/UXP/commit/56bd82c6fce2bce285baeec700a1eb3ecee2c7c6~~
-* https://github.com/MoonchildProductions/moebius/pull/57 (Application/Toolkit: about:support - Copy text to clipboard)
-* https://github.com/MoonchildProductions/moebius/pull/58 (DevTools: The cmd line - "-help")
-* https://github.com/MoonchildProductions/moebius/pull/63 (DevTools: Network - proxy - remoteAddress)
-* https://github.com/MoonchildProductions/moebius/pull/64 (Application/Toolkit: about:support - style clean up)
-* https://github.com/MoonchildProductions/moebius/pull/65 (Application/Toolkit: about:... - throws an errors)
-* https://github.com/MoonchildProductions/moebius/pull/68 (Application/Toolkit: Places - bookmarks - HTML export)
-* https://github.com/MoonchildProductions/moebius/pull/69 (Application/Toolkit: Places - bookmarks - 0x80070057)
-* https://github.com/MoonchildProductions/moebius/pull/70 (Application/Toolkit: Places - livemarks - 0x80070057)
-* https://github.com/MoonchildProductions/moebius/pull/72 (tests: Marionette's DateTimeValue)
-* ~~https://github.com/MoonchildProductions/moebius/pull/74 (DevTools: CSS - css-color-4 - fix typo)~~
-* https://github.com/MoonchildProductions/moebius/pull/93 (DevTools: Network - transferred size, DOMContentLoaded and load)
-* https://github.com/MoonchildProductions/moebius/pull/95 (DevTools: Inspector - data URL source links)
-* https://github.com/MoonchildProductions/moebius/pull/108 (Application/Toolkit: about:preferences#general homepage)
-* https://github.com/MoonchildProductions/moebius/pull/111 (Application/Toolkit: Places - bookmarks - the context menu)
-* https://github.com/MoonchildProductions/moebius/pull/112 (DevTools: Browser Console - restore sessions)
-* https://github.com/MoonchildProductions/moebius/pull/113 (DevTools: Network - security)
-* https://github.com/MoonchildProductions/moebius/pull/116 (DevTools: Network - the secureConnectionStart/the PerformanceTiming)
-* https://github.com/MoonchildProductions/moebius/pull/117 (Application/Toolkit: Login Manager Prompter - auth)
-* https://github.com/MoonchildProductions/moebius/pull/118 (DevTools: Network - security)
-* https://github.com/MoonchildProductions/moebius/pull/124 (DevTools: Style editor - StyleSheetsActor)
-* https://github.com/MoonchildProductions/moebius/pull/126 (typo: In a comment)
-* https://github.com/MoonchildProductions/moebius/pull/127 (DevTools: Network - security)
-* https://github.com/MoonchildProductions/moebius/pull/144 (Application/Toolkit: The cmd line - "-migration -p")
-* https://github.com/MoonchildProductions/moebius/pull/154 (Application/Toolkit: Notifications - user settings)
-* https://github.com/MoonchildProductions/moebius/pull/162 (DevTools: Throws an error - "String contains an invalid character"))
-* https://github.com/MoonchildProductions/moebius/pull/166 (DevTools: gcli commands - screenshot - the vertical mode)
-* https://github.com/MoonchildProductions/moebius/pull/167 (DevTools: Network - "Copy as cURL")
-* https://github.com/MoonchildProductions/moebius/pull/184 (Application/Toolkit: The profile - resetting)
-  * https://bugzilla.mozilla.org/show_bug.cgi?id=1122124
-* https://github.com/MoonchildProductions/moebius/pull/205 (Application/Toolkit: The profile - resetting)
-* https://github.com/MoonchildProductions/moebius/pull/209 (typo: Throws an error - CloudSync is not defined)
-* https://github.com/MoonchildProductions/moebius/pull/228 (Application/Toolkit: 227 - above - Installer bustage)
-* https://github.com/MoonchildProductions/moebius/pull/250 (DevTools: The cmd line - "-jsdebugger" - fix typo)
-* https://github.com/MoonchildProductions/moebius/pull/255 (Application/Toolkit: Style clean up)
-* https://github.com/MoonchildProductions/moebius/pull/256 (DevTools: The cmd line - "-help")
-* https://github.com/MoonchildProductions/moebius/pull/257 (DevTool: The cmd line - "-browserconsole")
-* https://github.com/MoonchildProductions/moebius/pull/290 (DevTools: Scratchpad - source-editor commands controller)
-* https://github.com/MoonchildProductions/moebius/pull/302 (DevTools: Actors - tab - NS_BINDING_ABORTED)
-* https://github.com/MoonchildProductions/moebius/pull/304 (Application/Toolkit: ReaderMode - don't try to use "doc" reference)
-* https://github.com/MoonchildProductions/moebius/pull/323 (DevTools: Network - raw headers - the Status Line)
-* https://github.com/MoonchildProductions/moebius/pull/337 (DevTools: Storage - remove all session cookies)
-* https://github.com/MoonchildProductions/moebius/pull/339 (DevTools: Storage - add cookies, local and session storage)
-* https://github.com/MoonchildProductions/moebius/pull/342 (DevTools: Storage - not sorted correctly)
-* https://github.com/MoonchildProductions/moebius/pull/346 (DevTools: Storage - trim port from hosts)
-* https://github.com/MoonchildProductions/moebius/pull/348 (DevTools: gcli commands - "help cmd" and "cmd refresh")
-* https://github.com/MoonchildProductions/moebius/pull/350 (DevTools: Storage - don't display storage-sidebar)
-* https://github.com/MoonchildProductions/moebius/pull/352 (DevTools: Network - "Open in New Tab")
+* [moebius#30](https://github.com/MoonchildProductions/moebius/pull/30) (Application/Toolkit: ForgetAboutSite; + fix: tests)
+* [moebius#37](https://github.com/MoonchildProductions/moebius/pull/37) (Application/Toolkit: ForgetAboutSite)
+* [moebius#40](https://github.com/MoonchildProductions/moebius/pull/40) (Application/Toolkit: Build - the updater)
+  * [Pale-Moon@commit#61ce72d7ad1702a784960680e1f4bff16db53a04](https://github.com/MoonchildProductions/Pale-Moon/commit/61ce72d7ad1702a784960680e1f4bff16db53a04)
+* [moebius#41](https://github.com/MoonchildProductions/moebius/pull/41) (Application/Toolkit: Places - bookmarks)
+* [moebius#42](https://github.com/MoonchildProductions/moebius/pull/42) (Application/Toolkit: about:license)
+* [moebius#43](https://github.com/MoonchildProductions/moebius/pull/43) (DevTools: Network - "Copy as cURL")
+* [moebius#46](https://github.com/MoonchildProductions/moebius/pull/46) (Application/Toolkit: Notifications - Desktop Notifications)
+* [moebius#47](https://github.com/MoonchildProductions/moebius/pull/47) (Application/Toolkit: Crypto Services (utils) - SHA224-512)
+* [moebius#50](https://github.com/MoonchildProductions/moebius/pull/50) (DevTools: Scratchpad - "Reload and Run")
+* [moebius#54](https://github.com/MoonchildProductions/moebius/pull/54) (DevTools: Inspector - tooltip get element width/height)
+* [moebius#55](https://github.com/MoonchildProductions/moebius/pull/55) (DevTools: gcli commands - cookie; + fix typo: `gcli.` vs. `l10n.`)
+  * ~~\+ [moebius@commit#dbfcdcda8a4fa44d066469543743f6371801664a](https://github.com/MoonchildProductions/moebius/commit/dbfcdcda8a4fa44d066469543743f6371801664a)~~
+  * ~~\+ [UXP@commit#56bd82c6fce2bce285baeec700a1eb3ecee2c7c6](https://github.com/MoonchildProductions/UXP/commit/56bd82c6fce2bce285baeec700a1eb3ecee2c7c6)~~
+* [moebius#57](https://github.com/MoonchildProductions/moebius/pull/57) (Application/Toolkit: about:support - Copy text to clipboard)
+* [moebius#58](https://github.com/MoonchildProductions/moebius/pull/58) (DevTools: The cmd line - "-help")
+* [moebius#63](https://github.com/MoonchildProductions/moebius/pull/63) (DevTools: Network - proxy - remoteAddress)
+* [moebius#64](https://github.com/MoonchildProductions/moebius/pull/64) (Application/Toolkit: about:support - style clean up)
+* [moebius#65](https://github.com/MoonchildProductions/moebius/pull/65) (Application/Toolkit: about:... - throws an errors)
+* [moebius#68](https://github.com/MoonchildProductions/moebius/pull/68) (Application/Toolkit: Places - bookmarks - HTML export)
+* [moebius#69](https://github.com/MoonchildProductions/moebius/pull/69) (Application/Toolkit: Places - bookmarks - 0x80070057)
+* [moebius#70](https://github.com/MoonchildProductions/moebius/pull/70) (Application/Toolkit: Places - livemarks - 0x80070057)
+* [moebius#72](https://github.com/MoonchildProductions/moebius/pull/72) (tests: Marionette's DateTimeValue)
+* ~~[moebius#74](https://github.com/MoonchildProductions/moebius/pull/74) (DevTools: CSS - css-color-4 - fix typo)~~
+* [moebius#93](https://github.com/MoonchildProductions/moebius/pull/93) (DevTools: Network - transferred size, DOMContentLoaded and load)
+* [moebius#95](https://github.com/MoonchildProductions/moebius/pull/95) (DevTools: Inspector - data URL source links)
+* [moebius#108](https://github.com/MoonchildProductions/moebius/pull/108) (Application/Toolkit: about:preferences#general homepage)
+* [moebius#111](https://github.com/MoonchildProductions/moebius/pull/111) (Application/Toolkit: Places - bookmarks - the context menu)
+* [moebius#112](https://github.com/MoonchildProductions/moebius/pull/112) (DevTools: Browser Console - restore sessions)
+* [moebius#113](https://github.com/MoonchildProductions/moebius/pull/113) (DevTools: Network - security)
+* [moebius#116](https://github.com/MoonchildProductions/moebius/pull/116) (DevTools: Network - the secureConnectionStart/the PerformanceTiming)
+* [moebius#117](https://github.com/MoonchildProductions/moebius/pull/117) (Application/Toolkit: Login Manager Prompter - auth)
+* [moebius#118](https://github.com/MoonchildProductions/moebius/pull/118) (DevTools: Network - security)
+* [moebius#124](https://github.com/MoonchildProductions/moebius/pull/124) (DevTools: Style editor - StyleSheetsActor)
+* [moebius#126](https://github.com/MoonchildProductions/moebius/pull/126) (typo: In a comment)
+* [moebius#127](https://github.com/MoonchildProductions/moebius/pull/127) (DevTools: Network - security)
+* [moebius#144](https://github.com/MoonchildProductions/moebius/pull/144) (Application/Toolkit: The cmd line - "-migration -p")
+* [moebius#154](https://github.com/MoonchildProductions/moebius/pull/154) (Application/Toolkit: Notifications - user settings)
+* [moebius#162](https://github.com/MoonchildProductions/moebius/pull/162) (DevTools: Throws an error - "String contains an invalid character"))
+* [moebius#166](https://github.com/MoonchildProductions/moebius/pull/166) (DevTools: gcli commands - screenshot - the vertical mode)
+* [moebius#167](https://github.com/MoonchildProductions/moebius/pull/167) (DevTools: Network - "Copy as cURL")
+* [moebius#184](https://github.com/MoonchildProductions/moebius/pull/184) (Application/Toolkit: The profile - resetting)
+  * [Bug 1122124](https://bugzilla.mozilla.org/show_bug.cgi?id=1122124)
+* [moebius#205](https://github.com/MoonchildProductions/moebius/pull/205) (Application/Toolkit: The profile - resetting)
+* [moebius#209](https://github.com/MoonchildProductions/moebius/pull/209) (typo: Throws an error - CloudSync is not defined)
+* [moebius#228](https://github.com/MoonchildProductions/moebius/pull/228) (Application/Toolkit: 227 - above - Installer bustage)
+* [moebius#250](https://github.com/MoonchildProductions/moebius/pull/250) (DevTools: The cmd line - "-jsdebugger" - fix typo)
+* [moebius#255](https://github.com/MoonchildProductions/moebius/pull/255) (Application/Toolkit: Style clean up)
+* [moebius#256](https://github.com/MoonchildProductions/moebius/pull/256) (DevTools: The cmd line - "-help")
+* [moebius#257](https://github.com/MoonchildProductions/moebius/pull/257) (DevTool: The cmd line - "-browserconsole")
+* [moebius#290](https://github.com/MoonchildProductions/moebius/pull/290) (DevTools: Scratchpad - source-editor commands controller)
+* [moebius#302](https://github.com/MoonchildProductions/moebius/pull/302) (DevTools: Actors - tab - NS_BINDING_ABORTED)
+* [moebius#304](https://github.com/MoonchildProductions/moebius/pull/304) (Application/Toolkit: ReaderMode - don't try to use "doc" reference)
+* [moebius#323](https://github.com/MoonchildProductions/moebius/pull/323) (DevTools: Network - raw headers - the Status Line)
+* [moebius#337](https://github.com/MoonchildProductions/moebius/pull/337) (DevTools: Storage - remove all session cookies)
+* [moebius#339](https://github.com/MoonchildProductions/moebius/pull/339) (DevTools: Storage - add cookies, local and session storage)
+* [moebius#342](https://github.com/MoonchildProductions/moebius/pull/342) (DevTools: Storage - not sorted correctly)
+* [moebius#346](https://github.com/MoonchildProductions/moebius/pull/346) (DevTools: Storage - trim port from hosts)
+* [moebius#348](https://github.com/MoonchildProductions/moebius/pull/348) (DevTools: gcli commands - "help cmd" and "cmd refresh")
+* [moebius#350](https://github.com/MoonchildProductions/moebius/pull/350) (DevTools: Storage - don't display storage-sidebar)
+* [moebius#352](https://github.com/MoonchildProductions/moebius/pull/352) (DevTools: Network - "Open in New Tab")
 * devtools_storage_refresh_1 (DevTools: Storage - refresh)
-* https://bugzilla.mozilla.org/show_bug.cgi?id=1420982 (DevTools: Network - "Copy as cURL")
+  * [Bug 1305103](https://bugzilla.mozilla.org/show_bug.cgi?id=1305103)
+* [Bug 1420982](https://bugzilla.mozilla.org/show_bug.cgi?id=1420982) (DevTools: Network - "Copy as cURL")
 
 ## 3) WebExtensions
 * [moebius#217](https://github.com/MoonchildProductions/moebius/pull/217) (runtime.onMessageExternal/onConnectExternal)
@@ -111,65 +112,65 @@
 * [moebius#238](https://github.com/MoonchildProductions/moebius/pull/328) (a sandboxName)
 
 ## 4) The core
-* https://github.com/MoonchildProductions/moebius/pull/45
-* https://github.com/MoonchildProductions/moebius/pull/49
-* https://github.com/MoonchildProductions/moebius/pull/52
-* https://github.com/MoonchildProductions/moebius/pull/53
-* https://github.com/MoonchildProductions/moebius/pull/56
-* https://github.com/MoonchildProductions/moebius/pull/62
-  * \+ https://bugzilla.mozilla.org/show_bug.cgi?id=1420060
-    * https://github.com/MoonchildProductions/UXP/issues/15#issuecomment-364631782
-* https://github.com/MoonchildProductions/moebius/pull/71
-* https://github.com/MoonchildProductions/moebius/pull/73
-* https://github.com/MoonchildProductions/moebius/pull/76
-  * https://github.com/MoonchildProductions/Pale-Moon/pull/1214
-  * https://bugzilla.mozilla.org/show_bug.cgi?id=1350972
-* https://github.com/MoonchildProductions/moebius/pull/77
-* https://github.com/MoonchildProductions/moebius/pull/78
-* https://github.com/MoonchildProductions/moebius/pull/79
-* https://github.com/MoonchildProductions/moebius/pull/80
-* https://github.com/MoonchildProductions/moebius/pull/81
-* https://github.com/MoonchildProductions/moebius/pull/82
-* https://github.com/MoonchildProductions/moebius/pull/83
-* https://github.com/MoonchildProductions/moebius/pull/84
-* https://github.com/MoonchildProductions/moebius/pull/88
-* https://github.com/MoonchildProductions/moebius/pull/89
-* https://github.com/MoonchildProductions/moebius/pull/90
-* https://github.com/MoonchildProductions/moebius/pull/92
-* https://github.com/MoonchildProductions/moebius/pull/97
-* https://github.com/MoonchildProductions/moebius/pull/99
-* https://github.com/MoonchildProductions/moebius/pull/100
-* https://github.com/MoonchildProductions/moebius/pull/101
-* https://github.com/MoonchildProductions/moebius/pull/102
-* https://github.com/MoonchildProductions/moebius/pull/106
-* https://github.com/MoonchildProductions/moebius/pull/109
-* https://github.com/MoonchildProductions/moebius/pull/110
-* https://github.com/MoonchildProductions/moebius/pull/119
-* https://github.com/MoonchildProductions/moebius/pull/121
-* https://github.com/MoonchildProductions/moebius/pull/123
-* https://github.com/MoonchildProductions/moebius/pull/132
-* https://github.com/MoonchildProductions/moebius/pull/133
-* https://github.com/MoonchildProductions/moebius/pull/136
-* https://github.com/MoonchildProductions/moebius/pull/137
-* https://github.com/MoonchildProductions/moebius/pull/138
-* https://github.com/MoonchildProductions/moebius/pull/140
-* https://github.com/MoonchildProductions/moebius/pull/146
-* https://github.com/MoonchildProductions/moebius/pull/157
-* https://github.com/MoonchildProductions/moebius/pull/158
-* https://github.com/MoonchildProductions/moebius/pull/159
-* https://github.com/MoonchildProductions/moebius/pull/161
-* https://github.com/MoonchildProductions/moebius/pull/169
-* https://github.com/MoonchildProductions/moebius/pull/187
-* https://github.com/MoonchildProductions/moebius/pull/191
-* https://github.com/MoonchildProductions/moebius/pull/195
-* https://github.com/MoonchildProductions/moebius/pull/223
-* https://github.com/MoonchildProductions/moebius/pull/224
-* https://github.com/MoonchildProductions/moebius/pull/226
-* https://github.com/MoonchildProductions/moebius/pull/230
-* https://github.com/MoonchildProductions/moebius/pull/231
-* https://github.com/MoonchildProductions/moebius/pull/211
-* https://github.com/MoonchildProductions/moebius/pull/243
-* https://bugzilla.mozilla.org/show_bug.cgi?id=1386683
+* [moebius#45](https://github.com/MoonchildProductions/moebius/pull/45)
+* [moebius#49](https://github.com/MoonchildProductions/moebius/pull/49)
+* [moebius#52](https://github.com/MoonchildProductions/moebius/pull/52)
+* [moebius#53](https://github.com/MoonchildProductions/moebius/pull/53)
+* [moebius#56](https://github.com/MoonchildProductions/moebius/pull/56)
+* [moebius#62](https://github.com/MoonchildProductions/moebius/pull/62)
+  * \+ [Bug 1420060](https://bugzilla.mozilla.org/show_bug.cgi?id=1420060)
+    * [UXP#15#issuecomment-364631782](https://github.com/MoonchildProductions/UXP/issues/15#issuecomment-364631782)
+* [moebius#71](https://github.com/MoonchildProductions/moebius/pull/71)
+* [moebius#73](https://github.com/MoonchildProductions/moebius/pull/73)
+* [moebius#76](https://github.com/MoonchildProductions/moebius/pull/76)
+  * [Pale-Moon#1214](https://github.com/MoonchildProductions/Pale-Moon/pull/1214)
+  * [Bug 1350972](https://bugzilla.mozilla.org/show_bug.cgi?id=1350972)
+* [moebius#77](https://github.com/MoonchildProductions/moebius/pull/77)
+* [moebius#78](https://github.com/MoonchildProductions/moebius/pull/78)
+* [moebius#79](https://github.com/MoonchildProductions/moebius/pull/79)
+* [moebius#80](https://github.com/MoonchildProductions/moebius/pull/80)
+* [moebius#81](https://github.com/MoonchildProductions/moebius/pull/81)
+* [moebius#82](https://github.com/MoonchildProductions/moebius/pull/82)
+* [moebius#83](https://github.com/MoonchildProductions/moebius/pull/83)
+* [moebius#84](https://github.com/MoonchildProductions/moebius/pull/84)
+* [moebius#88](https://github.com/MoonchildProductions/moebius/pull/88)
+* [moebius#89](https://github.com/MoonchildProductions/moebius/pull/89)
+* [moebius#90](https://github.com/MoonchildProductions/moebius/pull/90)
+* [moebius#92](https://github.com/MoonchildProductions/moebius/pull/92)
+* [moebius#97](https://github.com/MoonchildProductions/moebius/pull/97)
+* [moebius#99](https://github.com/MoonchildProductions/moebius/pull/99)
+* [moebius#100](https://github.com/MoonchildProductions/moebius/pull/100)
+* [moebius#101](https://github.com/MoonchildProductions/moebius/pull/101)
+* [moebius#102](https://github.com/MoonchildProductions/moebius/pull/102)
+* [moebius#106](https://github.com/MoonchildProductions/moebius/pull/106)
+* [moebius#109](https://github.com/MoonchildProductions/moebius/pull/109)
+* [moebius#110](https://github.com/MoonchildProductions/moebius/pull/110)
+* [moebius#119](https://github.com/MoonchildProductions/moebius/pull/119)
+* [moebius#121](https://github.com/MoonchildProductions/moebius/pull/121)
+* [moebius#123](https://github.com/MoonchildProductions/moebius/pull/123)
+* [moebius#132](https://github.com/MoonchildProductions/moebius/pull/132)
+* [moebius#133](https://github.com/MoonchildProductions/moebius/pull/133)
+* [moebius#136](https://github.com/MoonchildProductions/moebius/pull/136)
+* [moebius#137](https://github.com/MoonchildProductions/moebius/pull/137)
+* [moebius#138](https://github.com/MoonchildProductions/moebius/pull/138)
+* [moebius#140](https://github.com/MoonchildProductions/moebius/pull/140)
+* [moebius#146](https://github.com/MoonchildProductions/moebius/pull/146)
+* [moebius#157](https://github.com/MoonchildProductions/moebius/pull/157)
+* [moebius#158](https://github.com/MoonchildProductions/moebius/pull/158)
+* [moebius#159](https://github.com/MoonchildProductions/moebius/pull/159)
+* [moebius#161](https://github.com/MoonchildProductions/moebius/pull/161)
+* [moebius#169](https://github.com/MoonchildProductions/moebius/pull/169)
+* [moebius#187](https://github.com/MoonchildProductions/moebius/pull/187)
+* [moebius#191](https://github.com/MoonchildProductions/moebius/pull/191)
+* [moebius#195](https://github.com/MoonchildProductions/moebius/pull/195)
+* [moebius#211](https://github.com/MoonchildProductions/moebius/pull/211)
+* [moebius#223](https://github.com/MoonchildProductions/moebius/pull/223)
+* [moebius#224](https://github.com/MoonchildProductions/moebius/pull/224)
+* [moebius#226](https://github.com/MoonchildProductions/moebius/pull/226)
+* [moebius#230](https://github.com/MoonchildProductions/moebius/pull/230)
+* [moebius#231](https://github.com/MoonchildProductions/moebius/pull/231)
+* [moebius#243](https://github.com/MoonchildProductions/moebius/pull/243)
+* [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
 
 ---
 
