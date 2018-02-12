@@ -17,7 +17,7 @@
 * ~~[Bug 1310681](https://bugzilla.mozilla.org/show_bug.cgi?id=1310681) (DevTools: Inspector - css-color-4)~~
   * ~~[UXP#7](https://github.com/MoonchildProductions/UXP/pull/7)~~
 
-## 1) Installer bustage
+## 1) Installer bustage (Basilisk, then Pale Moon)
 
 * [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227)
 
