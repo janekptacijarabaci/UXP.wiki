@@ -48,9 +48,12 @@
 * [moebius#37](https://github.com/MoonchildProductions/moebius/pull/37) (Application/Toolkit: ForgetAboutSite)
 * [moebius#40](https://github.com/MoonchildProductions/moebius/pull/40) (Application/Toolkit: Build - the updater)
   * [Pale-Moon@commit#61ce72d7ad1702a784960680e1f4bff16db53a04](https://github.com/MoonchildProductions/Pale-Moon/commit/61ce72d7ad1702a784960680e1f4bff16db53a04)
-* [moebius#41](https://github.com/MoonchildProductions/moebius/pull/41) (Application/Toolkit: Places - bookmarks)
-* [moebius#42](https://github.com/MoonchildProductions/moebius/pull/42) (Application/Toolkit: `about:license`)
-* [moebius#43](https://github.com/MoonchildProductions/moebius/pull/43) (DevTools: Network - `Copy as cURL` (http version))
+* ~~[moebius#41](https://github.com/MoonchildProductions/moebius/pull/41) (Application/Toolkit: Places - bookmarks)~~
+  * ~~[UXP@commit#442e2e04efa366a08f6b278e5241d53ba85d1d04](https://github.com/MoonchildProductions/UXP/commit/442e2e04efa366a08f6b278e5241d53ba85d1d04)~~
+* ~~[moebius#42](https://github.com/MoonchildProductions/moebius/pull/42) (Application/Toolkit: `about:license`)~~
+  * ~~[UXP@commit#31c0e9aa6891cdc0cbeb81f2277626aa1cc7235a](https://github.com/MoonchildProductions/UXP/commit/31c0e9aa6891cdc0cbeb81f2277626aa1cc7235a)~~
+* ~~[moebius#43](https://github.com/MoonchildProductions/moebius/pull/43) (DevTools: Network - `Copy as cURL` (http version))~~
+  * ~~[UXP@commit#814bfaddb9bd3d27bfb51e6229db9547177fe159](https://github.com/MoonchildProductions/UXP/commit/814bfaddb9bd3d27bfb51e6229db9547177fe159)~~
 * [moebius#46](https://github.com/MoonchildProductions/moebius/pull/46) (Application/Toolkit: Notifications - Desktop Notifications)
 * [moebius#47](https://github.com/MoonchildProductions/moebius/pull/47) (Application/Toolkit: Crypto Services (utils) - SHA224-512)
 * [moebius#50](https://github.com/MoonchildProductions/moebius/pull/50) (DevTools: Scratchpad - `Reload and Run`)
@@ -105,6 +108,7 @@
 * [moebius#342](https://github.com/MoonchildProductions/moebius/pull/342) (DevTools: Storage - not sorted correctly)
 * [moebius#346](https://github.com/MoonchildProductions/moebius/pull/346) (DevTools: Storage - trim port from hosts)
 * [moebius#348](https://github.com/MoonchildProductions/moebius/pull/348) (DevTools: gcli commands - `help cmd` and `cmd refresh`)
+  * ...but without this fix: [moebius#348#diff-553bde819621872559d21fda69c31ef1R94](https://github.com/MoonchildProductions/moebius/pull/348/files#diff-553bde819621872559d21fda69c31ef1R94) (FF53+ - does not apply)
 * [moebius#350](https://github.com/MoonchildProductions/moebius/pull/350) (DevTools: Storage - don't display storage-sidebar)
 * [moebius#352](https://github.com/MoonchildProductions/moebius/pull/352) (DevTools: Network - `Open in New Tab`)
 * [moebius@tree#devtools_storage_refresh_1](https://github.com/janekptacijarabaci/moebius/tree/devtools_storage_refresh_1) (DevTools: Storage - refresh)
