@@ -27,7 +27,8 @@
   * Are `Software\Mozilla\` and `Software\\Mozilla\\` correct?
     * [xref#"Software\\Mozilla\\"](http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5CMozilla%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk)
     * [xref#"Software\\\\Mozilla\\\\"](http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5C%5C%5CMozilla%5C%5C%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk)
-  * [UXP@commit#3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981](https://github.com/MoonchildProductions/UXP/commit/3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981)
+  * ~~[UXP@commit#3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981](https://github.com/MoonchildProductions/UXP/commit/3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981)~~
+    * ~~[UXP@commit#3adc70dadd03c444ae2ee87673f68cbf07dd060a](https://github.com/MoonchildProductions/UXP/commit/3adc70dadd03c444ae2ee87673f68cbf07dd060a)~~
 
 * __or__
 
@@ -49,7 +50,7 @@
   * [Pale-Moon@commit#61ce72d7ad1702a784960680e1f4bff16db53a04](https://github.com/MoonchildProductions/Pale-Moon/commit/61ce72d7ad1702a784960680e1f4bff16db53a04)
 * [moebius#41](https://github.com/MoonchildProductions/moebius/pull/41) (Application/Toolkit: Places - bookmarks)
 * [moebius#42](https://github.com/MoonchildProductions/moebius/pull/42) (Application/Toolkit: `about:license`)
-* [moebius#43](https://github.com/MoonchildProductions/moebius/pull/43) (DevTools: Network - `Copy as cURL`)
+* [moebius#43](https://github.com/MoonchildProductions/moebius/pull/43) (DevTools: Network - `Copy as cURL` (http version))
 * [moebius#46](https://github.com/MoonchildProductions/moebius/pull/46) (Application/Toolkit: Notifications - Desktop Notifications)
 * [moebius#47](https://github.com/MoonchildProductions/moebius/pull/47) (Application/Toolkit: Crypto Services (utils) - SHA224-512)
 * [moebius#50](https://github.com/MoonchildProductions/moebius/pull/50) (DevTools: Scratchpad - `Reload and Run`)
@@ -84,7 +85,7 @@
 * [moebius#154](https://github.com/MoonchildProductions/moebius/pull/154) (Application/Toolkit: Notifications - user settings)
 * [moebius#162](https://github.com/MoonchildProductions/moebius/pull/162) (DevTools: Throws an error - `String contains an invalid character`))
 * [moebius#166](https://github.com/MoonchildProductions/moebius/pull/166) (DevTools: gcli commands - screenshot - the vertical mode)
-* [moebius#167](https://github.com/MoonchildProductions/moebius/pull/167) (DevTools: Network - `Copy as cURL`)
+* [moebius#167](https://github.com/MoonchildProductions/moebius/pull/167) (DevTools: Network - `Copy as cURL` (POST))
 * [moebius#184](https://github.com/MoonchildProductions/moebius/pull/184) (Application/Toolkit: The profile - resetting)
   * [Bug 1122124](https://bugzilla.mozilla.org/show_bug.cgi?id=1122124)
 * [moebius#205](https://github.com/MoonchildProductions/moebius/pull/205) (Application/Toolkit: The profile - resetting)
@@ -106,9 +107,9 @@
 * [moebius#348](https://github.com/MoonchildProductions/moebius/pull/348) (DevTools: gcli commands - `help cmd` and `cmd refresh`)
 * [moebius#350](https://github.com/MoonchildProductions/moebius/pull/350) (DevTools: Storage - don't display storage-sidebar)
 * [moebius#352](https://github.com/MoonchildProductions/moebius/pull/352) (DevTools: Network - `Open in New Tab`)
-* devtools_storage_refresh_1 (DevTools: Storage - refresh)
+* [moebius@tree#devtools_storage_refresh_1](https://github.com/janekptacijarabaci/moebius/tree/devtools_storage_refresh_1) (DevTools: Storage - refresh)
   * [Bug 1305103](https://bugzilla.mozilla.org/show_bug.cgi?id=1305103)
-* [Bug 1420982](https://bugzilla.mozilla.org/show_bug.cgi?id=1420982) (DevTools: Network - `Copy as cURL`)
+* [Bug 1420982](https://bugzilla.mozilla.org/show_bug.cgi?id=1420982) (DevTools: Network - `Copy as cURL` (PATCH))
 * [UXP#inspector.properties#L69](https://github.com/MoonchildProductions/UXP/blob/Checkpoint_1/devtools/client/locales/en-US/inspector.properties#L69) (DevTools: typo - in a comment)
 
 ## 3) WebExtensions
@@ -119,7 +120,7 @@
 * [moebius#238](https://github.com/MoonchildProductions/moebius/pull/328) (a `sandboxName`)
 
 ## 4) The core
-* [moebius#45](https://github.com/MoonchildProductions/moebius/pull/45) (Build - error C2872: `ipc`: ambiguous symbol - FF53)
+* ~~[moebius#45](https://github.com/MoonchildProductions/moebius/pull/45) (Build - error C2872: `ipc`: ambiguous symbol) (FF53+ - does not apply)~~
 * [moebius#49](https://github.com/MoonchildProductions/moebius/pull/49) (JS - URL - support for `toJSON`)
 * [moebius#52](https://github.com/MoonchildProductions/moebius/pull/52) (JS - `window.pageYOffset/pageXOffset/scrollX/scrollY` double)
 * [moebius#53](https://github.com/MoonchildProductions/moebius/pull/53) (HTML - input - dynamic `maxlength`)
