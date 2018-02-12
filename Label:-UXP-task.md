@@ -1,42 +1,42 @@
 ## 0) Native in [moebius](https://github.com/MoonchildProductions/moebius)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/1055 (Core: Security - TLS 1.3 - base)
-  * https://bugzilla.mozilla.org/show_bug.cgi?id=1340164
-* https://github.com/MoonchildProductions/Pale-Moon/pull/1173 (Application/Toolkit: Unsafe "instanceof" negations)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/1175 (Core: UI Events - auxclick)
-  * https://bugzilla.mozilla.org/show_bug.cgi?id=1304044
-* https://github.com/MoonchildProductions/Pale-Moon/pull/1203 (Application/Toolkit: Places - livemarks - menulist.xml)
-  * https://bugzilla.mozilla.org/show_bug.cgi?id=1142224
-* ~~https://bugzilla.mozilla.org/show_bug.cgi?id=1323193 (DevTools)~~
-  * ~~https://github.com/MoonchildProductions/UXP/pull/5~~
-* ~~https://bugzilla.mozilla.org/show_bug.cgi?id=1323700 (DevTools)~~
-  * ~~https://github.com/MoonchildProductions/UXP/pull/6~~
-* ~~https://bugzilla.mozilla.org/show_bug.cgi?id=1310681 (DevTools)~~
-  * ~~https://github.com/MoonchildProductions/UXP/pull/7~~
+* [Pale-Moon#1055](https://github.com/MoonchildProductions/Pale-Moon/pull/1055) (Core: Security - TLS 1.3 - base)
+  * [Bug 1340164](https://bugzilla.mozilla.org/show_bug.cgi?id=1340164)
+* [Pale-Moon#1173](https://github.com/MoonchildProductions/Pale-Moon/pull/1173) (Application/Toolkit: Unsafe "instanceof" negations)
+* [Pale-Moon#1175](https://github.com/MoonchildProductions/Pale-Moon/pull/1175) (Core: UI Events - auxclick)
+  * [Bug 1304044](https://bugzilla.mozilla.org/show_bug.cgi?id=1304044)
+* [Pale-Moon#1203](https://github.com/MoonchildProductions/Pale-Moon/pull/1203) (Application/Toolkit: Places - livemarks - menulist.xml)
+  * [Bug 1142224](https://bugzilla.mozilla.org/show_bug.cgi?id=1142224)
+* ~~[Bug 1323193](https://bugzilla.mozilla.org/show_bug.cgi?id=1323193) (DevTools: Inspector - Markup View)~~
+  * ~~[UXP#5](https://github.com/MoonchildProductions/UXP/pull/5)~~
+* ~~[Bug 1323700](https://bugzilla.mozilla.org/show_bug.cgi?id=1323700) (DevTools: Inspector - CSS Path)~~
+  * ~~[UXP#6](https://github.com/MoonchildProductions/UXP/pull/6)~~
+* ~~[Bug 1310681](https://bugzilla.mozilla.org/show_bug.cgi?id=1310681) (DevTools: Inspector - css-color-4)~~
+  * ~~[UXP#7](https://github.com/MoonchildProductions/UXP/pull/7)~~
 
 ## 1) Installer bustage
 
-* https://github.com/MoonchildProductions/moebius/issues/227
+* [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227)
 
 * __\+__
 
-* https://github.com/janekptacijarabaci/UXP/tree/bustage_installer_1
+* [UXP@tree#bustage_installer_1](https://github.com/janekptacijarabaci/UXP/tree/bustage_installer_1)
   * Are `Software\Mozilla\` and `Software\\Mozilla\\` correct?
-    * http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5CMozilla%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk
-    * http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5C%5C%5CMozilla%5C%5C%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk
-  * https://github.com/MoonchildProductions/UXP/commit/3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981
+    * [xref#"Software\\Mozilla\\"](http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5CMozilla%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk)
+    * [xref#"Software\\\\Mozilla\\\\"](http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5C%5C%5CMozilla%5C%5C%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk)
+  * [UXP@commit#3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981](https://github.com/MoonchildProductions/UXP/commit/3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981)
 
 * __or__
 
-* https://github.com/MoonchildProductions/moebius/issues/98
-  * https://github.com/MoonchildProductions/moebius/commit/e1d8eea7a6f423c920324360eb54f61cb2cad363
-* https://github.com/MoonchildProductions/moebius/issues/104
-  * https://github.com/MoonchildProductions/moebius/commit/bdfbbe7916eaac5c52c79ccec93691312913e734
-* https://github.com/MoonchildProductions/moebius/issues/170
-  * https://github.com/MoonchildProductions/moebius/commit/a1685e0e934c4cb1d6db29a030f6067608943e29
-* https://github.com/MoonchildProductions/moebius/issues/271
-  * https://github.com/MoonchildProductions/moebius/commit/cdef1d75eabfe6927aa0f4e0c18869653c9f1955
-  * https://github.com/MoonchildProductions/moebius/commit/a3dbd8e5b1da0277e6bee31d5ff560cd6645539e
-  * https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5
+* [moebius#98](https://github.com/MoonchildProductions/moebius/issues/98)
+  * [moebius@commit#e1d8eea7a6f423c920324360eb54f61cb2cad363](https://github.com/MoonchildProductions/moebius/commit/e1d8eea7a6f423c920324360eb54f61cb2cad363)
+* [moebius#104](https://github.com/MoonchildProductions/moebius/issues/104)
+  * [moebius@commit#bdfbbe7916eaac5c52c79ccec93691312913e734](https://github.com/MoonchildProductions/moebius/commit/bdfbbe7916eaac5c52c79ccec93691312913e734)
+* [moebius#170](https://github.com/MoonchildProductions/moebius/issues/170)
+  * [moebius@commit#a1685e0e934c4cb1d6db29a030f6067608943e29](https://github.com/MoonchildProductions/moebius/commit/a1685e0e934c4cb1d6db29a030f6067608943e29)
+* [moebius#271](https://github.com/MoonchildProductions/moebius/issues/271)
+  * [moebius@commit#cdef1d75eabfe6927aa0f4e0c18869653c9f1955](https://github.com/MoonchildProductions/moebius/commit/cdef1d75eabfe6927aa0f4e0c18869653c9f1955)
+  * [moebius@commit#a3dbd8e5b1da0277e6bee31d5ff560cd6645539e](https://github.com/MoonchildProductions/moebius/commit/a3dbd8e5b1da0277e6bee31d5ff560cd6645539e)
+  * [moebius@commit#2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5](https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5)
 
 ## 2) Application/Toolkit, DevTools
 * https://github.com/MoonchildProductions/moebius/pull/30 (Application/Toolkit: ForgetAboutSite; + fix: tests)
@@ -104,11 +104,11 @@
 * https://bugzilla.mozilla.org/show_bug.cgi?id=1420982 (DevTools: Network - "Copy as cURL")
 
 ## 3) WebExtensions
-* https://github.com/MoonchildProductions/moebius/pull/217 (runtime.onMessageExternal/onConnectExternal)
-* https://github.com/MoonchildProductions/moebius/pull/219 (suggested_key is null / missing)
-* https://github.com/MoonchildProductions/moebius/pull/221 (shortcuts with space or numbers)
-* https://github.com/MoonchildProductions/moebius/pull/234 (tests: gecko vs. goanna)
-* https://github.com/MoonchildProductions/moebius/pull/328 (a sandboxName)
+* [moebius#217](https://github.com/MoonchildProductions/moebius/pull/217) (runtime.onMessageExternal/onConnectExternal)
+* [moebius#219](https://github.com/MoonchildProductions/moebius/pull/219) (suggested_key is null / missing)
+* [moebius#221](https://github.com/MoonchildProductions/moebius/pull/221) (shortcuts with space or numbers)
+* [moebius#234](https://github.com/MoonchildProductions/moebius/pull/234) (tests: gecko vs. goanna)
+* [moebius#238](https://github.com/MoonchildProductions/moebius/pull/328) (a sandboxName)
 
 ## 4) The core
 * https://github.com/MoonchildProductions/moebius/pull/45
@@ -174,18 +174,18 @@
 ---
 
 ## 5) Old UXP-task
-* https://github.com/MoonchildProductions/Pale-Moon/pull/335 (Download API)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/583 (Plugin placeholder image/text)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/588 (Print preview)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/645 (DevTools: Storage)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/669 (about:licence)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/736 (DevTools: Telemetry)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/873 (Navigator - the useragent)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/903 (Customizable toolbars)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/975 (Customizable toolbars)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/1049 (about:permissions; ForgetAboutSite)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/1069 (about:addons - category icon)
-* https://github.com/MoonchildProductions/Pale-Moon/pull/1071 (Plugins - CSS)
-* ~~https://github.com/MoonchildProductions/Pale-Moon/pull/1164~~ (JS - "SourceMap" header)
-  * ~~https://github.com/MoonchildProductions/moebius/commit/f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e~~
-  * ~~https://github.com/MoonchildProductions/UXP/commit/d795f4c2c2dfee7d6c1f86116e3213c8cd7c109f~~
+* [Pale-Moon#335](https://github.com/MoonchildProductions/Pale-Moon/pull/335) (Download API)
+* [Pale-Moon#583](https://github.com/MoonchildProductions/Pale-Moon/pull/583) (Plugin placeholder image/text)
+* [Pale-Moon#588](https://github.com/MoonchildProductions/Pale-Moon/pull/588) (Print preview)
+* [Pale-Moon#645](https://github.com/MoonchildProductions/Pale-Moon/pull/645) (DevTools: Storage)
+* [Pale-Moon#669](https://github.com/MoonchildProductions/Pale-Moon/pull/669) (about:licence)
+* [Pale-Moon#736](https://github.com/MoonchildProductions/Pale-Moon/pull/736) (DevTools: Telemetry)
+* [Pale-Moon#873](https://github.com/MoonchildProductions/Pale-Moon/pull/873) (Navigator - the useragent)
+* [Pale-Moon#903](https://github.com/MoonchildProductions/Pale-Moon/pull/903) (Customizable toolbars)
+* [Pale-Moon#975](https://github.com/MoonchildProductions/Pale-Moon/pull/975) (Customizable toolbars)
+* [Pale-Moon#1049](https://github.com/MoonchildProductions/Pale-Moon/pull/1049) (about:permissions; ForgetAboutSite)
+* [Pale-Moon#1069](https://github.com/MoonchildProductions/Pale-Moon/pull/1069) (about:addons - category icon)
+* [Pale-Moon#1071](https://github.com/MoonchildProductions/Pale-Moon/pull/1071) (Plugins - CSS)
+* ~~[Pale-Moon#1164](https://github.com/MoonchildProductions/Pale-Moon/pull/1164)~~ (JS - "SourceMap" header)
+  * ~~[moebius@commit#f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e](https://github.com/MoonchildProductions/moebius/commit/f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e)~~
+  * ~~[UXP@commit#d795f4c2c2dfee7d6c1f86116e3213c8cd7c109f](https://github.com/MoonchildProductions/UXP/commit/d795f4c2c2dfee7d6c1f86116e3213c8cd7c109f)~~
