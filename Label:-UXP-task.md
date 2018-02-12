@@ -67,6 +67,7 @@
 * [moebius#70](https://github.com/MoonchildProductions/moebius/pull/70) (Application/Toolkit: Places - livemarks - `0x80070057`)
 * [moebius#72](https://github.com/MoonchildProductions/moebius/pull/72) (tests: Marionette's DateTimeValue)
 * ~~[moebius#74](https://github.com/MoonchildProductions/moebius/pull/74) (DevTools: CSS - css-color-4 - fix typo)~~
+  * ~~[UXP#7](https://github.com/MoonchildProductions/UXP/pull/7)~~
 * [moebius#93](https://github.com/MoonchildProductions/moebius/pull/93) (DevTools: Network - transferred size, `DOMContentLoaded` and `load`)
 * [moebius#95](https://github.com/MoonchildProductions/moebius/pull/95) (DevTools: Inspector - `data:` URL source links)
 * [moebius#108](https://github.com/MoonchildProductions/moebius/pull/108) (Application/Toolkit: `about:preferences#general` homepage)
