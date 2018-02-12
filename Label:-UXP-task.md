@@ -8,7 +8,7 @@
   * [Pale-Moon#1175](https://github.com/MoonchildProductions/Pale-Moon/pull/1175) (Core: UI Events - auxclick)
     * [Bug 1304044](https://bugzilla.mozilla.org/show_bug.cgi?id=1304044)
 * [UXP@tree#_native_52ESR_xulWidgets_menulist_editable_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_xulWidgets_menulist_editable_1)
-  * [Pale-Moon#1203](https://github.com/MoonchildProductions/Pale-Moon/pull/1203) (Application/Toolkit: Places - livemarks - menulist.xml)
+  * [Pale-Moon#1203](https://github.com/MoonchildProductions/Pale-Moon/pull/1203) (Application/Toolkit: Places - livemarks - `menulist.xml`)
     * [Bug 1142224](https://bugzilla.mozilla.org/show_bug.cgi?id=1142224)
 * ~~[Bug 1323193](https://bugzilla.mozilla.org/show_bug.cgi?id=1323193) (DevTools: Inspector - Markup View)~~
   * ~~[UXP#5](https://github.com/MoonchildProductions/UXP/pull/5)~~
