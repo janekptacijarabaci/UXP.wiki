@@ -162,7 +162,7 @@
 * [moebius#146](https://github.com/MoonchildProductions/moebius/pull/146) (Build - `--enable-debug` - some warnings)
 * [moebius#157](https://github.com/MoonchildProductions/moebius/pull/157) (DOM - the Performance Observer)
 * [moebius#158](https://github.com/MoonchildProductions/moebius/pull/158) (DOM - the Performance Resource Timing - 1/2)
-* [moebius#159](https://github.com/MoonchildProductions/moebius/pull/159) (CSP - support `frame-ancestors` in `Content-`Security-Policy-Report-Only`)
+* [moebius#159](https://github.com/MoonchildProductions/moebius/pull/159) (CSP - support `frame-ancestors` in `Content-Security-Policy-Report-Only`)
 * [moebius#161](https://github.com/MoonchildProductions/moebius/pull/161) (DOM - the Performance Resource Timing - 2/2)
 * [moebius#169](https://github.com/MoonchildProductions/moebius/pull/169) (CSP 3 - support for `worker-src`)
 * [moebius#187](https://github.com/MoonchildProductions/moebius/pull/187) (DOM - `nsIContentPolicy` - context (document))
