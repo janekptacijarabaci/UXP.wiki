@@ -182,7 +182,8 @@
 * [moebius#230](https://github.com/MoonchildProductions/moebius/pull/230) (DOM - consider blocking top level window data: URIs - 4/5)
 * [moebius#231](https://github.com/MoonchildProductions/moebius/pull/231) (DOM - consider blocking top level window data: URIs - 5/5)
 * [moebius#243](https://github.com/MoonchildProductions/moebius/pull/243) (XPCOM - `exportFunction()` - wrong `.length` attribute)
-* [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683) (URL - escapes single quote when accessing `window.location` properties)
+* [UXP@tree#js_location_hash_1](https://github.com/janekptacijarabaci/UXP/tree/js_location_hash_1) (JS - location.hash - no escape single quote)
+  * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
 
 ---
 
