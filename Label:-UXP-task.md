@@ -43,8 +43,9 @@
   * [moebius@commit#2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5](https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5)
 
 ## 2) Application/Toolkit, DevTools
-* [moebius#30](https://github.com/MoonchildProductions/moebius/pull/30) (Application/Toolkit: ForgetAboutSite; + fix: tests)
-* [moebius#37](https://github.com/MoonchildProductions/moebius/pull/37) (Application/Toolkit: ForgetAboutSite)
+* [UXP@tree#ForgetAboutSite_1](https://github.com/janekptacijarabaci/UXP/tree/ForgetAboutSite_1)
+  * [moebius#30](https://github.com/MoonchildProductions/moebius/pull/30) (Application/Toolkit: ForgetAboutSite; + fix: tests)
+  * [moebius#37](https://github.com/MoonchildProductions/moebius/pull/37) (Application/Toolkit: ForgetAboutSite; + fix: `ReferenceError: httpsURI is not defined`)
 * [moebius#40](https://github.com/MoonchildProductions/moebius/pull/40) (Application/Toolkit: Build - the updater)
   * [Pale-Moon@commit#61ce72d7ad1702a784960680e1f4bff16db53a04](https://github.com/MoonchildProductions/Pale-Moon/commit/61ce72d7ad1702a784960680e1f4bff16db53a04)
 * ~~[moebius#41](https://github.com/MoonchildProductions/moebius/pull/41) (Application/Toolkit: Places - bookmarks)~~
