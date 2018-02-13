@@ -115,7 +115,7 @@
   * [Bug 1305103](https://bugzilla.mozilla.org/show_bug.cgi?id=1305103)
 * [Bug 1420982](https://bugzilla.mozilla.org/show_bug.cgi?id=1420982) (DevTools: Network - `Copy as cURL` (PATCH))
 * [UXP#inspector.properties#L69](https://github.com/MoonchildProductions/UXP/blob/Checkpoint_1/devtools/client/locales/en-US/inspector.properties#L69) (DevTools: typo - in a comment)
-* [UXP@tree#places_error_1](https://github.com/janekptacijarabaci/UXP/tree/places_error_1)
+* [UXP@tree#places_error_1](https://github.com/janekptacijarabaci/UXP/tree/places_error_1) (Application/Toolkit:  Places - bookmarks - `0x80004005`)
   * [Bug 1349823](https://bugzilla.mozilla.org/show_bug.cgi?id=1349823)
 
 ## 3) WebExtensions
