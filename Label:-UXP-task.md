@@ -155,7 +155,7 @@
 * [moebius#99](https://github.com/MoonchildProductions/moebius/pull/99) (CSP 2 - ignore `(x-)frame-options` if CSP with frame-ancestors directive exists)
 * [moebius#100](https://github.com/MoonchildProductions/moebius/pull/100) (CSP - missing spec on `upgrade-insecure-requests`)
 * [moebius#101](https://github.com/MoonchildProductions/moebius/pull/101) (CSP 3 - `nonce` attribute applied to `<img>`)
-* [moebius#102](https://github.com/MoonchildProductions/moebius/pull/102) (CSP 2/3 - IDN in `connect-src`; CSP `connect-src` `self` (`https:`, `wss:`))
+* [moebius#102](https://github.com/MoonchildProductions/moebius/pull/102) (CSP 2/3 - IDN in `connect-src`; CSP - `connect-src` `self` (`https:`, `wss:`))
 * [moebius#106](https://github.com/MoonchildProductions/moebius/pull/106) (SVG - CanvasImageSource)
 * [moebius#109](https://github.com/MoonchildProductions/moebius/pull/109) (Plugins - cross-origin iframe hides Flash from `navigator.plugins` even)
 * [moebius#110](https://github.com/MoonchildProductions/moebius/pull/110) (HTML - input - datetime - Datepicker shows incorrect month)
