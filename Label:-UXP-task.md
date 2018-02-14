@@ -1,6 +1,6 @@
 ## 0) Native in [moebius](https://github.com/MoonchildProductions/moebius)
 * [UXP@tree#_native_52ESR_http_events_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_http_events_1)
-  * [Pale-Moon#1055](https://github.com/MoonchildProductions/Pale-Moon/pull/1055) (Core: Security - TLS 1.3 - base 1/2)
+  * [Pale-Moon#1055](https://github.com/MoonchildProductions/Pale-Moon/pull/1055) (Core: Security - TLS 1.3 - base - 1/2)
     * [Bug 1340164](https://bugzilla.mozilla.org/show_bug.cgi?id=1340164)
 * [UXP@tree#_native_52ESR_instanceof_negations_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_instanceof_negations_1)
   * [Pale-Moon#1173](https://github.com/MoonchildProductions/Pale-Moon/pull/1173) (Application/Toolkit: Unsafe `instanceof` negations)
@@ -10,6 +10,19 @@
 * [UXP@tree#_native_52ESR_xulWidgets_menulist_editable_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_xulWidgets_menulist_editable_1)
   * [Pale-Moon#1203](https://github.com/MoonchildProductions/Pale-Moon/pull/1203) (Application/Toolkit: Places - livemarks - `menulist.xml`)
     * [Bug 1142224](https://bugzilla.mozilla.org/show_bug.cgi?id=1142224)
+* [UXP@tree#_native_52ESR_html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_html_input_datetime_1) (HTML - input - support for `datetime` - 1/2)
+  * [Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)
+    * Not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
+      * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
+  * [Bug 1283385](https://bugzilla.mozilla.org/show_bug.cgi?id=1283385)
+  * [Bug 1323109](https://bugzilla.mozilla.org/show_bug.cgi?id=1323109)
+  * [Bug 1314544](https://bugzilla.mozilla.org/show_bug.cgi?id=1314544)
+  * [Bug 1286182](https://bugzilla.mozilla.org/show_bug.cgi?id=1286182)
+  * [Bug 1325922](https://bugzilla.mozilla.org/show_bug.cgi?id=1325922)
+    * Not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
+      * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
+  * [Bug 1320225](https://bugzilla.mozilla.org/show_bug.cgi?id=1320225)
+  * [Bug 1341190](https://bugzilla.mozilla.org/show_bug.cgi?id=1341190)
 * ~~[Bug 1323193](https://bugzilla.mozilla.org/show_bug.cgi?id=1323193) (DevTools: Inspector - `Markup View`)~~
   * ~~[UXP#5](https://github.com/MoonchildProductions/UXP/pull/5)~~
 * ~~[Bug 1323700](https://bugzilla.mozilla.org/show_bug.cgi?id=1323700) (DevTools: Inspector - `CSS Path`)~~
@@ -131,7 +144,7 @@
 * [moebius#52](https://github.com/MoonchildProductions/moebius/pull/52) (JS - `window.pageYOffset/pageXOffset/scrollX/scrollY` double)
 * [moebius#53](https://github.com/MoonchildProductions/moebius/pull/53) (HTML - input - dynamic `maxlength`)
 * [moebius#56](https://github.com/MoonchildProductions/moebius/pull/56) (DataTransfer - pasting image from clipboard)
-* [moebius#62](https://github.com/MoonchildProductions/moebius/pull/62) (Security - TLS 1.3 - base 2/2)
+* [moebius#62](https://github.com/MoonchildProductions/moebius/pull/62) (Security - TLS 1.3 - base - 2/2)
   * \+ [Bug 1420060](https://bugzilla.mozilla.org/show_bug.cgi?id=1420060)
     * [UXP#15#issuecomment-364631782](https://github.com/MoonchildProductions/UXP/issues/15#issuecomment-364631782)
 * [moebius#71](https://github.com/MoonchildProductions/moebius/pull/71) (DOM - Pointer Events)
@@ -150,7 +163,7 @@
 * [moebius#88](https://github.com/MoonchildProductions/moebius/pull/88) (HTML - support for the `labels` attribute)
 * [moebius#89](https://github.com/MoonchildProductions/moebius/pull/89) (JS - DOM - support for `animationcancel` event)
 * [moebius#90](https://github.com/MoonchildProductions/moebius/pull/90) (CSS - support for `text-justify` property)
-* [moebius#92](https://github.com/MoonchildProductions/moebius/pull/92) (HTML - input - support for `datetime`)
+* [moebius#92](https://github.com/MoonchildProductions/moebius/pull/92) (HTML - input - support for `datetime` - 2/2)
 * [moebius#97](https://github.com/MoonchildProductions/moebius/pull/97) (JS - Object - TypeError mentioning file and property name)
 * [moebius#99](https://github.com/MoonchildProductions/moebius/pull/99) (CSP 2 - ignore `(x-)frame-options` if CSP with frame-ancestors directive exists)
 * [moebius#100](https://github.com/MoonchildProductions/moebius/pull/100) (CSP - missing spec on `upgrade-insecure-requests`)
