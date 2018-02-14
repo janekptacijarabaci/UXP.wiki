@@ -103,7 +103,7 @@
 * [moebius#166](https://github.com/MoonchildProductions/moebius/pull/166) (DevTools: gcli commands - screenshot - the vertical mode)
 * [moebius#167](https://github.com/MoonchildProductions/moebius/pull/167) (DevTools: Network - `Copy as cURL` (POST))
 * [moebius#184](https://github.com/MoonchildProductions/moebius/pull/184) (Application/Toolkit: The profile - resetting)
-  * [Bug 1122124](https://bugzilla.mozilla.org/show_bug.cgi?id=1122124)
+  * \+ [Bug 1122124](https://bugzilla.mozilla.org/show_bug.cgi?id=1122124)
 * [moebius#205](https://github.com/MoonchildProductions/moebius/pull/205) (Application/Toolkit: The profile - resetting)
 * [moebius#209](https://github.com/MoonchildProductions/moebius/pull/209) (typo: Throws an error - `CloudSync` is not defined)
   * [moebius@commit#7ff17a254ae8ebc0e05132670fb695ed9ab71c2e](https://github.com/MoonchildProductions/moebius/commit/7ff17a254ae8ebc0e05132670fb695ed9ab71c2e#diff-93a073116f214df77e256ba47aec2f3eL173)
