@@ -108,7 +108,7 @@
 * [moebius#342](https://github.com/MoonchildProductions/moebius/pull/342) (DevTools: Storage - not sorted correctly)
 * [moebius#346](https://github.com/MoonchildProductions/moebius/pull/346) (DevTools: Storage - trim port from hosts)
 * [moebius#348](https://github.com/MoonchildProductions/moebius/pull/348) (DevTools: gcli commands - `help cmd` and `cmd refresh`)
-  * ...but without this fix: [moebius#348#diff-553bde819621872559d21fda69c31ef1R94](https://github.com/MoonchildProductions/moebius/pull/348/files#diff-553bde819621872559d21fda69c31ef1R94) (FF53+ - does not apply)
+  * ...without this fix: [moebius#348#diff-553bde819621872559d21fda69c31ef1R94](https://github.com/MoonchildProductions/moebius/pull/348/files#diff-553bde819621872559d21fda69c31ef1R94) (FF53+ - does not apply)
 * [moebius#350](https://github.com/MoonchildProductions/moebius/pull/350) (DevTools: Storage - don't display storage-sidebar)
 * [moebius#352](https://github.com/MoonchildProductions/moebius/pull/352) (DevTools: Network - `Open in New Tab`)
 * [moebius@tree#devtools_storage_refresh_1](https://github.com/janekptacijarabaci/moebius/tree/devtools_storage_refresh_1) (DevTools: Storage - refresh)
