@@ -40,20 +40,32 @@
   * Are `Software\Mozilla\` and `Software\\Mozilla\\` correct?
     * [xref#"Software\\Mozilla\\"](http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5CMozilla%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk)
     * [xref#"Software\\\\Mozilla\\\\"](http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5C%5C%5CMozilla%5C%5C%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk)
-  * [UXP@commit#3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981](https://github.com/MoonchildProductions/UXP/commit/3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981)
+  * ~~[UXP@commit#3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981](https://github.com/MoonchildProductions/UXP/commit/3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981)~~
+    * ~~[UXP@commit#170b82c2e254d3aa9b4e5f31f26dc89283a472a6](https://github.com/MoonchildProductions/UXP/commit/170b82c2e254d3aa9b4e5f31f26dc89283a472a6#diff-096f7eaa9671b01708fe874bab3a25d8R15)~~
+
+  * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-d3260d0a1680923ce13d1073f6c99c61R8)
+  * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-e8927c21532195b7e9a9cd82b7dc35ba)
+  * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R393)
+  * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R775)
+  * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R779)
 
 * __or__
 
-* [moebius#98](https://github.com/MoonchildProductions/moebius/issues/98)
-  * [moebius@commit#e1d8eea7a6f423c920324360eb54f61cb2cad363](https://github.com/MoonchildProductions/moebius/commit/e1d8eea7a6f423c920324360eb54f61cb2cad363)
+* ~~[moebius#98](https://github.com/MoonchildProductions/moebius/issues/98)~~
+  * ~~[moebius@commit#e1d8eea7a6f423c920324360eb54f61cb2cad363](https://github.com/MoonchildProductions/moebius/commit/e1d8eea7a6f423c920324360eb54f61cb2cad363)~~
+  * ~~[UXP@commit#8723b9da9380cc50a3dbe946860eafe77b3541fe](https://github.com/MoonchildProductions/UXP/commit/8723b9da9380cc50a3dbe946860eafe77b3541fe)~~
 * [moebius#104](https://github.com/MoonchildProductions/moebius/issues/104)
   * [moebius@commit#bdfbbe7916eaac5c52c79ccec93691312913e734](https://github.com/MoonchildProductions/moebius/commit/bdfbbe7916eaac5c52c79ccec93691312913e734)
-* [moebius#170](https://github.com/MoonchildProductions/moebius/issues/170)
-  * [moebius@commit#a1685e0e934c4cb1d6db29a030f6067608943e29](https://github.com/MoonchildProductions/moebius/commit/a1685e0e934c4cb1d6db29a030f6067608943e29)
+* ~~[moebius#170](https://github.com/MoonchildProductions/moebius/issues/170)~~
+  * ~~[moebius@commit#a1685e0e934c4cb1d6db29a030f6067608943e29](https://github.com/MoonchildProductions/moebius/commit/a1685e0e934c4cb1d6db29a030f6067608943e29)~~
+  * ~~[UXP@commit#aa752bce480514310b04a8cb05fe0faa9de85a5c](https://github.com/MoonchildProductions/UXP/commit/aa752bce480514310b04a8cb05fe0faa9de85a5c)~~
 * [moebius#271](https://github.com/MoonchildProductions/moebius/issues/271)
   * [moebius@commit#cdef1d75eabfe6927aa0f4e0c18869653c9f1955](https://github.com/MoonchildProductions/moebius/commit/cdef1d75eabfe6927aa0f4e0c18869653c9f1955)
-  * [moebius@commit#a3dbd8e5b1da0277e6bee31d5ff560cd6645539e](https://github.com/MoonchildProductions/moebius/commit/a3dbd8e5b1da0277e6bee31d5ff560cd6645539e)
-  * [moebius@commit#2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5](https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5)
+  * ~~[moebius@commit#a3dbd8e5b1da0277e6bee31d5ff560cd6645539e](https://github.com/MoonchildProductions/moebius/commit/a3dbd8e5b1da0277e6bee31d5ff560cd6645539e)~~
+    * ~~[UXP@commit#a1aed76b5f709e4139f0165f3614b89fa1d93f0d](https://github.com/MoonchildProductions/UXP/commit/a1aed76b5f709e4139f0165f3614b89fa1d93f0d)~~
+    * ~~[UXP@commit#3cdef72da397f3878dfb24a91281ddeaf0eece37](https://github.com/MoonchildProductions/UXP/commit/3cdef72da397f3878dfb24a91281ddeaf0eece37)~~
+  * ~~[moebius@commit#2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5](https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5)~~
+    * ~~[UXP@commit#afb673f1b21279c0b2dbe79cd8d738b029e6f376](https://github.com/MoonchildProductions/UXP/commit/afb673f1b21279c0b2dbe79cd8d738b029e6f376)~~
 
 ## 2) Application/Toolkit, DevTools
 * [UXP@tree#ForgetAboutSite_1](https://github.com/janekptacijarabaci/UXP/tree/ForgetAboutSite_1)
@@ -195,7 +207,8 @@
 * [moebius#187](https://github.com/MoonchildProductions/moebius/pull/187) (DOM - `nsIContentPolicy` - context (document))
 * [moebius#191](https://github.com/MoonchildProductions/moebius/pull/191) (HTML - table - editor (contenteditable))
 * [moebius#195](https://github.com/MoonchildProductions/moebius/pull/195) (DOM - PointerEvent)
-* [moebius#211](https://github.com/MoonchildProductions/moebius/pull/211) (HTTP - two (and more) extensions together - http resume - crashes)
+* ~~[moebius#211](https://github.com/MoonchildProductions/moebius/pull/211) (HTTP - two (and more) extensions together - http resume - crashes)~~
+  * ~~[UXP@commit#83c4b04a70d2319d4c292e7aa0c8872e7c1cd7fa](https://github.com/MoonchildProductions/UXP/commit/83c4b04a70d2319d4c292e7aa0c8872e7c1cd7fa)~~
 * [moebius#223](https://github.com/MoonchildProductions/moebius/pull/223) (DOM - consider blocking top level window data: URIs - 1/5)
 * [moebius#224](https://github.com/MoonchildProductions/moebius/pull/224) (DOM - consider blocking top level window data: URIs - 2/5)
 * [moebius#226](https://github.com/MoonchildProductions/moebius/pull/226) (DOM - consider blocking top level window data: URIs - 3/5)
