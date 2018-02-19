@@ -73,6 +73,8 @@
   * [moebius#37](https://github.com/MoonchildProductions/moebius/pull/37) (Application/Toolkit: ForgetAboutSite; + fix: `ReferenceError: httpsURI is not defined`)
 * [moebius#40](https://github.com/MoonchildProductions/moebius/pull/40) (Application/Toolkit: Build - the updater)
   * [Pale-Moon@commit#61ce72d7ad1702a784960680e1f4bff16db53a04](https://github.com/MoonchildProductions/Pale-Moon/commit/61ce72d7ad1702a784960680e1f4bff16db53a04)
+    * ~~[UXP@commit#0f99df52d5309158c7b916581c5a79496b1844db](https://github.com/MoonchildProductions/UXP/commit/0f99df52d5309158c7b916581c5a79496b1844db)~~
+    * [missing fix - `*`](https://github.com/MoonchildProductions/UXP/blob/Checkpoint_1/toolkit/content/jar.mn#L31)
 * ~~[moebius#41](https://github.com/MoonchildProductions/moebius/pull/41) (Application/Toolkit: Places - bookmarks)~~
   * ~~[UXP@commit#442e2e04efa366a08f6b278e5241d53ba85d1d04](https://github.com/MoonchildProductions/UXP/commit/442e2e04efa366a08f6b278e5241d53ba85d1d04)~~
 * ~~[moebius#42](https://github.com/MoonchildProductions/moebius/pull/42) (Application/Toolkit: `about:license`)~~
