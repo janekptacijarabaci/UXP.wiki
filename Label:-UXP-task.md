@@ -12,14 +12,14 @@
     * [Bug 1142224](https://bugzilla.mozilla.org/show_bug.cgi?id=1142224)
 * [UXP@tree#_native_52ESR_html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_html_input_datetime_1) (HTML - input - support for `datetime` - 1/2)
   * [Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)
-    * Not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
+    * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
       * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
   * [Bug 1283385](https://bugzilla.mozilla.org/show_bug.cgi?id=1283385)
   * [Bug 1323109](https://bugzilla.mozilla.org/show_bug.cgi?id=1323109)
   * [Bug 1314544](https://bugzilla.mozilla.org/show_bug.cgi?id=1314544)
   * [Bug 1286182](https://bugzilla.mozilla.org/show_bug.cgi?id=1286182)
   * [Bug 1325922](https://bugzilla.mozilla.org/show_bug.cgi?id=1325922)
-    * Not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
+    * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
       * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
   * [Bug 1320225](https://bugzilla.mozilla.org/show_bug.cgi?id=1320225)
   * [Bug 1341190](https://bugzilla.mozilla.org/show_bug.cgi?id=1341190)
@@ -43,12 +43,6 @@
   * ~~[UXP@commit#3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981](https://github.com/MoonchildProductions/UXP/commit/3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981)~~
     * ~~[UXP@commit#170b82c2e254d3aa9b4e5f31f26dc89283a472a6](https://github.com/MoonchildProductions/UXP/commit/170b82c2e254d3aa9b4e5f31f26dc89283a472a6#diff-096f7eaa9671b01708fe874bab3a25d8R15)~~
 
-  * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-d3260d0a1680923ce13d1073f6c99c61R8)
-  * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-e8927c21532195b7e9a9cd82b7dc35ba)
-  * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R393)
-  * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R775)
-  * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R779)
-
 * __or__
 
 * ~~[moebius#98](https://github.com/MoonchildProductions/moebius/issues/98)~~
@@ -61,6 +55,11 @@
   * ~~[UXP@commit#aa752bce480514310b04a8cb05fe0faa9de85a5c](https://github.com/MoonchildProductions/UXP/commit/aa752bce480514310b04a8cb05fe0faa9de85a5c)~~
 * [moebius#271](https://github.com/MoonchildProductions/moebius/issues/271)
   * [moebius@commit#cdef1d75eabfe6927aa0f4e0c18869653c9f1955](https://github.com/MoonchildProductions/moebius/commit/cdef1d75eabfe6927aa0f4e0c18869653c9f1955)
+    * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-d3260d0a1680923ce13d1073f6c99c61R8)
+    * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-e8927c21532195b7e9a9cd82b7dc35ba)
+    * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R393)
+    * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R775)
+    * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R779)
   * ~~[moebius@commit#a3dbd8e5b1da0277e6bee31d5ff560cd6645539e](https://github.com/MoonchildProductions/moebius/commit/a3dbd8e5b1da0277e6bee31d5ff560cd6645539e)~~
     * ~~[UXP@commit#a1aed76b5f709e4139f0165f3614b89fa1d93f0d](https://github.com/MoonchildProductions/UXP/commit/a1aed76b5f709e4139f0165f3614b89fa1d93f0d)~~
     * ~~[UXP@commit#3cdef72da397f3878dfb24a91281ddeaf0eece37](https://github.com/MoonchildProductions/UXP/commit/3cdef72da397f3878dfb24a91281ddeaf0eece37)~~
