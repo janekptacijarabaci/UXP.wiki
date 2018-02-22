@@ -100,8 +100,8 @@
   * ~~[UXP#7](https://github.com/MoonchildProductions/UXP/pull/7)~~
 * [moebius#93](https://github.com/MoonchildProductions/moebius/pull/93) (DevTools: Network - transferred size, `DOMContentLoaded` and `load`)
 * [moebius#95](https://github.com/MoonchildProductions/moebius/pull/95) (DevTools: Inspector - `data:` URL source links)
-* [moebius#108](https://github.com/MoonchildProductions/moebius/pull/108) (Application/Toolkit: `about:preferences#general` homepage)
-  * Not fixed: [UXP@commit#cff4a7d0b65b9cfe272d72f7a26e3dcc33ea0a03](https://github.com/MoonchildProductions/UXP/commit/cff4a7d0b65b9cfe272d72f7a26e3dcc33ea0a03)
+* ~~[moebius#108](https://github.com/MoonchildProductions/moebius/pull/108) (Application/Toolkit: `about:preferences#general` homepage)~~
+  * ~~[UXP@commit#cff4a7d0b65b9cfe272d72f7a26e3dcc33ea0a03](https://github.com/MoonchildProductions/UXP/commit/cff4a7d0b65b9cfe272d72f7a26e3dcc33ea0a03)~~
 * [moebius#111](https://github.com/MoonchildProductions/moebius/pull/111) (Application/Toolkit: Places - bookmarks - the context menu)
   * Not fixed: [UXP@commit#f3f9b7b06e37f870463a5f2196457cca6b10d700](https://github.com/MoonchildProductions/UXP/commit/f3f9b7b06e37f870463a5f2196457cca6b10d700)
 * [moebius#112](https://github.com/MoonchildProductions/moebius/pull/112) (DevTools: Browser Console - restore sessions)
