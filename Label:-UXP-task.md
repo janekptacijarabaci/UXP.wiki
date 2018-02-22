@@ -191,11 +191,11 @@
   * ~~[UXP@commit#a06ce3f03b260d59199dba7e01ea8afb3de1ef59](https://github.com/MoonchildProductions/UXP/commit/a06ce3f03b260d59199dba7e01ea8afb3de1ef59)~~
 * ~~[moebius#101](https://github.com/MoonchildProductions/moebius/pull/101) (CSP 3 - `nonce` attribute applied to `<img>`)~~
   * ~~[UXP@commit#b4dac5093a75a024643b93aef88758770df73c55](https://github.com/MoonchildProductions/UXP/commit/b4dac5093a75a024643b93aef88758770df73c55)~~
-* [moebius#102](https://github.com/MoonchildProductions/moebius/pull/102) (CSP 2/3 - IDN in `connect-src`; CSP - `connect-src` `self` (`https:`, `wss:`))
+* ~~[moebius#102](https://github.com/MoonchildProductions/moebius/pull/102) (CSP 2/3 - IDN in `connect-src`; CSP - `connect-src` `self` (`https:`, `wss:`))~~
   * ~~[UXP@commit#cdcfbde10dbcf0fab0630d5ee0146be45d7a6572](https://github.com/MoonchildProductions/UXP/commit/cdcfbde10dbcf0fab0630d5ee0146be45d7a6572)~~
   * ~~[UXP@commit#896e23c20eba71bffa77cb0874b9b341e1b6c264](https://github.com/MoonchildProductions/UXP/commit/896e23c20eba71bffa77cb0874b9b341e1b6c264)~~
 * [moebius#106](https://github.com/MoonchildProductions/moebius/pull/106) (SVG - CanvasImageSource)
-* [moebius#109](https://github.com/MoonchildProductions/moebius/pull/109) (Plugins - cross-origin iframe hides Flash from `navigator.plugins` even)
+* ~~[moebius#109](https://github.com/MoonchildProductions/moebius/pull/109) (Plugins - cross-origin iframe hides Flash from `navigator.plugins` even)~~
   * ~~[UXP@commit#6bb68deb2a1de8e2a54ffb6cfefa2d6eebb883ef](https://github.com/MoonchildProductions/UXP/commit/6bb68deb2a1de8e2a54ffb6cfefa2d6eebb883ef)~~
 * [moebius#110](https://github.com/MoonchildProductions/moebius/pull/110) (HTML - input - datetime - Datepicker shows incorrect month)
 * [moebius#119](https://github.com/MoonchildProductions/moebius/pull/119) ((Windows) Security - Certificate Stores - NSSCertDBTrustDomain allows end-entities)
