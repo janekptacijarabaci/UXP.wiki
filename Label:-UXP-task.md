@@ -101,7 +101,9 @@
 * [moebius#93](https://github.com/MoonchildProductions/moebius/pull/93) (DevTools: Network - transferred size, `DOMContentLoaded` and `load`)
 * [moebius#95](https://github.com/MoonchildProductions/moebius/pull/95) (DevTools: Inspector - `data:` URL source links)
 * [moebius#108](https://github.com/MoonchildProductions/moebius/pull/108) (Application/Toolkit: `about:preferences#general` homepage)
+  * Not fixed: [UXP@commit#cff4a7d0b65b9cfe272d72f7a26e3dcc33ea0a03](https://github.com/MoonchildProductions/UXP/commit/cff4a7d0b65b9cfe272d72f7a26e3dcc33ea0a03)
 * [moebius#111](https://github.com/MoonchildProductions/moebius/pull/111) (Application/Toolkit: Places - bookmarks - the context menu)
+  * Not fixed: [UXP@commit#f3f9b7b06e37f870463a5f2196457cca6b10d700](https://github.com/MoonchildProductions/UXP/commit/f3f9b7b06e37f870463a5f2196457cca6b10d700)
 * [moebius#112](https://github.com/MoonchildProductions/moebius/pull/112) (DevTools: Browser Console - restore sessions)
 * [moebius#113](https://github.com/MoonchildProductions/moebius/pull/113) (DevTools: Network - security)
 * [moebius#116](https://github.com/MoonchildProductions/moebius/pull/116) (DevTools: Network - the `secureConnectionStart`/the PerformanceTiming)
@@ -183,12 +185,18 @@
   * \+ [Bug 1342315](https://bugzilla.mozilla.org/show_bug.cgi?id=1342315)
 * [moebius#92](https://github.com/MoonchildProductions/moebius/pull/92) (HTML - input - support for `datetime` - 2/2)
 * [moebius#97](https://github.com/MoonchildProductions/moebius/pull/97) (JS - Object - TypeError mentioning file and property name)
-* [moebius#99](https://github.com/MoonchildProductions/moebius/pull/99) (CSP 2 - ignore `(x-)frame-options` if CSP with frame-ancestors directive exists)
-* [moebius#100](https://github.com/MoonchildProductions/moebius/pull/100) (CSP - missing spec on `upgrade-insecure-requests`)
-* [moebius#101](https://github.com/MoonchildProductions/moebius/pull/101) (CSP 3 - `nonce` attribute applied to `<img>`)
+* ~~[moebius#99](https://github.com/MoonchildProductions/moebius/pull/99) (CSP 2 - ignore `(x-)frame-options` if CSP with frame-ancestors directive exists)~~
+  * ~~[UXP@commit#62d535967977ea64884e4418d78f1dc245e682e1](https://github.com/MoonchildProductions/UXP/commit/62d535967977ea64884e4418d78f1dc245e682e1)~~
+* ~~[moebius#100](https://github.com/MoonchildProductions/moebius/pull/100) (CSP - missing spec on `upgrade-insecure-requests`)~~
+  * ~~[UXP@commit#a06ce3f03b260d59199dba7e01ea8afb3de1ef59](https://github.com/MoonchildProductions/UXP/commit/a06ce3f03b260d59199dba7e01ea8afb3de1ef59)~~
+* ~~[moebius#101](https://github.com/MoonchildProductions/moebius/pull/101) (CSP 3 - `nonce` attribute applied to `<img>`)~~
+  * ~~[UXP@commit#b4dac5093a75a024643b93aef88758770df73c55](https://github.com/MoonchildProductions/UXP/commit/b4dac5093a75a024643b93aef88758770df73c55)~~
 * [moebius#102](https://github.com/MoonchildProductions/moebius/pull/102) (CSP 2/3 - IDN in `connect-src`; CSP - `connect-src` `self` (`https:`, `wss:`))
+  * ~~[UXP@commit#cdcfbde10dbcf0fab0630d5ee0146be45d7a6572](https://github.com/MoonchildProductions/UXP/commit/cdcfbde10dbcf0fab0630d5ee0146be45d7a6572)~~
+  * ~~[UXP@commit#896e23c20eba71bffa77cb0874b9b341e1b6c264](https://github.com/MoonchildProductions/UXP/commit/896e23c20eba71bffa77cb0874b9b341e1b6c264)~~
 * [moebius#106](https://github.com/MoonchildProductions/moebius/pull/106) (SVG - CanvasImageSource)
 * [moebius#109](https://github.com/MoonchildProductions/moebius/pull/109) (Plugins - cross-origin iframe hides Flash from `navigator.plugins` even)
+  * ~~[UXP@commit#6bb68deb2a1de8e2a54ffb6cfefa2d6eebb883ef](https://github.com/MoonchildProductions/UXP/commit/6bb68deb2a1de8e2a54ffb6cfefa2d6eebb883ef)~~
 * [moebius#110](https://github.com/MoonchildProductions/moebius/pull/110) (HTML - input - datetime - Datepicker shows incorrect month)
 * [moebius#119](https://github.com/MoonchildProductions/moebius/pull/119) ((Windows) Security - Certificate Stores - NSSCertDBTrustDomain allows end-entities)
 * [moebius#121](https://github.com/MoonchildProductions/moebius/pull/121) (JS - DOM - Selection API - `getSelection()`)
@@ -229,7 +237,8 @@
 * [Pale-Moon#588](https://github.com/MoonchildProductions/Pale-Moon/pull/588) (Print preview)
 * [Pale-Moon#645](https://github.com/MoonchildProductions/Pale-Moon/pull/645) (DevTools: Storage)
 * [Pale-Moon#669](https://github.com/MoonchildProductions/Pale-Moon/pull/669) (`about:licence`)
-* [Pale-Moon#736](https://github.com/MoonchildProductions/Pale-Moon/pull/736) (DevTools: Telemetry)
+* ~~[Pale-Moon#736](https://github.com/MoonchildProductions/Pale-Moon/pull/736) (DevTools: Telemetry)~~
+  * ~~[UXP#21](https://github.com/MoonchildProductions/UXP/issues/21)~~
 * ~~[Pale-Moon#873](https://github.com/MoonchildProductions/Pale-Moon/pull/873) (Navigator - the useragent)~~
   * ~~[UXP@commit#3458dde44f5693ef2c1c2ff8b056fc1f4022701d](https://github.com/MoonchildProductions/UXP/commit/3458dde44f5693ef2c1c2ff8b056fc1f4022701d)~~
 * [Pale-Moon#903](https://github.com/MoonchildProductions/Pale-Moon/pull/903) (Customizable toolbars)
