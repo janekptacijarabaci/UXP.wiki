@@ -103,8 +103,9 @@
 * [moebius#95](https://github.com/MoonchildProductions/moebius/pull/95) (DevTools: Inspector - `data:` URL source links)
 * ~~[moebius#108](https://github.com/MoonchildProductions/moebius/pull/108) (Application/Toolkit: `about:preferences#general` homepage)~~
   * ~~[UXP@commit#cff4a7d0b65b9cfe272d72f7a26e3dcc33ea0a03](https://github.com/MoonchildProductions/UXP/commit/cff4a7d0b65b9cfe272d72f7a26e3dcc33ea0a03)~~
-* [moebius#111](https://github.com/MoonchildProductions/moebius/pull/111) (Application/Toolkit: Places - bookmarks - the context menu)
-  * Not fixed: [UXP@commit#f3f9b7b06e37f870463a5f2196457cca6b10d700](https://github.com/MoonchildProductions/UXP/commit/f3f9b7b06e37f870463a5f2196457cca6b10d700)
+* ~~[moebius#111](https://github.com/MoonchildProductions/moebius/pull/111) (Application/Toolkit: Places - bookmarks - the context menu)~~
+  * ~~Not fixed: [UXP@commit#f3f9b7b06e37f870463a5f2196457cca6b10d700](https://github.com/MoonchildProductions/UXP/commit/f3f9b7b06e37f870463a5f2196457cca6b10d700)~~
+  * ~~[UXP@commit#7eb2c156ba826a0ebf05db56a9fccf46094478ea](https://github.com/MoonchildProductions/UXP/commit/7eb2c156ba826a0ebf05db56a9fccf46094478ea)~~
 * [moebius#112](https://github.com/MoonchildProductions/moebius/pull/112) (DevTools: Browser Console - restore sessions)
 * [moebius#113](https://github.com/MoonchildProductions/moebius/pull/113) (DevTools: Network - security)
 * [moebius#116](https://github.com/MoonchildProductions/moebius/pull/116) (DevTools: Network - the `secureConnectionStart`/the PerformanceTiming)
