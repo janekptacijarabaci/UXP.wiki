@@ -65,6 +65,7 @@
     * ~~[UXP@commit#3cdef72da397f3878dfb24a91281ddeaf0eece37](https://github.com/MoonchildProductions/UXP/commit/3cdef72da397f3878dfb24a91281ddeaf0eece37)~~
   * ~~[moebius@commit#2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5](https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5)~~
     * ~~[UXP@commit#afb673f1b21279c0b2dbe79cd8d738b029e6f376](https://github.com/MoonchildProductions/UXP/commit/afb673f1b21279c0b2dbe79cd8d738b029e6f376)~~
+* `[drive]:\[path]\toolkit\mozapps\webextensions\content/extensions.js: WARNING: no preprocessor directives found`
 
 ## 2) Application/Toolkit, DevTools
 * [UXP@tree#ForgetAboutSite_1](https://github.com/janekptacijarabaci/UXP/tree/ForgetAboutSite_1)
