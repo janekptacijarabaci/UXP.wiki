@@ -65,7 +65,6 @@
     * ~~[UXP@commit#3cdef72da397f3878dfb24a91281ddeaf0eece37](https://github.com/MoonchildProductions/UXP/commit/3cdef72da397f3878dfb24a91281ddeaf0eece37)~~
   * ~~[moebius@commit#2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5](https://github.com/MoonchildProductions/moebius/commit/2f2a5041bea1a9ebd17f0cc465ba10ae64267bd5)~~
     * ~~[UXP@commit#afb673f1b21279c0b2dbe79cd8d738b029e6f376](https://github.com/MoonchildProductions/UXP/commit/afb673f1b21279c0b2dbe79cd8d738b029e6f376)~~
-* `[drive]:\[path]\toolkit\mozapps\webextensions\content/extensions.js: WARNING: no preprocessor directives found`
 
 ## 2) Application/Toolkit, DevTools
 * [UXP@tree#ForgetAboutSite_1](https://github.com/janekptacijarabaci/UXP/tree/ForgetAboutSite_1)
@@ -233,7 +232,17 @@
 
 ---
 
-## 5) Old UXP-task
+## 5) Build warnings
+
+* `[drive]:\[path]\toolkit\mozapps\webextensions\content/extensions.js: WARNING: no preprocessor directives found`
+  * [UXP#jar.mn](https://github.com/MoonchildProductions/UXP/blob/TLS-1.3/toolkit/mozapps/webextensions/jar.mn#L10)
+* `warning: interface 'nsISelectionPrivate' is scriptable but derives from non-scriptable 'nsISelection', ../../../dist/idl/nsISelectionPrivate.idl`
+  * [Bug 1216885](https://bugzilla.mozilla.org/show_bug.cgi?id=1216885)
+  * [Bug 338865](https://bugzilla.mozilla.org/show_bug.cgi?id=338865)
+
+---
+
+## 6) Old UXP-task
 * [Pale-Moon#335](https://github.com/MoonchildProductions/Pale-Moon/pull/335) (Download API)
 * [Pale-Moon#583](https://github.com/MoonchildProductions/Pale-Moon/pull/583) (Plugin placeholder image/text)
 * [Pale-Moon#588](https://github.com/MoonchildProductions/Pale-Moon/pull/588) (Print preview)
