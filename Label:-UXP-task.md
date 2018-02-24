@@ -10,7 +10,22 @@
     * [Bug 1304044](https://bugzilla.mozilla.org/show_bug.cgi?id=1304044)
 * [UXP@tree#_native_52ESR_xulWidgets_menulist_editable_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_xulWidgets_menulist_editable_1)
   * [Pale-Moon#1203](https://github.com/MoonchildProductions/Pale-Moon/pull/1203) (Application/Toolkit: Places - livemarks - `menulist.xml`)
-    * [Bug 1142224](https://bugzilla.mozilla.org/show_bug.cgi?id=1142224)
+    * [Bug 1142224](https://bugzilla.mozilla.org/show_bug.cgi?id=1142224) - an example:
+```
+<?xml version="1.0"?>
+<overlay xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul">
+<!-- dom.allow_XUL_XBL_for_file = true (temporary) -->
+<menulist editable="true" oncommand="this.editable=false;" style="width: 300px; max-height: 50px;">
+  <menupopup>
+    <menuitem label="option 1" value="1"/>
+    <menuitem label="option 2" value="2"/>
+    <menuitem label="option 3" value="3"/>
+    <menuitem label="option 4" value="4"/>
+  </menupopup>
+</menulist>
+</overlay>
+```
+
 * [UXP@tree#_native_52ESR_html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_html_input_datetime_1) (HTML - input - support for `datetime` - 1/2)
   * [Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)
     * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
