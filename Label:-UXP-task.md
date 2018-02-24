@@ -1,7 +1,8 @@
 ## 0) Native in [moebius](https://github.com/MoonchildProductions/moebius)
-* [UXP@tree#_native_52ESR_http_events_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_http_events_1)
-  * [Pale-Moon#1055](https://github.com/MoonchildProductions/Pale-Moon/pull/1055) (Core: Security - TLS 1.3 - base - 1/2)
-    * [Bug 1340164](https://bugzilla.mozilla.org/show_bug.cgi?id=1340164)
+* ~~[UXP@tree#_native_52ESR_http_events_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_http_events_1)~~
+  * ~~[Pale-Moon#1055](https://github.com/MoonchildProductions/Pale-Moon/pull/1055) (Core: Security - TLS 1.3 - base - 1/2)~~
+    * ~~[Bug 1340164](https://bugzilla.mozilla.org/show_bug.cgi?id=1340164)~~
+  * ~~[UXP@commit#b884cfd05e35ba96f26a864408d9cd67b913a13b](https://github.com/MoonchildProductions/UXP/commit/b884cfd05e35ba96f26a864408d9cd67b913a13b)~~
 * [UXP@tree#_native_52ESR_instanceof_negations_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_instanceof_negations_1)
   * [Pale-Moon#1173](https://github.com/MoonchildProductions/Pale-Moon/pull/1173) (Application/Toolkit: Unsafe `instanceof` negations)
 * [UXP@tree#_native_52ESR_events_auxclick_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_events_auxclick_1)
@@ -33,6 +34,7 @@
 ## 1) Installer bustage (Basilisk, then Pale Moon)
 
 * [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227)
+* [appname.bmp](http://xref.palemoon.org/uxp-trunk/find?string=appname.bmp)
 
 * __\+__
 
@@ -160,9 +162,13 @@
 * [moebius#52](https://github.com/MoonchildProductions/moebius/pull/52) (JS - `window.pageYOffset/pageXOffset/scrollX/scrollY` double)
 * [moebius#53](https://github.com/MoonchildProductions/moebius/pull/53) (HTML - input - dynamic `maxlength`)
 * [moebius#56](https://github.com/MoonchildProductions/moebius/pull/56) (DataTransfer - pasting image from clipboard)
-* [moebius#62](https://github.com/MoonchildProductions/moebius/pull/62) (Security - TLS 1.3 - base - 2/2)
-  * \+ [Bug 1420060](https://bugzilla.mozilla.org/show_bug.cgi?id=1420060)
-    * [UXP#15#issuecomment-364631782](https://github.com/MoonchildProductions/UXP/issues/15#issuecomment-364631782)
+* ~~[moebius#62](https://github.com/MoonchildProductions/moebius/pull/62) (Security - TLS 1.3 - base - 2/2)~~
+  * ~~\+ [Bug 1420060](https://bugzilla.mozilla.org/show_bug.cgi?id=1420060)~~
+    * ~~[UXP#15#issuecomment-364631782](https://github.com/MoonchildProductions/UXP/issues/15#issuecomment-364631782)~~
+    * ~~[UXP@commit#8781f745556be5d7402d0f3adc67ecfe32fe04a0](https://github.com/MoonchildProductions/UXP/commit/8781f745556be5d7402d0f3adc67ecfe32fe04a0)~~
+    * ~~[UXP@commit#f1a0f0a56fdd0fc39f255174ce08c06b91c66c94](https://github.com/MoonchildProductions/UXP/commit/f1a0f0a56fdd0fc39f255174ce08c06b91c66c94)~~
+    * ~~[UXP@commit#a910f57af64271e391c1fb33cbdd97da1ddfe2d6](https://github.com/MoonchildProductions/UXP/commit/a910f57af64271e391c1fb33cbdd97da1ddfe2d6)~~
+  * ~~[UXP@commit#b884cfd05e35ba96f26a864408d9cd67b913a13b](https://github.com/MoonchildProductions/UXP/commit/71119b4926181014e35094de9b8c48ed87be446c)~~
 * [moebius#71](https://github.com/MoonchildProductions/moebius/pull/71) (DOM - Pointer Events)
 * [moebius#73](https://github.com/MoonchildProductions/moebius/pull/73) (DOM - `window.requestIdleCallback`)
 * [moebius#76](https://github.com/MoonchildProductions/moebius/pull/76) (JS - DOM - Selection API - crashes)
