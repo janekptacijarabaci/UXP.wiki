@@ -15,7 +15,8 @@
 <?xml version="1.0"?>
 <overlay xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul">
 <!-- dom.allow_XUL_XBL_for_file = true (temporary) -->
-<menulist editable="true" oncommand="this.editable=false;" style="width: 300px; max-height: 50px;">
+<menulist editable="true" oncommand="this.editable=false;"
+          style="width: 300px; max-height: 50px;">
   <menupopup>
     <menuitem label="option 1" value="1"/>
     <menuitem label="option 2" value="2"/>
