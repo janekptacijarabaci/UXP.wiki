@@ -101,6 +101,7 @@
 * [moebius#46](https://github.com/MoonchildProductions/moebius/pull/46) (Application/Toolkit: Notifications - Desktop Notifications)
 * [moebius#47](https://github.com/MoonchildProductions/moebius/pull/47) (Application/Toolkit: Crypto Services (utils) - SHA224-512)
 * [moebius#50](https://github.com/MoonchildProductions/moebius/pull/50) (DevTools: Scratchpad - `Reload and Run`)
+  * Not fixed: [UXP@commit#a80b5f2728fdb0d2eaeace78528ea8c64427d39e](https://github.com/MoonchildProductions/UXP/commit/a80b5f2728fdb0d2eaeace78528ea8c64427d39e)
 * [moebius#54](https://github.com/MoonchildProductions/moebius/pull/54) (DevTools: Inspector - tooltip get element width/height)
 * [moebius#55](https://github.com/MoonchildProductions/moebius/pull/55) (DevTools: gcli commands - cookie; + fix typo: `gcli.` vs. `l10n.`)
   * ~~\+ [moebius@commit#dbfcdcda8a4fa44d066469543743f6371801664a](https://github.com/MoonchildProductions/moebius/commit/dbfcdcda8a4fa44d066469543743f6371801664a)~~
