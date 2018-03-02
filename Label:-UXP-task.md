@@ -265,6 +265,8 @@
 
 ## 5) Build warnings
 
+* `[drive]:/[path]/browser/components/BrowserComponents.manifest: WARNING: no useful preprocessor directives found`
+  * [UXP#moz.build](http://xref.palemoon.org/uxp-trunk/source/browser/components/moz.build#41)
 * `[drive]:\[path]\toolkit\mozapps\webextensions\content/extensions.js: WARNING: no preprocessor directives found`
   * [UXP#jar.mn](https://github.com/MoonchildProductions/UXP/blob/TLS-1.3/toolkit/mozapps/webextensions/jar.mn#L10)
 * `warning: interface 'nsISelectionPrivate' is scriptable but derives from non-scriptable 'nsISelection', ../../../dist/idl/nsISelectionPrivate.idl`
