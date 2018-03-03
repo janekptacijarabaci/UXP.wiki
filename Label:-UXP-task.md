@@ -127,7 +127,7 @@
   * ~~\+ [Bug 1309194](https://bugzilla.mozilla.org/show_bug.cgi?id=1309194)~~
   * ~~\+ [Bug 1317205](https://bugzilla.mozilla.org/show_bug.cgi?id=1317205)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
-  * ~~A note - not implemented: `DOMContentLoaded` and `load` ([Bug 1309866](https://bugzilla.mozilla.org/show_bug.cgi?id=1309866))~~
+  * ~~[UXP#36](https://github.com/MoonchildProductions/UXP/pull/36)~~
 * ~~[moebius#95](https://github.com/MoonchildProductions/moebius/pull/95) (DevTools: Inspector - `data:` URL source links)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#108](https://github.com/MoonchildProductions/moebius/pull/108) (Application/Toolkit: `about:preferences#general` homepage)~~
@@ -177,21 +177,25 @@
 * [moebius#304](https://github.com/MoonchildProductions/moebius/pull/304) (Application/Toolkit: ReaderMode - don't try to use `doc` reference)
 * ~~[moebius#323](https://github.com/MoonchildProductions/moebius/pull/323) (DevTools: Network - raw headers - the Status Line)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
-* [moebius#337](https://github.com/MoonchildProductions/moebius/pull/337) (DevTools: Storage - remove all session cookies)
-  * \+ [Bug 1146194](https://bugzilla.mozilla.org/show_bug.cgi?id=1146194)
-  * \+ [Bug 1276339](https://bugzilla.mozilla.org/show_bug.cgi?id=1276339)
-  * \+ [Bug 1320362](https://bugzilla.mozilla.org/show_bug.cgi?id=1320362)
-  * \+ [Bug 1334252](https://bugzilla.mozilla.org/show_bug.cgi?id=1334252)
-  * \+ [Bug 1321820](https://bugzilla.mozilla.org/show_bug.cgi?id=1321820)
-* [moebius#339](https://github.com/MoonchildProductions/moebius/pull/339) (DevTools: Storage - add cookies, local and session storage)
-* [moebius#342](https://github.com/MoonchildProductions/moebius/pull/342) (DevTools: Storage - not sorted correctly)
+* ~~[moebius#337](https://github.com/MoonchildProductions/moebius/pull/337) (DevTools: Storage - remove all session cookies)~~
+  * ~~\+ [Bug 1146194](https://bugzilla.mozilla.org/show_bug.cgi?id=1146194)~~
+  * ~~\+ [Bug 1276339](https://bugzilla.mozilla.org/show_bug.cgi?id=1276339)~~
+  * ~~\+ [Bug 1320362](https://bugzilla.mozilla.org/show_bug.cgi?id=1320362)~~
+  * ~~\+ [Bug 1334252](https://bugzilla.mozilla.org/show_bug.cgi?id=1334252)~~
+  * ~~\+ [Bug 1321820](https://bugzilla.mozilla.org/show_bug.cgi?id=1321820)~~
+  * ~~[UXP#36](https://github.com/MoonchildProductions/UXP/pull/36)~~
+* ~~[moebius#339](https://github.com/MoonchildProductions/moebius/pull/339) (DevTools: Storage - add cookies, local and session storage)~~
+  * ~~[UXP#36](https://github.com/MoonchildProductions/UXP/pull/36)~~
+* ~~[moebius#342](https://github.com/MoonchildProductions/moebius/pull/342) (DevTools: Storage - not sorted correctly)~~
+  * ~~[UXP#36](https://github.com/MoonchildProductions/UXP/pull/36)~~
 * [moebius#346](https://github.com/MoonchildProductions/moebius/pull/346) (DevTools: Storage - trim port from hosts)
   * \+ [Bug 1321550](https://bugzilla.mozilla.org/show_bug.cgi?id=1321550)
   * \+ [Bug 1302989](https://bugzilla.mozilla.org/show_bug.cgi?id=1302989)
 * ~~[moebius#348](https://github.com/MoonchildProductions/moebius/pull/348) (DevTools: gcli commands - `help cmd` and `cmd refresh`)~~
   * ~~Without this fix: [moebius#348#diff-553bde819621872559d21fda69c31ef1R94](https://github.com/MoonchildProductions/moebius/pull/348/files#diff-553bde819621872559d21fda69c31ef1R94) (FF53+ - does not apply)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
-* [moebius#350](https://github.com/MoonchildProductions/moebius/pull/350) (DevTools: Storage - don't display storage-sidebar)
+* ~~[moebius#350](https://github.com/MoonchildProductions/moebius/pull/350) (DevTools: Storage - don't display storage-sidebar)~~
+  * ~~[UXP#36](https://github.com/MoonchildProductions/UXP/pull/36)~~
 * ~~[moebius#352](https://github.com/MoonchildProductions/moebius/pull/352) (DevTools: Network - `Open in New Tab`)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * [moebius@tree#devtools_storage_refresh_1](https://github.com/janekptacijarabaci/moebius/tree/devtools_storage_refresh_1) (DevTools: Storage - refresh)
@@ -271,7 +275,8 @@
 * [moebius#158](https://github.com/MoonchildProductions/moebius/pull/158) (DOM - the Performance Resource Timing - 1/2)
 * [moebius#159](https://github.com/MoonchildProductions/moebius/pull/159) (CSP - support for `frame-ancestors` in `Content-Security-Policy-Report-Only`)
 * [moebius#161](https://github.com/MoonchildProductions/moebius/pull/161) (DOM - the Performance Resource Timing - 2/2)
-* [moebius#169](https://github.com/MoonchildProductions/moebius/pull/169) (CSP 3 - support for `worker-src`)
+* ~~[moebius#169](https://github.com/MoonchildProductions/moebius/pull/169) (CSP 3 - support for `worker-src`)~~
+  * ~~[UXP@commit#c3039dadd95f5487e84311a9719604fa901aacd7](https://github.com/MoonchildProductions/UXP/commit/c3039dadd95f5487e84311a9719604fa901aacd7)~~
 * [moebius#187](https://github.com/MoonchildProductions/moebius/pull/187) (DOM - `nsIContentPolicy` - context (document))
 * [moebius#191](https://github.com/MoonchildProductions/moebius/pull/191) (HTML - table - editor (contenteditable))
 * [moebius#195](https://github.com/MoonchildProductions/moebius/pull/195) (DOM - PointerEvent)
