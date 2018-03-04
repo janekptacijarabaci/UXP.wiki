@@ -188,10 +188,11 @@
   * ~~[UXP#36](https://github.com/MoonchildProductions/UXP/pull/36)~~
 * ~~[moebius#342](https://github.com/MoonchildProductions/moebius/pull/342) (DevTools: Storage - not sorted correctly)~~
   * ~~[UXP#36](https://github.com/MoonchildProductions/UXP/pull/36)~~
-* [moebius#346](https://github.com/MoonchildProductions/moebius/pull/346) (DevTools: Storage - trim port from hosts)
+* ~~[moebius#346](https://github.com/MoonchildProductions/moebius/pull/346) (DevTools: Storage - trim port from hosts)~~
   * ~~\+ [Bug 1321550](https://bugzilla.mozilla.org/show_bug.cgi?id=1321550)~~
     * ~~[UXP@commit#bba13e3d3404473373d9d2122608a90e0aa2ca9f](https://github.com/MoonchildProductions/UXP/commit/bba13e3d3404473373d9d2122608a90e0aa2ca9f)~~
-  * \+ [Bug 1302989](https://bugzilla.mozilla.org/show_bug.cgi?id=1302989)
+  * ~~\+ [Bug 1302989](https://bugzilla.mozilla.org/show_bug.cgi?id=1302989)~~
+  * ~~[UXP#40](https://github.com/MoonchildProductions/UXP/pull/40)~~
 * ~~[moebius#348](https://github.com/MoonchildProductions/moebius/pull/348) (DevTools: gcli commands - `help cmd` and `cmd refresh`)~~
   * ~~Without this fix: [moebius#348#diff-553bde819621872559d21fda69c31ef1R94](https://github.com/MoonchildProductions/moebius/pull/348/files#diff-553bde819621872559d21fda69c31ef1R94) (FF53+ - does not apply)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
