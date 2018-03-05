@@ -200,10 +200,13 @@
   * ~~[UXP#36](https://github.com/MoonchildProductions/UXP/pull/36)~~
 * ~~[moebius#352](https://github.com/MoonchildProductions/moebius/pull/352) (DevTools: Network - `Open in New Tab`)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
-* [moebius@tree#devtools_storage_refresh_1](https://github.com/janekptacijarabaci/moebius/tree/devtools_storage_refresh_1) (DevTools: Storage - refresh)
-  * [Bug 1305103](https://bugzilla.mozilla.org/show_bug.cgi?id=1305103)
-* [Bug 1420982](https://bugzilla.mozilla.org/show_bug.cgi?id=1420982) (DevTools: Network - `Copy as cURL` (PATCH))
-* [UXP#inspector.properties#L69](https://github.com/MoonchildProductions/UXP/blob/Checkpoint_1/devtools/client/locales/en-US/inspector.properties#L69) (DevTools: typo - in a comment)
+* ~~[moebius@tree#devtools_storage_refresh_1](https://github.com/janekptacijarabaci/moebius/tree/devtools_storage_refresh_1) (DevTools: Storage - refresh)~~
+  * ~~[Bug 1305103](https://bugzilla.mozilla.org/show_bug.cgi?id=1305103)~~
+  * ~~[UXP#47](https://github.com/MoonchildProductions/UXP/pull/47)~~
+* ~~[Bug 1420982](https://bugzilla.mozilla.org/show_bug.cgi?id=1420982) (DevTools: Network - `Copy as cURL` (PATCH))~~
+  * ~~[UXP#46](https://github.com/MoonchildProductions/UXP/pull/46)~~
+* ~~[UXP#inspector.properties#L69](https://github.com/MoonchildProductions/UXP/blob/Checkpoint_1/devtools/client/locales/en-US/inspector.properties#L69) (DevTools: typo - in a comment)~~
+  * ~~[UXP#48](https://github.com/MoonchildProductions/UXP/pull/48)~~
 * [UXP@tree#places_error_1](https://github.com/janekptacijarabaci/UXP/tree/places_error_1) (Application/Toolkit:  Places - history - `0x80004005`)
   * [Bug 1349823](https://bugzilla.mozilla.org/show_bug.cgi?id=1349823)
 
