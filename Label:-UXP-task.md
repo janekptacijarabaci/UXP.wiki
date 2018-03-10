@@ -128,6 +128,7 @@
   * ~~\+ [Bug 1317205](https://bugzilla.mozilla.org/show_bug.cgi?id=1317205)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
   * ~~[UXP#36](https://github.com/MoonchildProductions/UXP/pull/36)~~
+  * ~~[UXP#53](https://github.com/MoonchildProductions/UXP/pull/53)~~
 * ~~[moebius#95](https://github.com/MoonchildProductions/moebius/pull/95) (DevTools: Inspector - `data:` URL source links)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#108](https://github.com/MoonchildProductions/moebius/pull/108) (Application/Toolkit: `about:preferences#general` homepage)~~
