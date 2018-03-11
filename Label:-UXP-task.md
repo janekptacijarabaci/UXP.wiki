@@ -117,9 +117,12 @@
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * [moebius#64](https://github.com/MoonchildProductions/moebius/pull/64) (Application/Toolkit: `about:support` - style clean up)
 * [moebius#65](https://github.com/MoonchildProductions/moebius/pull/65) (Application/Toolkit: `about:...` - throws an errors)
-* [moebius#68](https://github.com/MoonchildProductions/moebius/pull/68) (Application/Toolkit: Places - bookmarks - HTML export)
-* [moebius#69](https://github.com/MoonchildProductions/moebius/pull/69) (Application/Toolkit: Places - bookmarks - `0x80070057`)
-* [moebius#70](https://github.com/MoonchildProductions/moebius/pull/70) (Application/Toolkit: Places - livemarks - `0x80070057`)
+* ~~[moebius#68](https://github.com/MoonchildProductions/moebius/pull/68) (Application/Toolkit: Places - bookmarks - HTML export)~~
+  * ~~[UXP@commit#8d709fbc81d3f2cbe285e0bba57b68f5d56732a1](https://github.com/MoonchildProductions/UXP/commit/8d709fbc81d3f2cbe285e0bba57b68f5d56732a1)~~
+* ~~[moebius#69](https://github.com/MoonchildProductions/moebius/pull/69) (Application/Toolkit: Places - bookmarks - `0x80070057`)~~
+  * ~~[UXP@commit#1275cfecf8608fd8724ba8ac94349f10e266582e](https://github.com/MoonchildProductions/UXP/commit/1275cfecf8608fd8724ba8ac94349f10e266582e)~~
+* ~~[moebius#70](https://github.com/MoonchildProductions/moebius/pull/70) (Application/Toolkit: Places - livemarks - `0x80070057`)~~
+  * ~~[UXP@commit#eda34d02aa8159def0d811846e9417c37cea15cd](https://github.com/MoonchildProductions/UXP/commit/eda34d02aa8159def0d811846e9417c37cea15cd)~~
 * [moebius#72](https://github.com/MoonchildProductions/moebius/pull/72) (tests: Marionette's DateTimeValue)
 * ~~[moebius#74](https://github.com/MoonchildProductions/moebius/pull/74) (DevTools: CSS - css-color-4 - fix typo)~~
   * ~~[UXP#7](https://github.com/MoonchildProductions/UXP/pull/7)~~
