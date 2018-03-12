@@ -249,6 +249,8 @@
 * [moebius#84](https://github.com/MoonchildProductions/moebius/pull/84) (HTML - forms - CSS - inline-block with a `display:block` `<input>` child element)
 * [moebius#88](https://github.com/MoonchildProductions/moebius/pull/88) (HTML - support for the `labels` attribute)
 * [moebius#89](https://github.com/MoonchildProductions/moebius/pull/89) (JS - DOM - support for `animationcancel` event)
+  * \+ [Bug 1202333](https://bugzilla.mozilla.org/show_bug.cgi?id=1202333)
+  * \+ [Bug 1264125](https://bugzilla.mozilla.org/show_bug.cgi?id=1264125)
 * [moebius#90](https://github.com/MoonchildProductions/moebius/pull/90) (CSS - support for `text-justify` property)
   * \+ [Bug 1321022](https://bugzilla.mozilla.org/show_bug.cgi?id=1321022)
   * \+ [Bug 1321512](https://bugzilla.mozilla.org/show_bug.cgi?id=1321512)
