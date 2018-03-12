@@ -244,6 +244,7 @@
 * [moebius#79](https://github.com/MoonchildProductions/moebius/pull/79) (CSS - grid - fit-content unexpectedly reserves space)
 * [moebius#80](https://github.com/MoonchildProductions/moebius/pull/80) (CSS - linear-gradient - zero angle value)
 * [moebius#81](https://github.com/MoonchildProductions/moebius/pull/81) (JS - RegExp - match updated spec for `/\b/iu` and `/\B/iu`)
+  * \+ [Bug 1320121](https://bugzilla.mozilla.org/show_bug.cgi?id=1320121)
 * [moebius#82](https://github.com/MoonchildProductions/moebius/pull/82) (CSS - grid - intristic content with `overflow:auto` overlaps)
 * [moebius#83](https://github.com/MoonchildProductions/moebius/pull/83) (CSS - grid - transferred `min-size` contribution of percentage size grid item)
 * [moebius#84](https://github.com/MoonchildProductions/moebius/pull/84) (HTML - forms - CSS - inline-block with a `display:block` `<input>` child element)
