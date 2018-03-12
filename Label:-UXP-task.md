@@ -239,16 +239,25 @@
 * [moebius#76](https://github.com/MoonchildProductions/moebius/pull/76) (JS - DOM - Selection API - crashes)
   * [Pale-Moon#1214](https://github.com/MoonchildProductions/Pale-Moon/pull/1214)
     * [Bug 1350972](https://bugzilla.mozilla.org/show_bug.cgi?id=1350972)
-* [moebius#77](https://github.com/MoonchildProductions/moebius/pull/77) (JS - DOM - `document.onvisibilitychange`)
-* [moebius#78](https://github.com/MoonchildProductions/moebius/pull/78) (SVG v2 - support for radialGradient `fr` attribute)
-* [moebius#79](https://github.com/MoonchildProductions/moebius/pull/79) (CSS - grid - fit-content unexpectedly reserves space)
-* [moebius#80](https://github.com/MoonchildProductions/moebius/pull/80) (CSS - linear-gradient - zero angle value)
+* ~~[moebius#77](https://github.com/MoonchildProductions/moebius/pull/77) (JS - DOM - `document.onvisibilitychange`)~~
+  * ~~[UXP@commit#4577efd50f8361ffa787d7fcba5f5894438f826c](https://github.com/MoonchildProductions/UXP/commit/4577efd50f8361ffa787d7fcba5f5894438f826c)~~
+* ~~[moebius#78](https://github.com/MoonchildProductions/moebius/pull/78) (SVG v2 - support for radialGradient `fr` attribute)~~
+  * ~~[UXP@commit#b736f53a13af48de08026b7c7e64275122af66e2](https://github.com/MoonchildProductions/UXP/commit/b736f53a13af48de08026b7c7e64275122af66e2)~~
+* ~~[moebius#79](https://github.com/MoonchildProductions/moebius/pull/79) (CSS - grid - fit-content unexpectedly reserves space)~~
+  * ~~[UXP@commit#017797de494cffd76e31e62dbec3234ecabfb75b](https://github.com/MoonchildProductions/UXP/commit/017797de494cffd76e31e62dbec3234ecabfb75b)~~
+* ~~[moebius#80](https://github.com/MoonchildProductions/moebius/pull/80) (CSS - linear-gradient - zero angle value)~~
+  * ~~[UXP@commit#505edf1ba4f6907c236b4876eefea606fa7b9cd0](https://github.com/MoonchildProductions/UXP/commit/505edf1ba4f6907c236b4876eefea606fa7b9cd0)~~
 * [moebius#81](https://github.com/MoonchildProductions/moebius/pull/81) (JS - RegExp - match updated spec for `/\b/iu` and `/\B/iu`)
   * \+ [Bug 1320121](https://bugzilla.mozilla.org/show_bug.cgi?id=1320121)
-* [moebius#82](https://github.com/MoonchildProductions/moebius/pull/82) (CSS - grid - intristic content with `overflow:auto` overlaps)
-* [moebius#83](https://github.com/MoonchildProductions/moebius/pull/83) (CSS - grid - transferred `min-size` contribution of percentage size grid item)
-* [moebius#84](https://github.com/MoonchildProductions/moebius/pull/84) (HTML - forms - CSS - inline-block with a `display:block` `<input>` child element)
-* [moebius#88](https://github.com/MoonchildProductions/moebius/pull/88) (HTML - support for the `labels` attribute)
+* ~~[moebius#82](https://github.com/MoonchildProductions/moebius/pull/82) (CSS - grid - intristic content with `overflow:auto` overlaps)~~
+  * ~~[UXP@commit#920519e7c56a08f743e5230e8db30f635f5f7cf5](https://github.com/MoonchildProductions/UXP/commit/920519e7c56a08f743e5230e8db30f635f5f7cf5)~~
+* ~~[moebius#83](https://github.com/MoonchildProductions/moebius/pull/83) (CSS - grid - transferred `min-size` contribution of percentage size grid item)~~
+  * ~~[UXP@commit#76e1c016a32cb8cee6f5a0a0012fe512570da1eb](https://github.com/MoonchildProductions/UXP/commit/76e1c016a32cb8cee6f5a0a0012fe512570da1eb)~~
+* ~~[moebius#84](https://github.com/MoonchildProductions/moebius/pull/84) (HTML - forms - CSS - inline-block with a `display:block` `<input>` child element)~~
+  * ~~[UXP@commit#092c61f6e68971a62822532e12dc45ba54c9a713](https://github.com/MoonchildProductions/UXP/commit/092c61f6e68971a62822532e12dc45ba54c9a713)~~
+* ~~[moebius#88](https://github.com/MoonchildProductions/moebius/pull/88) (HTML - support for the `labels` attribute)~~
+  * ~~[UXP@commit#6be9e507077bfdd2b8c82c203cf70f010ecce086](https://github.com/MoonchildProductions/UXP/commit/6be9e507077bfdd2b8c82c203cf70f010ecce086)~~
+  * ~~[UXP@commit#ea44e60b7ed5f674b6de65fad669ac43a45438cc](https://github.com/MoonchildProductions/UXP/commit/ea44e60b7ed5f674b6de65fad669ac43a45438cc)~~
 * [moebius#89](https://github.com/MoonchildProductions/moebius/pull/89) (JS - DOM - support for `animationcancel` event)
   * \+ [Bug 1202333](https://bugzilla.mozilla.org/show_bug.cgi?id=1202333)
   * \+ [Bug 1264125](https://bugzilla.mozilla.org/show_bug.cgi?id=1264125)
@@ -259,7 +268,8 @@
   * \+ [Bug 1331683](https://bugzilla.mozilla.org/show_bug.cgi?id=1331683)
   * \+ [Bug 1342315](https://bugzilla.mozilla.org/show_bug.cgi?id=1342315)
 * [moebius#92](https://github.com/MoonchildProductions/moebius/pull/92) (HTML - input - support for `datetime` - 2/2)
-* [moebius#97](https://github.com/MoonchildProductions/moebius/pull/97) (JS - Object - TypeError mentioning file and property name)
+* ~~[moebius#97](https://github.com/MoonchildProductions/moebius/pull/97) (JS - Object - TypeError mentioning file and property name)~~
+  * ~~[UXP@commit#c43c8f17629f2dde26f91d69f241fa7bd2165dab](https://github.com/MoonchildProductions/UXP/commit/c43c8f17629f2dde26f91d69f241fa7bd2165dab)~~
 * ~~[moebius#99](https://github.com/MoonchildProductions/moebius/pull/99) (CSP 2 - ignore `(x-)frame-options` if CSP with frame-ancestors directive exists)~~
   * ~~[UXP@commit#62d535967977ea64884e4418d78f1dc245e682e1](https://github.com/MoonchildProductions/UXP/commit/62d535967977ea64884e4418d78f1dc245e682e1)~~
 * ~~[moebius#100](https://github.com/MoonchildProductions/moebius/pull/100) (CSP - missing spec on `upgrade-insecure-requests`)~~
