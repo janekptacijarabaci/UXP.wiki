@@ -261,9 +261,10 @@
   * ~~[UXP@commit#6be9e507077bfdd2b8c82c203cf70f010ecce086](https://github.com/MoonchildProductions/UXP/commit/6be9e507077bfdd2b8c82c203cf70f010ecce086)~~
   * ~~[UXP@commit#ea44e60b7ed5f674b6de65fad669ac43a45438cc](https://github.com/MoonchildProductions/UXP/commit/ea44e60b7ed5f674b6de65fad669ac43a45438cc)~~
   * [UXP#commitcomment-28047433](https://github.com/MoonchildProductions/UXP/commit/6be9e507077bfdd2b8c82c203cf70f010ecce086#commitcomment-28047433)
-* [moebius#89](https://github.com/MoonchildProductions/moebius/pull/89) (JS - DOM - support for `animationcancel` event)
-  * \+ [Bug 1202333](https://bugzilla.mozilla.org/show_bug.cgi?id=1202333)
-  * \+ [Bug 1264125](https://bugzilla.mozilla.org/show_bug.cgi?id=1264125)
+* ~~[moebius#89](https://github.com/MoonchildProductions/moebius/pull/89) (JS - DOM - support for `animationcancel` event)~~
+  * ~~\+ [Bug 1202333](https://bugzilla.mozilla.org/show_bug.cgi?id=1202333)~~
+  * ~~\+ [Bug 1264125](https://bugzilla.mozilla.org/show_bug.cgi?id=1264125)~~
+  * ~~Currently not implemented: [UXP#55](https://github.com/MoonchildProductions/UXP/issues/55)~~
 * [moebius#90](https://github.com/MoonchildProductions/moebius/pull/90) (CSS - support for `text-justify` property)
   * \+ [Bug 1321022](https://bugzilla.mozilla.org/show_bug.cgi?id=1321022)
   * \+ [Bug 1321512](https://bugzilla.mozilla.org/show_bug.cgi?id=1321512)
@@ -339,7 +340,7 @@
 * [Pale-Moon#645](https://github.com/MoonchildProductions/Pale-Moon/pull/645) (DevTools: Storage)
 * [Pale-Moon#669](https://github.com/MoonchildProductions/Pale-Moon/pull/669) (`about:licence`)
 * ~~[Pale-Moon#736](https://github.com/MoonchildProductions/Pale-Moon/pull/736) (DevTools: Telemetry)~~
-  * ~~[UXP#21](https://github.com/MoonchildProductions/UXP/issues/21)~~
+  * ~~Currently not implemented: [UXP#21](https://github.com/MoonchildProductions/UXP/issues/21)~~
 * ~~[Pale-Moon#873](https://github.com/MoonchildProductions/Pale-Moon/pull/873) (Navigator - the useragent)~~
   * ~~[UXP@commit#3458dde44f5693ef2c1c2ff8b056fc1f4022701d](https://github.com/MoonchildProductions/UXP/commit/3458dde44f5693ef2c1c2ff8b056fc1f4022701d)~~
 * [Pale-Moon#903](https://github.com/MoonchildProductions/Pale-Moon/pull/903) (Customizable toolbars)
