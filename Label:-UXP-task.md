@@ -247,8 +247,10 @@
   * ~~[UXP@commit#017797de494cffd76e31e62dbec3234ecabfb75b](https://github.com/MoonchildProductions/UXP/commit/017797de494cffd76e31e62dbec3234ecabfb75b)~~
 * ~~[moebius#80](https://github.com/MoonchildProductions/moebius/pull/80) (CSS - linear-gradient - zero angle value)~~
   * ~~[UXP@commit#505edf1ba4f6907c236b4876eefea606fa7b9cd0](https://github.com/MoonchildProductions/UXP/commit/505edf1ba4f6907c236b4876eefea606fa7b9cd0)~~
-* [moebius#81](https://github.com/MoonchildProductions/moebius/pull/81) (JS - RegExp - match updated spec for `/\b/iu` and `/\B/iu`)
-  * \+ [Bug 1320121](https://bugzilla.mozilla.org/show_bug.cgi?id=1320121)
+* ~~[moebius#81](https://github.com/MoonchildProductions/moebius/pull/81) (JS - RegExp - match updated spec for `/\b/iu` and `/\B/iu`)~~
+  * ~~\+ [Bug 1320121](https://bugzilla.mozilla.org/show_bug.cgi?id=1320121)~~
+  * ~~[UXP@commit#b392e6d2ea60191615771900690b37b52b47bcd3](https://github.com/MoonchildProductions/UXP/commit/b392e6d2ea60191615771900690b37b52b47bcd3)~~
+  * ~~[UXP@commit#70a4d7e010785cf1857510aed711282b25f0c659](https://github.com/MoonchildProductions/UXP/commit/70a4d7e010785cf1857510aed711282b25f0c659)~~
 * ~~[moebius#82](https://github.com/MoonchildProductions/moebius/pull/82) (CSS - grid - intristic content with `overflow:auto` overlaps)~~
   * ~~[UXP@commit#920519e7c56a08f743e5230e8db30f635f5f7cf5](https://github.com/MoonchildProductions/UXP/commit/920519e7c56a08f743e5230e8db30f635f5f7cf5)~~
 * ~~[moebius#83](https://github.com/MoonchildProductions/moebius/pull/83) (CSS - grid - transferred `min-size` contribution of percentage size grid item)~~
@@ -258,6 +260,7 @@
 * ~~[moebius#88](https://github.com/MoonchildProductions/moebius/pull/88) (HTML - support for the `labels` attribute)~~
   * ~~[UXP@commit#6be9e507077bfdd2b8c82c203cf70f010ecce086](https://github.com/MoonchildProductions/UXP/commit/6be9e507077bfdd2b8c82c203cf70f010ecce086)~~
   * ~~[UXP@commit#ea44e60b7ed5f674b6de65fad669ac43a45438cc](https://github.com/MoonchildProductions/UXP/commit/ea44e60b7ed5f674b6de65fad669ac43a45438cc)~~
+  * [UXP#commitcomment-28047433](https://github.com/MoonchildProductions/UXP/commit/6be9e507077bfdd2b8c82c203cf70f010ecce086#commitcomment-28047433)
 * [moebius#89](https://github.com/MoonchildProductions/moebius/pull/89) (JS - DOM - support for `animationcancel` event)
   * \+ [Bug 1202333](https://bugzilla.mozilla.org/show_bug.cgi?id=1202333)
   * \+ [Bug 1264125](https://bugzilla.mozilla.org/show_bug.cgi?id=1264125)
