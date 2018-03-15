@@ -347,7 +347,8 @@
       xhr2.abort();
       assert_equals(
           xhr2.readyState, 1,
-          "abort() cannot change readyState when readyState is 1 and send() flag is unset");
+          "abort() cannot change readyState"
+          + " when readyState is 1 and send() flag is unset");
     }
   };
   // This should cause a readystatechange event that calls abort().
