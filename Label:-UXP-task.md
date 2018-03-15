@@ -354,11 +354,15 @@
 </body>
 </html>
 ```
-* [Bug 755821: Function() should use the parser's argument parsing code (ECMAScript 6 - `new Function()` support)](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
-* [Bug 883377: Implement ES6 function "name" property semantics (ECMAScript 6 - Function `name` property)](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
+* [ECMAScript 6 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
+* [Bug 1213341: Error.prototype and <NativeError>.prototype should be ordinary objects](https://bugzilla.mozilla.org/show_bug.cgi?id=1213341)
+  * \+ [Bug 1319952](https://bugzilla.mozilla.org/show_bug.cgi?id=1319952)
+* [ECMAScript 6 - Built-in prototypes are not instances; Bug 1192038: RegExp.prototype should be an ordinary object](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
+  * \+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)
+* [ECMAScript 6 - Function `name` property; Bug 883377: Implement ES6 function `name` property semantics](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
   * \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
   * \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
-* [Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
+* [ECMAScript 2019; Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
 
 ---
 
