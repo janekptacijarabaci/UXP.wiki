@@ -364,6 +364,29 @@
   * \+ [Bug 1319952](https://bugzilla.mozilla.org/show_bug.cgi?id=1319952)
 * [ECMAScript 6 - Built-in prototypes are not instances; Bug 1192038: RegExp.prototype should be an ordinary object](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
   * \+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)
+``` javascript
+/*
+Expected results:
+3: true
+4
+*/ 
+try {
+  RegExp.prototype.exec(); console.log("1");
+} catch(e) {}
+try {
+  Date.prototype.valueOf(); console.log("2");
+} catch(e) {}
+
+if (![Error, EvalError, RangeError, ReferenceError,
+      SyntaxError, TypeError, URIError].every(function (E) {
+    console.log(
+        "3: "
+        + (Object.prototype.toString.call(E.prototype) === '[object Object]')
+          .toString());
+})) {
+  console.log("4");
+}
+```
 * [ECMAScript 6 - Function `name` property; Bug 883377: Implement ES6 function `name` property semantics](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
   * \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
   * \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
