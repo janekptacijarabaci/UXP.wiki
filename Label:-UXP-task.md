@@ -345,11 +345,15 @@
   xhr2.onreadystatechange = function () {
     if (xhr2.readyState == 1) {
       xhr2.abort();
-      assert_equals(xhr2.readyState, 1, "abort() cannot change readyState when readyState is 1 and send() flag is unset");
+      assert_equals(
+          xhr2.readyState, 1,
+          "abort() cannot change readyState when readyState is 1 and send() flag is unset");
     }
   };
-  xhr2.open("GET", "...", true); // This should cause a readystatechange event that calls abort()
-  xhr2.send(); // should not throw since abort() was a no-op
+  // This should cause a readystatechange event that calls abort().
+  xhr2.open("GET", "...", true);
+  // Should not throw since abort() was a no-op.
+  xhr2.send();
 </script>
 </body>
 </html>
