@@ -318,6 +318,7 @@
   * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
 * [UXP@tree#js_array_values_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_values_1) (JS - support for `Array.prototype.values()`)
   * [Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)
+* [Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
 
 ---
 
