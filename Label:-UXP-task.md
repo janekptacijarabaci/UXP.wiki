@@ -360,7 +360,7 @@
 </html>
 ```
 * [ECMAScript 6 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
-* [Bug 1213341: Error.prototype and <NativeError>.prototype should be ordinary objects](https://bugzilla.mozilla.org/show_bug.cgi?id=1213341)
+* [ECMAScript 6 - Built-in prototypes are not instances; Bug 1213341: Error.prototype and <NativeError>.prototype should be ordinary objects](https://bugzilla.mozilla.org/show_bug.cgi?id=1213341)
   * \+ [Bug 1319952](https://bugzilla.mozilla.org/show_bug.cgi?id=1319952)
 * [ECMAScript 6 - Built-in prototypes are not instances; Bug 1192038: RegExp.prototype should be an ordinary object](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
   * \+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)
