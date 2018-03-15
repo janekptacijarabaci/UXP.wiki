@@ -318,6 +318,43 @@
   * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
 * [UXP@tree#js_array_values_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_values_1) (JS - support for `Array.prototype.values()`)
   * [Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)
+* [Bug 1311798: Align XMLHttpRequest abort() with the spec](https://bugzilla.mozilla.org/show_bug.cgi?id=1311798)
+```
+<!doctype html>
+<html>
+<head>
+<title>Align XMLHttpRequest abort() with the spec</title>
+</head>
+<body>
+<script>
+  function assert_equals(a, b, c) {
+    console.log(c + " - " + a.toString() + ", " + b.toString() + ": " + (a === b));
+  }
+
+  var xhr1 = new XMLHttpRequest();
+  xhr1.open("GET", "...");
+  assert_equals(xhr1.readyState, 1, "before abort()");
+  assert_equals(xhr1.status, 0);
+  assert_equals(xhr1.statusText, "");
+  xhr1.abort();
+  assert_equals(xhr1.readyState, 1, "after abort()");
+  assert_equals(xhr1.status, 0);
+  assert_equals(xhr1.statusText, "");
+
+  var xhr2 = new XMLHttpRequest();
+  xhr2.onreadystatechange = function () {
+    if (xhr2.readyState == 1) {
+      xhr2.abort();
+      assert_equals(xhr2.readyState, 1, "abort() cannot change readyState when readyState is 1 and send() flag is unset");
+    }
+  };
+  xhr2.open("GET", "...", true); // This should cause a readystatechange event that calls abort()
+  xhr2.send(); // should not throw since abort() was a no-op
+</script>
+</body>
+</html>
+```
+* [Bug 755821: Function() should use the parser's argument parsing code (ECMAScript 6 - new Function() support)](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
 * [Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
 
 ---
