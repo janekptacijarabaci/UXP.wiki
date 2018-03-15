@@ -360,6 +360,9 @@
 </html>
 ```
 * [ECMAScript 6 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
+``` javascript
+new Function('a = 2', 'b = 3', 'return a * b;');
+```
 * [ECMAScript 6 - Built-in prototypes are not instances; Bug 1213341: Error.prototype and <NativeError>.prototype should be ordinary objects](https://bugzilla.mozilla.org/show_bug.cgi?id=1213341)
   * \+ [Bug 1319952](https://bugzilla.mozilla.org/show_bug.cgi?id=1319952)
 * [ECMAScript 6 - Built-in prototypes are not instances; Bug 1192038: RegExp.prototype should be an ordinary object](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
@@ -390,8 +393,24 @@ if (![Error, EvalError, RangeError, ReferenceError,
 * [ECMAScript 6 - Function `name` property; Bug 883377: Implement ES6 function `name` property semantics](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
   * \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
   * \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
+``` javascript
+var func1 = function() {}
+var object = {
+  func2: function() {}
+}
+console.log(func1.name);
+// expected output: "func1"
+console.log(object.func2.name);
+// expected output: "func2"
+```
 * [ECMAScript 2019; Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
-
+``` javascript
+function latex(str) { 
+  return { "cooked": str[0], "raw": str.raw[0] }
+} 
+console.log(latex`\unicode`);
+// { cooked: undefined, raw: "\\unicode" }
+```
 ---
 
 ## 5) Build warnings
