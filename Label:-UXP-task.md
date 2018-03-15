@@ -348,21 +348,51 @@ xhr2.onreadystatechange = function () {
 xhr2.open("GET", "...", true);
 // Should not throw since abort() was a no-op.
 xhr2.send();
+
+/*
+Actual results:
+
+before abort() - 1, 1: true
+undefined - 0, 0: true
+undefined - , : true
+after abort() - 0, 1: false
+undefined - 0, 0: true
+undefined - , : true
+abort() cannot change readyState
+when readyState is 1 and send() flag is unset - 0, 1: false
+InvalidStateError: XMLHttpRequest state must be OPENED.
+
+Expected results:
+
+before abort() - 1, 1: true
+undefined - 0, 0: true
+undefined - , : true
+after abort() - 0, 1: true
+undefined - 0, 0: true
+undefined - , : true
+abort() cannot change readyState
+when readyState is 1 and send() flag is unset - 0, 1: true
+*/
 ```
 * [ECMAScript 6 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
 ``` javascript
-new Function('a = 2', 'b = 3', 'return a * b;');
+console.log(new Function('a = 2', 'b = 3', 'return a * b;'));
+
+/*
+Actual results:
+
+Exception: SyntaxError: malformed formal parameter
+
+Expected results:
+
+function anonymous()
+*/ 
 ```
 * [ECMAScript 6 - Built-in prototypes are not instances; Bug 1213341: Error.prototype and <NativeError>.prototype should be ordinary objects](https://bugzilla.mozilla.org/show_bug.cgi?id=1213341)
   * \+ [Bug 1319952](https://bugzilla.mozilla.org/show_bug.cgi?id=1319952)
 * [ECMAScript 6 - Built-in prototypes are not instances; Bug 1192038: RegExp.prototype should be an ordinary object](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
   * \+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)
 ``` javascript
-/*
-Expected results:
-3: true
-4
-*/ 
 try {
   RegExp.prototype.exec(); console.log("1");
 } catch(e) {}
@@ -379,6 +409,19 @@ if (![Error, EvalError, RangeError, ReferenceError,
 })) {
   console.log("4");
 }
+
+/*
+Actual results:
+
+1
+3: false
+4
+
+Expected results:
+
+3: true
+4
+*/ 
 ```
 * [ECMAScript 6 - Function `name` property; Bug 883377: Implement ES6 function `name` property semantics](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
   * \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
@@ -389,9 +432,19 @@ var object = {
   func2: function() {}
 }
 console.log(func1.name);
-// expected output: "func1"
 console.log(object.func2.name);
-// expected output: "func2"
+
+/*
+Actual results:
+
+""
+""
+
+Expected results:
+
+"func1"
+"func2"
+*/ 
 ```
 * [ECMAScript 2019; Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
 ``` javascript
@@ -399,7 +452,16 @@ function latex(str) {
   return { "cooked": str[0], "raw": str.raw[0] }
 } 
 console.log(latex`\unicode`);
-// { cooked: undefined, raw: "\\unicode" }
+
+/*
+Actual results:
+
+Exception: SyntaxError: malformed Unicode character escape sequence
+
+Expected results:
+
+{ cooked: undefined, raw: "\\unicode" }
+*/
 ```
 ---
 
