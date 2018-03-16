@@ -375,7 +375,7 @@ when readyState is 1 and send() flag is unset - 0, 1: true
   * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
 * [UXP@tree#js_array_values_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_values_1) (JS - support for `Array.prototype.values()`)
   * [Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)
-* [ECMAScript 2017 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
+* [ECMAScript 6 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
 ``` javascript
 console.log(new Function('a = 2', 'b = 3', 'return a * b;'));
 
