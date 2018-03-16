@@ -375,7 +375,7 @@ when readyState is 1 and send() flag is unset - 0, 1: true
   * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
 * [UXP@tree#js_array_values_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_values_1) (JS - support for `Array.prototype.values()`)
   * [Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)
-* [ECMAScript 6 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
+* [ECMAScript 2017 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
 ``` javascript
 console.log(new Function('a = 2', 'b = 3', 'return a * b;'));
 
@@ -403,25 +403,19 @@ try {
 
 if (![Error, EvalError, RangeError, ReferenceError,
       SyntaxError, TypeError, URIError].every(function (E) {
-    console.log(
-        "3: "
-        + (Object.prototype.toString.call(E.prototype) === '[object Object]')
-          .toString());
+    return (Object.prototype.toString.call(E.prototype) === '[object Object]');
 })) {
-  console.log("4");
+  console.log("3");
 }
 
 /*
 Actual results:
 
 1
-3: false
-4
+3
 
 Expected results:
 
-3: true
-4
 */ 
 ```
 * [ECMAScript 6 - Function `name` property; Bug 883377: Implement ES6 function `name` property semantics](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
@@ -447,7 +441,7 @@ Expected results:
 "func2"
 */ 
 ```
-* [ECMAScript 2019; Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
+* [ECMAScript 2018 (Draft); Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
 ``` javascript
 function latex(str) { 
   return { "cooked": str[0], "raw": str.raw[0] }
