@@ -403,7 +403,7 @@ try {
 
 if (![Error, EvalError, RangeError, ReferenceError,
       SyntaxError, TypeError, URIError].every(function (E) {
-    return (Object.prototype.toString.call(E.prototype) === '[object Object]');
+  return (Object.prototype.toString.call(E.prototype) === '[object Object]');
 })) {
   console.log("3");
 }
