@@ -318,10 +318,11 @@ when readyState is 1 and send() flag is unset - 0, 1: true
   * ~~[UXP@commit#6be9e507077bfdd2b8c82c203cf70f010ecce086](https://github.com/MoonchildProductions/UXP/commit/6be9e507077bfdd2b8c82c203cf70f010ecce086)~~
   * ~~[UXP@commit#ea44e60b7ed5f674b6de65fad669ac43a45438cc](https://github.com/MoonchildProductions/UXP/commit/ea44e60b7ed5f674b6de65fad669ac43a45438cc)~~
   * [UXP#commitcomment-28047433](https://github.com/MoonchildProductions/UXP/commit/6be9e507077bfdd2b8c82c203cf70f010ecce086#commitcomment-28047433)
-* ~~[moebius#89](https://github.com/MoonchildProductions/moebius/pull/89) (JS - DOM - support for `animationcancel` event)~~
-  * ~~\+ [Bug 1202333](https://bugzilla.mozilla.org/show_bug.cgi?id=1202333)~~
-  * ~~\+ [Bug 1264125](https://bugzilla.mozilla.org/show_bug.cgi?id=1264125)~~
-  * ~~Currently not implemented: [UXP#55](https://github.com/MoonchildProductions/UXP/issues/55)~~
+* [moebius#89](https://github.com/MoonchildProductions/moebius/pull/89) (JS - DOM - support for `animationcancel` event)
+  * \+ [Bug 1202333](https://bugzilla.mozilla.org/show_bug.cgi?id=1202333)
+  * \+ [Bug 1264125](https://bugzilla.mozilla.org/show_bug.cgi?id=1264125)
+  * Currently not implemented: [UXP#55](https://github.com/MoonchildProductions/UXP/issues/55)
+    * [UXP@tree#js_dom_animationcancel_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_animationcancel_1)
 * [moebius#90](https://github.com/MoonchildProductions/moebius/pull/90) (CSS - support for `text-justify` property)
   * \+ [Bug 1321022](https://bugzilla.mozilla.org/show_bug.cgi?id=1321022)
   * \+ [Bug 1321512](https://bugzilla.mozilla.org/show_bug.cgi?id=1321512)
@@ -376,6 +377,7 @@ when readyState is 1 and send() flag is unset - 0, 1: true
 * [UXP@tree#js_array_values_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_values_1) (JS - support for `Array.prototype.values()`)
   * [Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)
 * [ECMAScript 6 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
+  * [UXP@tree#js_function_new_1](https://github.com/janekptacijarabaci/UXP/tree/js_function_new_1)
 ``` javascript
 console.log(new Function('a = 2', 'b = 3', 'return a * b;'));
 
