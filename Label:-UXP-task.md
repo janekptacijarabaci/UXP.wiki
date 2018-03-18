@@ -378,6 +378,23 @@ when readyState is 1 and send() flag is unset - 0, 1: true
   * [Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)
 * [ECMAScript 6 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
   * [UXP@tree#js_function_new_1](https://github.com/janekptacijarabaci/UXP/tree/js_function_new_1)
+> https://www.ecma-international.org/ecma-262/6.0/index.html#sec-function-p1-p2-pn-body
+>
+> 19.2.1.1 Function ( p1, p2, … , pn, body )
+>
+> The last argument specifiies the body (executable code) of a function; any preceding arguments specify formal parameters.
+> When the Function function is called with some arguments p1, p2, … , pn, body
+> (where n might be 0, that is, there are no “p” arguments, and where body might also not be provided),
+> the following steps are taken:
+> 1. Let C be the active function object.
+> 2. Let args be the argumentsList that was passed to this function by [[Call]] or [[Construct]].
+> 3. Return ? CreateDynamicFunction(C, NewTarget, "normal", args).
+>
+> NOTE
+> It is permissible but not necessary to have one argument for each formal parameter to be specifiied. For example, all three of the following expressions produce the same result:
+> new Function("a", "b", "c", "return a+b+c")
+> new Function("a, b, c", "return a+b+c")
+> new Function("a,b", "c", "return a+b+c")
 ``` javascript
 console.log(new Function('a = 2', 'b = 3', 'return a * b;'));
 
@@ -394,8 +411,29 @@ function anonymous()
 * [ECMAScript 6 - Built-in prototypes are not instances; Bug 1213341: Error.prototype and <NativeError>.prototype should be ordinary objects](https://bugzilla.mozilla.org/show_bug.cgi?id=1213341)
   * \+ [Bug 1319952](https://bugzilla.mozilla.org/show_bug.cgi?id=1319952)
   * \+ [Bug 1320198](https://bugzilla.mozilla.org/show_bug.cgi?id=1320198)
+  * [UXP@tree#js_error_ordinary-object_1](https://github.com/janekptacijarabaci/UXP/tree/js_error_ordinary-object_1)
+> http://www.ecma-international.org/ecma-262/6.0/#sec-properties-of-the-error-prototype-object
+>
+> 19.5.3 Properties of the Error Prototype Object
+>
+> The Error prototype object is the intrinsic object %ErrorPrototype%. The Error prototype object is an ordinary object. It is not an Error instance and does not have an [[ErrorData]] internal slot.
+>
+> The value of the [[Prototype]] internal slot of the Error prototype object is the intrinsic object %ObjectPrototype% (19.1.3).
+>
+> http://www.ecma-international.org/ecma-262/6.0/#sec-properties-of-the-nativeerror-prototype-objects
+>
+> 19.5.6.3 Properties of the NativeError Prototype Objects
+>
+> Each NativeError prototype object is an ordinary object. It is not an Error instance and does not have an [[ErrorData]] internal slot.
+>
+> The value of the [[Prototype]] internal slot of each NativeError prototype object is the intrinsic object %ErrorPrototype% (19.5.3).
 * [ECMAScript 6 - Built-in prototypes are not instances; Bug 1192038: RegExp.prototype should be an ordinary object](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
   * \+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)
+> http://www.ecma-international.org/ecma-262/6.0/#sec-properties-of-the-regexp-prototype-object
+>
+> 21.2.5 Properties of the RegExp Prototype Object
+>
+> The RegExp prototype object is an ordinary object.
 ``` javascript
 try {
   RegExp.prototype.exec(); console.log("1");
@@ -424,6 +462,23 @@ Expected results:
 * [ECMAScript 6 - Function `name` property; Bug 883377: Implement ES6 function `name` property semantics](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
   * \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
   * \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
+> https://www.ecma-international.org/ecma-262/6.0/#sec-setfunctionname
+>
+> 9.2.11 SetFunctionName (F, name, prefix)
+>
+> The abstract operation SetFunctionName requires a Function argument F, a String or Symbol argument name and optionally a String argument prefix. This operation adds a name property to F by performing the following steps:
+>
+> 1. Assert: F is an extensible object that does not have a name own property.
+> 2. Assert: Type(name) is either Symbol or String.
+> 3. Assert: If prefix was passed then Type(prefix) is String.
+> 4. If Type(name) is Symbol, then
+>    a) Let description be name’s [[Description]] value.
+>    b) If description is undefined, let name be the empty String.
+>    c)     Else, let name be the concatenation of "[", description, and "]".
+> 5. If prefix was passed, then
+>    a)    Let name be the concatenation of prefix, code unit 0x0020 (SPACE), and name.
+> 6. Return DefinePropertyOrThrow(F, "name", PropertyDescriptor{[[Value]]: name, [[Writable]]: false, [[Enumerable]]: false, [[Configurable]]: true}).
+> 7. Assert: the result is never an abrupt completion.
 ``` javascript
 var func1 = function() {}
 var object = {
@@ -444,6 +499,38 @@ Expected results:
 "func2"
 */ 
 ```
+* [ECMAScript 2017 - arguments.caller removed; Bug 1324208: Remove strict arguments poison pill for `caller` property per ES2017](https://bugzilla.mozilla.org/show_bug.cgi?id=1324208)
+  * [UXP@tree#js_strict_arguments_caller_removed_1](https://github.com/janekptacijarabaci/UXP/tree/js_strict_arguments_caller_removed_1)
+> https://www.ecma-international.org/ecma-262/8.0/#sec-arguments-exotic-objects
+>
+> NOTE 3:
+>
+> Old:
+> Arguments objects for strict functions define non-configurable accessor properties named `"caller"` and `"callee"` which throw a *TypeError* exception on access. The `"callee"` property has a more specific meaning for non-strict functions and a `"caller"` property has historically been provided as an implementation-defined extension by some ECMAScript implementations. The strict mode definition of these properties exists to ensure that neither of them is defined in any other manner by conforming ECMAScript implementations.
+>
+> New:
+> Arguments objects for strict functions define a non-configurable accessor property named "callee" which throws a TypeError exception on access. The "callee" property has a more specific meaning for non-strict functions. The strict mode definition of this property exists to ensure that it is not defined in any other manner by conforming ECMAScript implementations.
+``` javascript
+function f() {
+  "use strict";
+  arguments.caller; // doesn't throw.
+}
+f();
+```
+* [ECMAScript 6 - Iterator closing; Bug 1147371: Implement IteratorClose](https://bugzilla.mozilla.org/show_bug.cgi?id=1147371)
+  * \+ [Bug 1204028](https://bugzilla.mozilla.org/show_bug.cgi?id=1204028)
+  * \+ [Bug 1331444](https://bugzilla.mozilla.org/show_bug.cgi?id=1331444)
+  * \+ [Bug 1332155](https://bugzilla.mozilla.org/show_bug.cgi?id=1332155)
+  * \+ [Bug 1332881](https://bugzilla.mozilla.org/show_bug.cgi?id=1332881)
+  * \+ [Bug 1334799](https://bugzilla.mozilla.org/show_bug.cgi?id=1334799)
+  * \+ [Bug 1333946](https://bugzilla.mozilla.org/show_bug.cgi?id=1333946)
+  * \+ [Bug 1335996](https://bugzilla.mozilla.org/show_bug.cgi?id=1335996)
+  * \+ [Bug 1338796](https://bugzilla.mozilla.org/show_bug.cgi?id=1338796)
+  * \+ [Bug 1341339](https://bugzilla.mozilla.org/show_bug.cgi?id=1341339)
+  * \+ [Bug 1346862](https://bugzilla.mozilla.org/show_bug.cgi?id=1346862)
+  * \+ [Bug 1342049](https://bugzilla.mozilla.org/show_bug.cgi?id=1342049)
+  * \+ [Bug 1360839](https://bugzilla.mozilla.org/show_bug.cgi?id=1360839)
+  * \+ [Bug 1357075](https://bugzilla.mozilla.org/show_bug.cgi?id=1357075)
 * [ECMAScript 2018 (Draft); Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
 ``` javascript
 function latex(str) { 
