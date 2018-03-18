@@ -499,7 +499,7 @@ Expected results:
 "func2"
 */ 
 ```
-* [ECMAScript 2017 - arguments.caller removed; Bug 1324208: Remove strict arguments poison pill for `caller` property per ES2017](https://bugzilla.mozilla.org/show_bug.cgi?id=1324208)
+* [ECMAScript 2017 - `arguments.caller` removed; Bug 1324208: Remove strict arguments poison pill for `caller` property](https://bugzilla.mozilla.org/show_bug.cgi?id=1324208)
   * [UXP@tree#js_strict_arguments_caller_removed_1](https://github.com/janekptacijarabaci/UXP/tree/js_strict_arguments_caller_removed_1)
 > https://www.ecma-international.org/ecma-262/8.0/#sec-arguments-exotic-objects
 >
