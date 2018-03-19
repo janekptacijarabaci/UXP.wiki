@@ -152,7 +152,8 @@ assertEq(object.func2.name, "func2");
 var classWithStaticNameMethod = class { static name() {} };
 assertEq(typeof classWithStaticNameMethod.name, "function");
 
-var classWithStaticNameGetter = class { static get name() { return "static name"; } };
+var classWithStaticNameGetter =
+    class { static get name() { return "static name"; } };
 assertEq(
     typeof Object.getOwnPropertyDescriptor(classWithStaticNameGetter, "name").get,
     "function");
