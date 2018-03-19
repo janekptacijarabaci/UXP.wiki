@@ -26,6 +26,25 @@
 </menulist>
 </overlay>
 ```
+* [UXP@tree#_native_52ESR_html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_html_input_datetime_1) (HTML - input - support for `datetime` - 1/2)
+  * [Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)
+    * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
+      * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
+  * [Bug 1283385](https://bugzilla.mozilla.org/show_bug.cgi?id=1283385)
+  * [Bug 1323109](https://bugzilla.mozilla.org/show_bug.cgi?id=1323109)
+  * [Bug 1314544](https://bugzilla.mozilla.org/show_bug.cgi?id=1314544)
+  * [Bug 1286182](https://bugzilla.mozilla.org/show_bug.cgi?id=1286182)
+  * [Bug 1325922](https://bugzilla.mozilla.org/show_bug.cgi?id=1325922)
+    * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
+      * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
+  * [Bug 1320225](https://bugzilla.mozilla.org/show_bug.cgi?id=1320225)
+  * [Bug 1341190](https://bugzilla.mozilla.org/show_bug.cgi?id=1341190)
+* ~~[Bug 1323193](https://bugzilla.mozilla.org/show_bug.cgi?id=1323193) (DevTools: Inspector - `Markup View`)~~
+  * ~~[UXP#5](https://github.com/MoonchildProductions/UXP/pull/5)~~
+* ~~[Bug 1323700](https://bugzilla.mozilla.org/show_bug.cgi?id=1323700) (DevTools: Inspector - `CSS Path`)~~
+  * ~~[UXP#6](https://github.com/MoonchildProductions/UXP/pull/6)~~
+* ~~[Bug 1310681](https://bugzilla.mozilla.org/show_bug.cgi?id=1310681) (DevTools: Inspector - css-color-4)~~
+  * ~~[UXP#7](https://github.com/MoonchildProductions/UXP/pull/7)~~
 * [UXP@tree#js_dom_xmlhttprequest_abort_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_xmlhttprequest_abort_1)
   * [Bug 1311798](https://bugzilla.mozilla.org/show_bug.cgi?id=1311798) (Align XMLHttpRequest `abort()` with the spec)
 ``` javascript
@@ -101,25 +120,179 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
 * [UXP@tree#js_regexp_ordinary-object_1](https://github.com/janekptacijarabaci/UXP/tree/js_regexp_ordinary-object_1) (JS - `RegExp.prototype` should be an ordinary object)
   * [Bug 1192038](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
     * \+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)
-* [UXP@tree#_native_52ESR_html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_html_input_datetime_1) (HTML - input - support for `datetime` - 1/2)
-  * [Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)
-    * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
-      * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
-  * [Bug 1283385](https://bugzilla.mozilla.org/show_bug.cgi?id=1283385)
-  * [Bug 1323109](https://bugzilla.mozilla.org/show_bug.cgi?id=1323109)
-  * [Bug 1314544](https://bugzilla.mozilla.org/show_bug.cgi?id=1314544)
-  * [Bug 1286182](https://bugzilla.mozilla.org/show_bug.cgi?id=1286182)
-  * [Bug 1325922](https://bugzilla.mozilla.org/show_bug.cgi?id=1325922)
-    * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
-      * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
-  * [Bug 1320225](https://bugzilla.mozilla.org/show_bug.cgi?id=1320225)
-  * [Bug 1341190](https://bugzilla.mozilla.org/show_bug.cgi?id=1341190)
-* ~~[Bug 1323193](https://bugzilla.mozilla.org/show_bug.cgi?id=1323193) (DevTools: Inspector - `Markup View`)~~
-  * ~~[UXP#5](https://github.com/MoonchildProductions/UXP/pull/5)~~
-* ~~[Bug 1323700](https://bugzilla.mozilla.org/show_bug.cgi?id=1323700) (DevTools: Inspector - `CSS Path`)~~
-  * ~~[UXP#6](https://github.com/MoonchildProductions/UXP/pull/6)~~
-* ~~[Bug 1310681](https://bugzilla.mozilla.org/show_bug.cgi?id=1310681) (DevTools: Inspector - css-color-4)~~
-  * ~~[UXP#7](https://github.com/MoonchildProductions/UXP/pull/7)~~
+* [UXP@tree#js_function_name_1](https://github.com/janekptacijarabaci/UXP/tree/js_function_name_1) (JS - Function `name` property)
+  * [Bug 883377](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
+``` javascript
+function assertEq(a, b) {
+  console.log(a.toString() + " == " + b + ": " + (a == b));
+}
+
+assertEq((function() {}).name, "");
+assertEq((function named() {}).name, "named");
+assertEq((function*() {}).name, "");
+assertEq((function* named() {}).name, "named");
+assertEq((async function() {}).name, "");
+assertEq((async function named() {}).name, "named");
+assertEq((() => {}).name, "");
+assertEq((async () => {}).name,"");
+assertEq((class {}).name, "");
+assertEq((class named {}).name, "named");
+
+var func1 = function() {}
+var object = {
+  func2: function() {}
+}
+assertEq(func1.name, "func1");
+assertEq(object.func2.name, "func2");
+
+var classWithStaticNameMethod = class { static name() {} };
+assertEq(typeof classWithStaticNameMethod.name, "function");
+
+var classWithStaticNameGetter = class { static get name() { return "static name"; } };
+assertEq(typeof Object.getOwnPropertyDescriptor(classWithStaticNameGetter, "name").get, 
+
+"function");
+assertEq(classWithStaticNameGetter.name, "static name");
+
+var classWithStaticNameSetter = class { static set name(v) {} };
+assertEq(typeof Object.getOwnPropertyDescriptor(classWithStaticNameSetter, "name").set, 
+
+"function");
+
+var n = "NAME".toLowerCase();
+var classWithStaticNameMethodComputed = class { static [n]() {} };
+assertEq(typeof classWithStaticNameMethodComputed.name, "function");
+
+var classWithNameMethod = class { name() {} };
+assertEq(classWithNameMethod.name, "classWithNameMethod");
+
+var classWithNameGetter = class { get name() { return "name"; } };
+assertEq(classWithNameGetter.name, "classWithNameGetter");
+
+var classWithNameSetter = class { set name(v) {} };
+assertEq(classWithNameSetter.name, "classWithNameSetter");
+
+/*
+Actual results:
+
+ == : true
+named == named: true
+ == : true
+named == named: true
+ == : true
+named == named: true
+ == : true
+named == named: true
+ == func1: false
+ == func2: false
+function == function: true
+static name == static name: true
+function == function: true
+ == classWithNameMethod: false
+ == classWithNameGetter: false
+ == classWithNameSetter: false
+
+Expected results:
+
+ == : true
+named == named: true
+ == : true
+named == named: true
+ == : true
+named == named: true
+ == : true
+named == named: true
+func1 == func1: true
+func2 == func2: true
+function == function: true
+static name == static name: true
+function == function: true
+classWithNameMethod == classWithNameMethod: true
+classWithNameGetter == classWithNameGetter: true
+classWithNameSetter == classWithNameSetter: true
+*/
+```
+    * \+ [Bug 1317309](https://bugzilla.mozilla.org/show_bug.cgi?id=1317309)
+``` javascript
+function assertEq(a, b) {
+  console.log(a.toString() + " == " + b + ": " + (a == b));
+}
+
+function assertThrowsInstanceOf(a, b) {
+  try {
+    a();
+    console.log(a + " - " + b + ": false");
+  } catch (e) {
+    console.log(a + " - " + b + "?: " + e.name);
+  }
+}
+
+for (let sym of [Symbol.iterator, Symbol(), Symbol("description")]) {
+    let re = /a/;
+    assertEq(re.source, "a");
+    assertThrowsInstanceOf( function () { re.compile(sym); }, "TypeError");
+    assertEq(re.source, "a");
+}
+
+for (let sym of [Symbol.iterator, Symbol(), Symbol("description")]) {
+    assertThrowsInstanceOf(function () { RegExp(sym); }, "TypeError");
+    assertThrowsInstanceOf(function () { new RegExp(sym); }, "TypeError");
+
+    assertThrowsInstanceOf(function () { RegExp(sym, "g"); }, "TypeError");
+    assertThrowsInstanceOf(function () { new RegExp(sym, "g"); }, "TypeError");
+}
+
+/*
+Actual results:
+
+a == a: true
+function () { re.compile(sym); } - TypeError: false
+undefined == a: false
+a == a: true
+function () { re.compile(sym); } - TypeError: false
+undefined == a: false
+a == a: true
+function () { re.compile(sym); } - TypeError: false
+undefined == a: false
+function () { RegExp(sym); } - TypeError: false
+function () { new RegExp(sym); } - TypeError: false
+function () { RegExp(sym, "g"); } - TypeError: false
+function () { new RegExp(sym, "g"); } - TypeError: false
+function () { RegExp(sym); } - TypeError: false
+function () { new RegExp(sym); } - TypeError: false
+function () { RegExp(sym, "g"); } - TypeError: false
+function () { new RegExp(sym, "g"); } - TypeError: false
+function () { RegExp(sym); } - TypeError: false
+function () { new RegExp(sym); } - TypeError: false
+function () { RegExp(sym, "g"); } - TypeError: false
+function () { new RegExp(sym, "g"); } - TypeError: false
+
+Expected results:
+
+a == a: true
+function () { re.compile(sym); } - TypeError?: TypeError
+a == a: true
+function () { re.compile(sym); } - TypeError?: TypeError
+a == a: true
+function () { re.compile(sym); } - TypeError?: TypeError
+a == a: true
+function () { RegExp(sym); } - TypeError?: TypeError
+function () { new RegExp(sym); } - TypeError?: TypeError
+function () { RegExp(sym, "g"); } - TypeError?: TypeError
+function () { new RegExp(sym, "g"); } - TypeError?: TypeError
+function () { RegExp(sym); } - TypeError?: TypeError
+function () { new RegExp(sym); } - TypeError?: TypeError
+function () { RegExp(sym, "g"); } - TypeError?: TypeError
+function () { new RegExp(sym, "g"); } - TypeError?: TypeError
+function () { RegExp(sym); } - TypeError?: TypeError
+function () { new RegExp(sym); } - TypeError?: TypeError
+function () { RegExp(sym, "g"); } - TypeError?: TypeError
+function () { new RegExp(sym, "g"); } - TypeError?: TypeError
+*/
+```
+    * \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
+    * \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
+```
 
 ## 1) Installer bustage (Basilisk, then Pale Moon)
 
@@ -393,47 +566,6 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
 * [UXP@tree#js_array_values_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_values_1) (JS - support for `Array.prototype.values()`)
   * [Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)
-* [ECMAScript 6 - Function `name` property; Bug 883377: Implement ES6 function `name` property semantics](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
-  * \+ [Bug 1317309](https://bugzilla.mozilla.org/show_bug.cgi?id=1317309)
-  * \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
-  * \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
-> https://www.ecma-international.org/ecma-262/6.0/#sec-setfunctionname
->
-> 9.2.11 SetFunctionName (F, name, prefix)
->
-> The abstract operation SetFunctionName requires a Function argument F, a String or Symbol argument name and optionally a String argument prefix. This operation adds a name property to F by performing the following steps:
->
-> 1. Assert: F is an extensible object that does not have a name own property.
-> 2. Assert: Type(name) is either Symbol or String.
-> 3. Assert: If prefix was passed then Type(prefix) is String.
-> 4. If Type(name) is Symbol, then
->    a) Let description be name’s [[Description]] value.
->    b) If description is undefined, let name be the empty String.
->    c)     Else, let name be the concatenation of "[", description, and "]".
-> 5. If prefix was passed, then
->    a)    Let name be the concatenation of prefix, code unit 0x0020 (SPACE), and name.
-> 6. Return DefinePropertyOrThrow(F, "name", PropertyDescriptor{[[Value]]: name, [[Writable]]: false, [[Enumerable]]: false, [[Configurable]]: true}).
-> 7. Assert: the result is never an abrupt completion.
-``` javascript
-var func1 = function() {}
-var object = {
-  func2: function() {}
-}
-console.log(func1.name);
-console.log(object.func2.name);
-
-/*
-Actual results:
-
-""
-""
-
-Expected results:
-
-"func1"
-"func2"
-*/ 
-```
 * [ECMAScript 6 - Iterator closing; Bug 1147371: Implement IteratorClose](https://bugzilla.mozilla.org/show_bug.cgi?id=1147371)
   * \+ [Bug 1204028](https://bugzilla.mozilla.org/show_bug.cgi?id=1204028)
     * \+ [Bug 1322314](https://bugzilla.mozilla.org/show_bug.cgi?id=1322314)
