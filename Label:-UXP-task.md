@@ -107,16 +107,20 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
 * ~~[UXP@tree#js_variable_unicode_1](https://github.com/janekptacijarabaci/UXP/tree/js_variable_unicode_1)
 (JS - Correctly tokenize valid JS names that use non-BMP code points)~~
   * ~~[Bug 1197230](https://bugzilla.mozilla.org/show_bug.cgi?id=1197230)~~
+  * ~~[UXP#72](https://github.com/MoonchildProductions/UXP/issues/72)~~
 * ~~[UXP@tree#js_function_new_1](https://github.com/janekptacijarabaci/UXP/tree/js_function_new_1)
 (JS - `Function()` should use the parser's argument parsing code)~~
   * ~~[Bug 755821](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)~~
     * ~~\+ [Bug 1318017](https://bugzilla.mozilla.org/show_bug.cgi?id=1318017)~~
+  * ~~[UXP#75](https://github.com/MoonchildProductions/UXP/issues/75)~~
 * ~~[UXP@tree#js_strict_arguments_caller_removed_1](https://github.com/janekptacijarabaci/UXP/tree/js_strict_arguments_caller_removed_1) (JS - `arguments.caller` removed)~~
   * ~~[Bug 1324208](https://bugzilla.mozilla.org/show_bug.cgi?id=1324208)~~
+  * ~~[UXP#79](https://github.com/MoonchildProductions/UXP/issues/79)~~
 * ~~[UXP@tree#js_error_ordinary-object_1](https://github.com/janekptacijarabaci/UXP/tree/js_error_ordinary-object_1) (JS - `Error.prototype` and .prototype should be ordinary objects)~~
   * ~~[Bug 1213341](https://bugzilla.mozilla.org/show_bug.cgi?id=1213341)~~
     * ~~\+ [Bug 1319952](https://bugzilla.mozilla.org/show_bug.cgi?id=1319952)~~
     * ~~\+ [Bug 1320198](https://bugzilla.mozilla.org/show_bug.cgi?id=1320198)~~
+  * ~~[UXP#76](https://github.com/MoonchildProductions/UXP/issues/76)~~
 * [UXP@tree#js_regexp_ordinary-object_1](https://github.com/janekptacijarabaci/UXP/tree/js_regexp_ordinary-object_1) (JS - `RegExp.prototype` should be an ordinary object)
   * [Bug 1192038](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
     * \+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)
