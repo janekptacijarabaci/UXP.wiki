@@ -30,7 +30,9 @@
   * [Bug 1311798](https://bugzilla.mozilla.org/show_bug.cgi?id=1311798) (Align XMLHttpRequest `abort()` with the spec)
 ``` javascript
 function assert_equals(a, b, c) {
-  console.log("(" + ((c) ? (c + " - ") : "") + a.toString() + " == " + b.toString() + "): " + (a === b));
+  console.log(
+      "(" + ((c) ? (c + " - ") : "")
+      + a.toString() + " == " + b.toString() + "): " + (a === b));
 }
 
 var xhr1 = new XMLHttpRequest();
@@ -83,7 +85,22 @@ abort() cannot change readyState
 when readyState is 1 and send() flag is unset - (1 == 1): true
 */
 ```
-
+* ~~[UXP@tree#js_variable_unicode_1](https://github.com/janekptacijarabaci/UXP/tree/js_variable_unicode_1)
+(JS - Correctly tokenize valid JS names that use non-BMP code points)~~
+  * ~~[Bug 1197230](https://bugzilla.mozilla.org/show_bug.cgi?id=1197230)~~
+* ~~[UXP@tree#js_function_new_1](https://github.com/janekptacijarabaci/UXP/tree/js_function_new_1)
+(JS - `Function()` should use the parser's argument parsing code)~~
+  * ~~[Bug 755821](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)~~
+    * ~~\+ [Bug 1318017](https://bugzilla.mozilla.org/show_bug.cgi?id=1318017)~~
+* ~~[UXP@tree#js_strict_arguments_caller_removed_1](https://github.com/janekptacijarabaci/UXP/tree/js_strict_arguments_caller_removed_1) (JS - `arguments.caller` removed)~~
+  * ~~[Bug 1324208](https://bugzilla.mozilla.org/show_bug.cgi?id=1324208)~~
+* ~~[UXP@tree#js_error_ordinary-object_1](https://github.com/janekptacijarabaci/UXP/tree/js_error_ordinary-object_1) (JS - `Error.prototype` and .prototype should be ordinary objects)~~
+  * ~~[Bug 1213341](https://bugzilla.mozilla.org/show_bug.cgi?id=1213341)~~
+    * ~~\+ [Bug 1319952](https://bugzilla.mozilla.org/show_bug.cgi?id=1319952)~~
+    * ~~\+ [Bug 1320198](https://bugzilla.mozilla.org/show_bug.cgi?id=1320198)~~
+* [UXP@tree#js_regexp_ordinary-object_1](https://github.com/janekptacijarabaci/UXP/tree/js_regexp_ordinary-object_1) (JS - `RegExp.prototype` should be an ordinary object)
+  * [Bug 1192038](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
+    * \+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)
 * [UXP@tree#_native_52ESR_html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_html_input_datetime_1) (HTML - input - support for `datetime` - 1/2)
   * [Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)
     * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
@@ -376,101 +393,6 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
 * [UXP@tree#js_array_values_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_values_1) (JS - support for `Array.prototype.values()`)
   * [Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)
-* [ECMAScript 6 - `new Function()` support; Bug 755821: Function() should use the parser's argument parsing code](https://bugzilla.mozilla.org/show_bug.cgi?id=755821)
-  * [UXP@tree#js_function_new_1](https://github.com/janekptacijarabaci/UXP/tree/js_function_new_1)
-> https://www.ecma-international.org/ecma-262/6.0/index.html#sec-function-p1-p2-pn-body
->
-> 19.2.1.1 Function ( p1, p2, … , pn, body )
->
-> The last argument specifiies the body (executable code) of a function; any preceding arguments specify formal parameters.
-> When the Function function is called with some arguments p1, p2, … , pn, body
-> (where n might be 0, that is, there are no “p” arguments, and where body might also not be provided),
-> the following steps are taken:
-> 1. Let C be the active function object.
-> 2. Let args be the argumentsList that was passed to this function by [[Call]] or [[Construct]].
-> 3. Return ? CreateDynamicFunction(C, NewTarget, "normal", args).
->
-> NOTE
-> It is permissible but not necessary to have one argument for each formal parameter to be specifiied. For example, all three of the following expressions produce the same result:
-> new Function("a", "b", "c", "return a+b+c")
-> new Function("a, b, c", "return a+b+c")
-> new Function("a,b", "c", "return a+b+c")
-``` javascript
-console.log(new Function('a = 2', 'b = 3', 'return a * b;'));
-
-/*
-Actual results:
-
-Exception: SyntaxError: malformed formal parameter
-
-Expected results:
-
-function anonymous()
-*/ 
-```
-* [ECMAScript 6 - Built-in prototypes are not instances; Bug 1213341: Error.prototype and <NativeError>.prototype should be ordinary objects](https://bugzilla.mozilla.org/show_bug.cgi?id=1213341)
-  * \+ [Bug 1319952](https://bugzilla.mozilla.org/show_bug.cgi?id=1319952)
-  * \+ [Bug 1320198](https://bugzilla.mozilla.org/show_bug.cgi?id=1320198)
-  * [UXP@tree#js_error_ordinary-object_1](https://github.com/janekptacijarabaci/UXP/tree/js_error_ordinary-object_1)
-> http://www.ecma-international.org/ecma-262/6.0/#sec-properties-of-the-error-prototype-object
->
-> 19.5.3 Properties of the Error Prototype Object
->
-> The Error prototype object is the intrinsic object %ErrorPrototype%. The Error prototype object is an ordinary object. It is not an Error instance and does not have an [[ErrorData]] internal slot.
->
-> The value of the [[Prototype]] internal slot of the Error prototype object is the intrinsic object %ObjectPrototype% (19.1.3).
->
-> http://www.ecma-international.org/ecma-262/6.0/#sec-properties-of-the-nativeerror-prototype-objects
->
-> 19.5.6.3 Properties of the NativeError Prototype Objects
->
-> Each NativeError prototype object is an ordinary object. It is not an Error instance and does not have an [[ErrorData]] internal slot.
->
-> The value of the [[Prototype]] internal slot of each NativeError prototype object is the intrinsic object %ErrorPrototype% (19.5.3).
-* [ECMAScript 6 - Built-in prototypes are not instances; Bug 1192038: RegExp.prototype should be an ordinary object](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
-  * \+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)
-> http://www.ecma-international.org/ecma-262/6.0/#sec-properties-of-the-regexp-prototype-object
->
-> 21.2.5 Properties of the RegExp Prototype Object
->
-> The RegExp prototype object is an ordinary object.
-``` javascript
-try {
-  RegExp.prototype.exec();
-  console.log("1: false");
-} catch (e) {
-  console.log("1: true");
-}
-try {
-  Date.prototype.valueOf();
-  console.log("2: false");
-} catch (e) {
-  console.log("2: true");
-}
-
-if (![Error, EvalError, RangeError, ReferenceError,
-      SyntaxError, TypeError, URIError].every(function (E) {
-  return (Object.prototype.toString.call(E.prototype) === "[object Object]");
-})) {
-  console.log("3: false");
-} else {
-  console.log("3: true");
-}
-
-/*
-Actual results:
-
-1: false
-2: true
-3: false
-
-Expected results:
-
-1: true
-2: true
-3: true
-*/ 
-```
 * [ECMAScript 6 - Function `name` property; Bug 883377: Implement ES6 function `name` property semantics](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
   * \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
   * \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
@@ -510,24 +432,6 @@ Expected results:
 "func1"
 "func2"
 */ 
-```
-* [ECMAScript 2017 - `arguments.caller` removed; Bug 1324208: Remove strict arguments poison pill for `caller` property](https://bugzilla.mozilla.org/show_bug.cgi?id=1324208)
-  * [UXP@tree#js_strict_arguments_caller_removed_1](https://github.com/janekptacijarabaci/UXP/tree/js_strict_arguments_caller_removed_1)
-> https://www.ecma-international.org/ecma-262/8.0/#sec-arguments-exotic-objects
->
-> NOTE 3:
->
-> Old:
-> Arguments objects for strict functions define non-configurable accessor properties named `"caller"` and `"callee"` which throw a *TypeError* exception on access. The `"callee"` property has a more specific meaning for non-strict functions and a `"caller"` property has historically been provided as an implementation-defined extension by some ECMAScript implementations. The strict mode definition of these properties exists to ensure that neither of them is defined in any other manner by conforming ECMAScript implementations.
->
-> New:
-> Arguments objects for strict functions define a non-configurable accessor property named "callee" which throws a TypeError exception on access. The "callee" property has a more specific meaning for non-strict functions. The strict mode definition of this property exists to ensure that it is not defined in any other manner by conforming ECMAScript implementations.
-``` javascript
-function f() {
-  "use strict";
-  arguments.caller; // doesn't throw.
-}
-f();
 ```
 * [ECMAScript 6 - Iterator closing; Bug 1147371: Implement IteratorClose](https://bugzilla.mozilla.org/show_bug.cgi?id=1147371)
   * \+ [Bug 1204028](https://bugzilla.mozilla.org/show_bug.cgi?id=1204028)
