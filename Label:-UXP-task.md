@@ -30,11 +30,11 @@
   * [Bug 1311798](https://bugzilla.mozilla.org/show_bug.cgi?id=1311798) (Align XMLHttpRequest `abort()` with the spec)
 ``` javascript
 function assert_equals(a, b, c) {
-  console.log(c + " - " + a.toString() + ", " + b.toString() + ": " + (a === b));
+  console.log("(" + ((c) ? (c + " - ") : "") + a.toString() + " == " + b.toString() + "): " + (a === b));
 }
 
 var xhr1 = new XMLHttpRequest();
-xhr1.open("GET", "...");
+xhr1.open("GET", "https://www.palemoon.org/");
 assert_equals(xhr1.readyState, 1, "before abort()");
 assert_equals(xhr1.status, 0);
 assert_equals(xhr1.statusText, "");
@@ -61,26 +61,26 @@ xhr2.send();
 /*
 Actual results:
 
-before abort() - 1, 1: true
-undefined - 0, 0: true
-undefined - , : true
-after abort() - 0, 1: false
-undefined - 0, 0: true
-undefined - , : true
+before abort() - (1 == 1): true
+(0 == 0): true
+( == ): true
+after abort() - (0 == 1): false
+(0 == 0): true
+( == ): true
 abort() cannot change readyState
-when readyState is 1 and send() flag is unset - 0, 1: false
+when readyState is 1 and send() flag is unset - (0 == 1): false
 InvalidStateError: XMLHttpRequest state must be OPENED.
 
 Expected results:
 
-before abort() - 1, 1: true
-undefined - 0, 0: true
-undefined - , : true
-after abort() - 0, 1: true
-undefined - 0, 0: true
-undefined - , : true
+before abort() - (1 == 1): true
+(0 == 0): true
+( == ): true
+after abort() - (1 == 1): true
+(0 == 0): true
+( == ): true
 abort() cannot change readyState
-when readyState is 1 and send() flag is unset - 0, 1: true
+when readyState is 1 and send() flag is unset - (1 == 1): true
 */
 ```
 
@@ -436,27 +436,39 @@ function anonymous()
 > The RegExp prototype object is an ordinary object.
 ``` javascript
 try {
-  RegExp.prototype.exec(); console.log("1");
-} catch(e) {}
+  RegExp.prototype.exec();
+  console.log("1: false");
+} catch (e) {
+  console.log("1: true");
+}
 try {
-  Date.prototype.valueOf(); console.log("2");
-} catch(e) {}
+  Date.prototype.valueOf();
+  console.log("2: false");
+} catch (e) {
+  console.log("2: true");
+}
 
 if (![Error, EvalError, RangeError, ReferenceError,
       SyntaxError, TypeError, URIError].every(function (E) {
-  return (Object.prototype.toString.call(E.prototype) === '[object Object]');
+  return (Object.prototype.toString.call(E.prototype) === "[object Object]");
 })) {
-  console.log("3");
+  console.log("3: false");
+} else {
+  console.log("3: true");
 }
 
 /*
 Actual results:
 
-1
-3
+1: false
+2: true
+3: false
 
 Expected results:
 
+1: true
+2: true
+3: true
 */ 
 ```
 * [ECMAScript 6 - Function `name` property; Bug 883377: Implement ES6 function `name` property semantics](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
@@ -519,6 +531,32 @@ f();
 ```
 * [ECMAScript 6 - Iterator closing; Bug 1147371: Implement IteratorClose](https://bugzilla.mozilla.org/show_bug.cgi?id=1147371)
   * \+ [Bug 1204028](https://bugzilla.mozilla.org/show_bug.cgi?id=1204028)
+    * \+ [Bug 1322314](https://bugzilla.mozilla.org/show_bug.cgi?id=1322314)
+``` javascript
+var scope = new Proxy({x: 0}, {
+  has(t, pk) {
+    console.log("has:" + pk);
+    return Reflect.has(t, pk);
+  }
+});
+var obj = {get v() { console.log("get"); }};
+var key = {toString() { console.log("toStr"); return "v"; }};
+with (scope) {
+  ({[key]: x} = obj)
+}
+({a: (console.log("lhs"), {}).a} = {get a(){console.log("rhs")}})
+/*
+Actual results:
+
+`has:obj has:key toStr get has:x`
+`rhs - lhs`
+
+Expected results:
+
+`has:obj has:key toStr has:x get`
+`lhs - rhs`
+*/
+```
   * \+ [Bug 1331444](https://bugzilla.mozilla.org/show_bug.cgi?id=1331444)
   * \+ [Bug 1332155](https://bugzilla.mozilla.org/show_bug.cgi?id=1332155)
   * \+ [Bug 1332881](https://bugzilla.mozilla.org/show_bug.cgi?id=1332881)
