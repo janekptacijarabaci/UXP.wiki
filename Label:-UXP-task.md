@@ -149,15 +149,15 @@ var classWithStaticNameMethod = class { static name() {} };
 assertEq(typeof classWithStaticNameMethod.name, "function");
 
 var classWithStaticNameGetter = class { static get name() { return "static name"; } };
-assertEq(typeof Object.getOwnPropertyDescriptor(classWithStaticNameGetter, "name").get, 
-
-"function");
+assertEq(
+    typeof Object.getOwnPropertyDescriptor(classWithStaticNameGetter, "name").get,
+    "function");
 assertEq(classWithStaticNameGetter.name, "static name");
 
 var classWithStaticNameSetter = class { static set name(v) {} };
-assertEq(typeof Object.getOwnPropertyDescriptor(classWithStaticNameSetter, "name").set, 
-
-"function");
+assertEq(
+    typeof Object.getOwnPropertyDescriptor(classWithStaticNameSetter, "name").set,
+    "function");
 
 var n = "NAME".toLowerCase();
 var classWithStaticNameMethodComputed = class { static [n]() {} };
@@ -212,7 +212,7 @@ classWithNameGetter == classWithNameGetter: true
 classWithNameSetter == classWithNameSetter: true
 */
 ```
-    * \+ [Bug 1317309](https://bugzilla.mozilla.org/show_bug.cgi?id=1317309)
+* \+ [Bug 1317309](https://bugzilla.mozilla.org/show_bug.cgi?id=1317309)
 ``` javascript
 function assertEq(a, b) {
   console.log(a.toString() + " == " + b + ": " + (a == b));
@@ -290,9 +290,8 @@ function () { RegExp(sym, "g"); } - TypeError?: TypeError
 function () { new RegExp(sym, "g"); } - TypeError?: TypeError
 */
 ```
-    * \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
-    * \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
-```
+* \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
+* \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
 
 ## 1) Installer bustage (Basilisk, then Pale Moon)
 
