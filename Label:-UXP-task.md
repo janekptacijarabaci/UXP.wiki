@@ -626,6 +626,11 @@ Expected results:
 { cooked: undefined, raw: "\\unicode" }
 */
 ```
+* [ECMAScript 2018 (Draft); Bug 1019116: Add finally method to Promises](https://bugzilla.mozilla.org/show_bug.cgi?id=1019116)
+* [ECMAScript Next; Bug 1380881: Implement optional catch binding proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1380881)
+* [ECMAScript Next; Bug 1421398: Implement `Array.prototype.flatten` and `Array.prototype.flatMap`](https://bugzilla.mozilla.org/show_bug.cgi?id=1421398)
+* [ECMAScript Next; Bug 1434007: Implement `String.prototype.trimStart` and `String.prototype.trimEnd`](https://bugzilla.mozilla.org/show_bug.cgi?id=1434007)
+
 ---
 
 ## 5) Build warnings
