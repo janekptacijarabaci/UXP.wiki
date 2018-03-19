@@ -394,9 +394,9 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
 * [UXP@tree#js_array_values_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_values_1) (JS - support for `Array.prototype.values()`)
   * [Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)
 * [ECMAScript 6 - Function `name` property; Bug 883377: Implement ES6 function `name` property semantics](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
+  * \+ [Bug 1317309](https://bugzilla.mozilla.org/show_bug.cgi?id=1317309)
   * \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
   * \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
-  * \+ [Bug 1317309](https://bugzilla.mozilla.org/show_bug.cgi?id=1317309)
 > https://www.ecma-international.org/ecma-262/6.0/#sec-setfunctionname
 >
 > 9.2.11 SetFunctionName (F, name, prefix)
