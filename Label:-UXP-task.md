@@ -586,6 +586,7 @@ with (scope) {
   ({[key]: x} = obj)
 }
 ({a: (console.log("lhs"), {}).a} = {get a(){console.log("rhs")}})
+
 /*
 Actual results:
 
