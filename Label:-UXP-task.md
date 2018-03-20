@@ -433,6 +433,8 @@ Expected results:
     * \+ [Bug 1344753](https://bugzilla.mozilla.org/show_bug.cgi?id=1344753)
     * \+ [Bug 1343072](https://bugzilla.mozilla.org/show_bug.cgi?id=1343072)
     * \+ [Bug 1342553](https://bugzilla.mozilla.org/show_bug.cgi?id=1342553)
+      * \+ [Bug 1331585](https://bugzilla.mozilla.org/show_bug.cgi?id=1331585)
+      * \+ [Bug 1334314](https://bugzilla.mozilla.org/show_bug.cgi?id=1334314)
   * \+ [Bug 1342049](https://bugzilla.mozilla.org/show_bug.cgi?id=1342049)
   * \+ [Bug 1357075](https://bugzilla.mozilla.org/show_bug.cgi?id=1357075)
   * \+ [Bug 1360839](https://bugzilla.mozilla.org/show_bug.cgi?id=1360839)
