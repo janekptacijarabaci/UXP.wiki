@@ -431,8 +431,8 @@ Expected results:
   * \+ [Bug 1341339](https://bugzilla.mozilla.org/show_bug.cgi?id=1341339)
   * \+ [Bug 1346862](https://bugzilla.mozilla.org/show_bug.cgi?id=1346862)
   * \+ [Bug 1342049](https://bugzilla.mozilla.org/show_bug.cgi?id=1342049)
-  * \+ [Bug 1360839](https://bugzilla.mozilla.org/show_bug.cgi?id=1360839)
   * \+ [Bug 1357075](https://bugzilla.mozilla.org/show_bug.cgi?id=1357075)
+  * \+ [Bug 1360839](https://bugzilla.mozilla.org/show_bug.cgi?id=1360839)
 * [ECMAScript 2018 (Draft); Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
 ``` javascript
 function latex(str) { 
