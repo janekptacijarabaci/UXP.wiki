@@ -121,182 +121,16 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
     * ~~\+ [Bug 1319952](https://bugzilla.mozilla.org/show_bug.cgi?id=1319952)~~
     * ~~\+ [Bug 1320198](https://bugzilla.mozilla.org/show_bug.cgi?id=1320198)~~
   * ~~[UXP#76](https://github.com/MoonchildProductions/UXP/issues/76)~~
-* [UXP@tree#js_regexp_ordinary-object_1](https://github.com/janekptacijarabaci/UXP/tree/js_regexp_ordinary-object_1) (JS - `RegExp.prototype` should be an ordinary object)
-  * [Bug 1192038](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)
-    * \+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)
-* [UXP@tree#js_function_name_1](https://github.com/janekptacijarabaci/UXP/tree/js_function_name_1) (JS - Function `name` property)
-  * [Bug 883377](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)
-``` javascript
-function assertEq(a, b) {
-  console.log(a.toString() + " == " + b + ": " + (a == b));
-}
-
-assertEq((function() {}).name, "");
-assertEq((function named() {}).name, "named");
-assertEq((function*() {}).name, "");
-assertEq((function* named() {}).name, "named");
-assertEq((async function() {}).name, "");
-assertEq((async function named() {}).name, "named");
-assertEq((() => {}).name, "");
-assertEq((async () => {}).name,"");
-assertEq((class {}).name, "");
-assertEq((class named {}).name, "named");
-
-var func1 = function() {}
-var object = {
-  func2: function() {}
-}
-assertEq(func1.name, "func1");
-assertEq(object.func2.name, "func2");
-
-var classWithStaticNameMethod = class { static name() {} };
-assertEq(typeof classWithStaticNameMethod.name, "function");
-
-var classWithStaticNameGetter =
-    class { static get name() { return "static name"; } };
-assertEq(
-    typeof Object.getOwnPropertyDescriptor(classWithStaticNameGetter, "name").get,
-    "function");
-assertEq(classWithStaticNameGetter.name, "static name");
-
-var classWithStaticNameSetter = class { static set name(v) {} };
-assertEq(
-    typeof Object.getOwnPropertyDescriptor(classWithStaticNameSetter, "name").set,
-    "function");
-
-var n = "NAME".toLowerCase();
-var classWithStaticNameMethodComputed = class { static [n]() {} };
-assertEq(typeof classWithStaticNameMethodComputed.name, "function");
-
-var classWithNameMethod = class { name() {} };
-assertEq(classWithNameMethod.name, "classWithNameMethod");
-
-var classWithNameGetter = class { get name() { return "name"; } };
-assertEq(classWithNameGetter.name, "classWithNameGetter");
-
-var classWithNameSetter = class { set name(v) {} };
-assertEq(classWithNameSetter.name, "classWithNameSetter");
-
-/*
-Actual results:
-
- == : true
-named == named: true
- == : true
-named == named: true
- == : true
-named == named: true
- == : true
-named == named: true
- == func1: false
- == func2: false
-function == function: true
-static name == static name: true
-function == function: true
- == classWithNameMethod: false
- == classWithNameGetter: false
- == classWithNameSetter: false
-
-Expected results:
-
- == : true
-named == named: true
- == : true
-named == named: true
- == : true
-named == named: true
- == : true
-named == named: true
-func1 == func1: true
-func2 == func2: true
-function == function: true
-static name == static name: true
-function == function: true
-classWithNameMethod == classWithNameMethod: true
-classWithNameGetter == classWithNameGetter: true
-classWithNameSetter == classWithNameSetter: true
-*/
-```
-* \+ [Bug 1317309](https://bugzilla.mozilla.org/show_bug.cgi?id=1317309)
-``` javascript
-function assertEq(a, b) {
-  console.log(a.toString() + " == " + b + ": " + (a == b));
-}
-
-function assertThrowsInstanceOf(a, b) {
-  try {
-    a();
-    console.log(a + " - " + b + ": false");
-  } catch (e) {
-    console.log(a + " - " + b + "?: " + e.name);
-  }
-}
-
-for (let sym of [Symbol.iterator, Symbol(), Symbol("description")]) {
-    let re = /a/;
-    assertEq(re.source, "a");
-    assertThrowsInstanceOf( function () { re.compile(sym); }, "TypeError");
-    assertEq(re.source, "a");
-}
-
-for (let sym of [Symbol.iterator, Symbol(), Symbol("description")]) {
-    assertThrowsInstanceOf(function () { RegExp(sym); }, "TypeError");
-    assertThrowsInstanceOf(function () { new RegExp(sym); }, "TypeError");
-
-    assertThrowsInstanceOf(function () { RegExp(sym, "g"); }, "TypeError");
-    assertThrowsInstanceOf(function () { new RegExp(sym, "g"); }, "TypeError");
-}
-
-/*
-Actual results:
-
-a == a: true
-function () { re.compile(sym); } - TypeError: false
-undefined == a: false
-a == a: true
-function () { re.compile(sym); } - TypeError: false
-undefined == a: false
-a == a: true
-function () { re.compile(sym); } - TypeError: false
-undefined == a: false
-function () { RegExp(sym); } - TypeError: false
-function () { new RegExp(sym); } - TypeError: false
-function () { RegExp(sym, "g"); } - TypeError: false
-function () { new RegExp(sym, "g"); } - TypeError: false
-function () { RegExp(sym); } - TypeError: false
-function () { new RegExp(sym); } - TypeError: false
-function () { RegExp(sym, "g"); } - TypeError: false
-function () { new RegExp(sym, "g"); } - TypeError: false
-function () { RegExp(sym); } - TypeError: false
-function () { new RegExp(sym); } - TypeError: false
-function () { RegExp(sym, "g"); } - TypeError: false
-function () { new RegExp(sym, "g"); } - TypeError: false
-
-Expected results:
-
-a == a: true
-function () { re.compile(sym); } - TypeError?: TypeError
-a == a: true
-function () { re.compile(sym); } - TypeError?: TypeError
-a == a: true
-function () { re.compile(sym); } - TypeError?: TypeError
-a == a: true
-function () { RegExp(sym); } - TypeError?: TypeError
-function () { new RegExp(sym); } - TypeError?: TypeError
-function () { RegExp(sym, "g"); } - TypeError?: TypeError
-function () { new RegExp(sym, "g"); } - TypeError?: TypeError
-function () { RegExp(sym); } - TypeError?: TypeError
-function () { new RegExp(sym); } - TypeError?: TypeError
-function () { RegExp(sym, "g"); } - TypeError?: TypeError
-function () { new RegExp(sym, "g"); } - TypeError?: TypeError
-function () { RegExp(sym); } - TypeError?: TypeError
-function () { new RegExp(sym); } - TypeError?: TypeError
-function () { RegExp(sym, "g"); } - TypeError?: TypeError
-function () { new RegExp(sym, "g"); } - TypeError?: TypeError
-*/
-```
-* \+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)
-* \+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)
+* ~~[UXP@tree#js_regexp_ordinary-object_1](https://github.com/janekptacijarabaci/UXP/tree/js_regexp_ordinary-object_1) (JS - `RegExp.prototype` should be an ordinary object)~~
+  * ~~[Bug 1192038](https://bugzilla.mozilla.org/show_bug.cgi?id=1192038)~~
+    * ~~\+ [Bug 1323868](https://bugzilla.mozilla.org/show_bug.cgi?id=1323868)~~
+  * ~~[UXP#77](https://github.com/MoonchildProductions/UXP/issues/77)~~
+* ~~[UXP@tree#js_function_name_1](https://github.com/janekptacijarabaci/UXP/tree/js_function_name_1) (JS - Function `name` property)~~
+  * ~~[Bug 883377](https://bugzilla.mozilla.org/show_bug.cgi?id=883377)~~
+    * ~~\+ [Bug 1317309](https://bugzilla.mozilla.org/show_bug.cgi?id=1317309)~~
+    * ~~\+ [Bug 1320388](https://bugzilla.mozilla.org/show_bug.cgi?id=1320388)~~
+    * ~~\+ [Bug 1320042](https://bugzilla.mozilla.org/show_bug.cgi?id=1320042)~~
+  * ~~[UXP#78](https://github.com/MoonchildProductions/UXP/issues/78)~~
 
 ## 1) Installer bustage (Basilisk, then Pale Moon)
 
@@ -574,28 +408,15 @@ function () { new RegExp(sym, "g"); } - TypeError?: TypeError
   * \+ [Bug 1204028](https://bugzilla.mozilla.org/show_bug.cgi?id=1204028)
     * \+ [Bug 1322314](https://bugzilla.mozilla.org/show_bug.cgi?id=1322314)
 ``` javascript
-var scope = new Proxy({x: 0}, {
-  has(t, pk) {
-    console.log("has:" + pk);
-    return Reflect.has(t, pk);
-  }
-});
-var obj = {get v() { console.log("get"); }};
-var key = {toString() { console.log("toStr"); return "v"; }};
-with (scope) {
-  ({[key]: x} = obj)
-}
 ({a: (console.log("lhs"), {}).a} = {get a(){console.log("rhs")}})
 
 /*
 Actual results:
 
-`has:obj has:key toStr get has:x`
 `rhs - lhs`
 
 Expected results:
 
-`has:obj has:key toStr has:x get`
 `lhs - rhs`
 */
 ```
