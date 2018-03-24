@@ -631,9 +631,188 @@ THROW called
     * \+ [Bug 1342553](https://bugzilla.mozilla.org/show_bug.cgi?id=1342553)
       * \+ [Bug 1331585](https://bugzilla.mozilla.org/show_bug.cgi?id=1331585)
       * \+ [Bug 1334314](https://bugzilla.mozilla.org/show_bug.cgi?id=1334314)
+``` javascript
+// 1331585
+function assertEq(a, b) {
+  console.log(a.toString() + " == " + b + ": " + (a == b));
+}
+
+function assertThrowsValue(a, b) {
+  try {
+    a();
+  } catch (e) {
+    console.log(e + " == " + b + ": " + (e == b));
+  }
+}
+
+function throwlhs() {
+  throw "in lhs";
+}
+
+function makeIterator(overrides) {
+  var iterator = {
+    next: function() {
+      if (overrides && overrides.next)
+        return overrides.next();
+      return { done: false };
+    },
+    return: function() {
+      if (overrides && overrides.ret)
+        return overrides.ret();
+      return { done: true };
+    }
+  };
+
+  return function() { return iterator; };
+};
+
+    // throw in lhs ref calls IteratorClose with falsy "done".
+    iterable[Symbol.iterator] = makeIterator({
+        next: function() {
+            // "done" is undefined.
+            return {};
+        },
+        ret: function() {
+            returnCalled++;
+            return {};
+        }
+    });
+    assertThrowsValue(function() {
+        0, [...{}[throwlhs()]] = iterable;
+    }, "in lhs");
+    assertEq(returnCalled, ++returnCalledExpected);
+
+/*
+Actual results:
+Expected results:
+
+in lhs == in lhs: true
+3 == 3: true
+*/
+```
+``` javascript
+// 1346862
+function assertEq(a, b) {
+  console.log(a.toString() + " == " + b + ": " + (a == b));
+}
+
+function assertThrowsValue(a, b) {
+  try {
+    a();
+  } catch (e) {
+    console.log(e + " == " + b + ": " + (e == b));
+  }
+}
+
+function makeIterator(overrides) {
+  var iterator = {
+    next: function() {
+      if (overrides && overrides.next)
+        return overrides.next();
+      return { done: false };
+    },
+    return: function() {
+      if (overrides && overrides.ret)
+        return overrides.ret();
+      return { done: true };
+    }
+  };
+
+  return function() { return iterator; };
+};
+
+    var returnCalled = 0;
+    var returnCalledExpected = 0;
+    var catchEntered = 0;
+    var finallyEntered = 0;
+    var finallyEnteredExpected = 0;
+    var iterable = {};
+    iterable[Symbol.iterator] = makeIterator({
+        ret: function() {
+            returnCalled++;
+            throw 42;
+        }
+    });
+
+    // inner try cannot catch IteratorClose throwing
+    assertThrowsValue(function() {
+        for (var x of iterable) {
+            try {
+                return;
+            } catch (e) {
+                catchEntered++;
+            } finally {
+                finallyEntered++;
+            }
+        }
+    }, 42);
+    assertEq(returnCalled, ++returnCalledExpected);
+    assertEq(catchEntered, 0);
+    assertEq(finallyEntered, ++finallyEnteredExpected);
+
+/*
+Actual results:
+Expected results:
+
+42 == 42: true
+1 == 1: true
+0 == 0: true
+1 == 1: true
+*/
+```
   * \+ [Bug 1357075](https://bugzilla.mozilla.org/show_bug.cgi?id=1357075)
+``` javascript
+var iterable = {};
+var iterator = {
+  return: 1
+};
+iterable[Symbol.iterator] = function() {
+  return iterator;
+};
+for ([ class get {} ().iterator ] of [iterable]) {}
+
+/*
+Actual results:
+
+[crash]
+
+Expected results:
+
+TypeError: 1 is not a function
+*/
+```
   * \+ [Bug 1360839](https://bugzilla.mozilla.org/show_bug.cgi?id=1360839)
 ``` javascript
+function* wrap() {
+  let iter = {
+    [Symbol.iterator]() {
+      return this;
+    },
+    next() {
+      return { value: 10, done: false };
+    },
+    return() {
+      console.log("return is called");
+      return {};
+    }
+  };
+  for (const i of iter) {
+    yield i;
+  }
+}
+for (const i of wrap()) {
+  break;
+}
+
+/*
+Actual results:
+Expected result:
+
+"return is called"
+*/
+```
+``` javascript
+// ALL
 function assertEq(a, b) {
   console.log(a.toString() + " == " + b + ": " + (a == b));
 }
