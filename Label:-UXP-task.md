@@ -437,6 +437,179 @@ Expected results:
       * \+ [Bug 1334314](https://bugzilla.mozilla.org/show_bug.cgi?id=1334314)
   * \+ [Bug 1357075](https://bugzilla.mozilla.org/show_bug.cgi?id=1357075)
   * \+ [Bug 1360839](https://bugzilla.mozilla.org/show_bug.cgi?id=1360839)
+``` javascript
+function assertEq(a, b) {
+  console.log(a.toString() + " == " + b + ": " + (a == b));
+}
+
+function assertThrowsInstanceOf(a, b) {
+  try {
+    a();
+    console.log(a + " - " + b + ": false");
+  } catch (e) {
+    console.log(a + " - " + b + "?: " + e.name);
+  }
+}
+
+function assertThrowsValue(a, b) {
+  try {
+    a();
+  } catch (e) {
+    console.log(e + " == " + b + ": " + (e == b));
+  }
+}
+
+function makeIterator(overrides) {
+  var iterator = {
+    next: function() {
+      if (overrides && overrides.next)
+        return overrides.next();
+      return { done: false };
+    },
+    return: function() {
+      if (overrides && overrides.ret)
+        return overrides.ret();
+      return { done: true };
+    }
+  };
+
+  return function() { return iterator; };
+};
+
+    var returnCalled = 0;
+    var returnCalledExpected = 0;
+    var iterable = {};
+    iterable[Symbol.iterator] = makeIterator({
+        ret: function() {
+            returnCalled++;
+            return {};
+        }
+    });
+
+    // break calls iter.return
+    for (var x of iterable)
+        break;
+    assertEq(returnCalled, ++returnCalledExpected);
+
+    // throw in body calls iter.return
+    assertThrowsValue(function() {
+        for (var x of iterable)
+            throw "in body";
+    }, "in body");
+    assertEq(returnCalled, ++returnCalledExpected);
+
+    // throw in lhs ref calls iter.return
+    function throwlhs() {
+        throw "in lhs";
+    }
+    assertThrowsValue(function() {
+        for ((throwlhs()) of iterable)
+            continue;
+    }, "in lhs");
+    assertEq(returnCalled, ++returnCalledExpected);
+
+    // throw in iter.return doesn't re-call iter.return
+    iterable[Symbol.iterator] = makeIterator({
+        ret: function() {
+            returnCalled++;
+            throw "in iter.return";
+        }
+    });
+    assertThrowsValue(function() {
+        for (var x of iterable)
+            break;
+    }, "in iter.return");
+    assertEq(returnCalled, ++returnCalledExpected);
+
+    // throw in iter.next doesn't call IteratorClose
+    iterable[Symbol.iterator] = makeIterator({
+        next: function() {
+            throw "in next";
+        }
+    });
+    assertThrowsValue(function() {
+        for (var x of iterable)
+            break;
+    }, "in next");
+    assertEq(returnCalled, returnCalledExpected);
+
+    // "return" must return an Object.
+    iterable[Symbol.iterator] = makeIterator({
+        ret: function() {
+            returnCalled++;
+            return 42;
+        }
+    });
+    assertThrowsInstanceOf(function() {
+        for (var x of iterable)
+            break;
+    }, TypeError);
+    assertEq(returnCalled, ++returnCalledExpected);
+
+    // continue doesn't call iter.return for the loop it's continuing
+    var i = 0;
+    iterable[Symbol.iterator] = makeIterator({
+        next: function() {
+            return { done: i++ > 5 };
+        },
+        ret: function() {
+            returnCalled++;
+            return {};
+        }
+    });
+    for (var x of iterable)
+        continue;
+    assertEq(returnCalled, returnCalledExpected);
+
+    // continue does call iter.return for loops it skips
+    i = 0;
+    L: do {
+        for (var x of iterable)
+            continue L;
+    } while (false);
+    assertEq(returnCalled, ++returnCalledExpected);
+
+/*
+Actual results:
+
+0 == 1: false
+in body == in body: true
+0 == 2: false
+in lhs == in lhs: true
+0 == 3: false
+0 == 4: false
+in next == in next: true
+0 == 4: false
+function () {
+        for (var x of iterable)
+            break;
+    } - function TypeError() {
+    [native code]
+}: false
+0 == 5: false
+0 == 6: false
+
+Expected results:
+
+1 == 1: true
+in body == in body: true
+2 == 2: true
+in lhs == in lhs: true
+3 == 3: true
+in iter.return == in iter.return: true
+4 == 4: true
+in next == in next: true
+4 == 4: true
+function () {
+        for (var x of iterable)
+            break;
+    } - function TypeError() {
+    [native code]
+}?: TypeError
+5 == 5: true
+6 == 6: true
+*/
+```
 * [UXP@tree#js_regexp_lastindex_1](https://github.com/janekptacijarabaci/UXP/tree/js_regexp_lastindex_1) (JS - Implement RegExp.lastIndex changes)
   * [Bug 1317397](https://bugzilla.mozilla.org/show_bug.cgi?id=1317397)
     * [Bug 1343375](https://bugzilla.mozilla.org/show_bug.cgi?id=1343375)
