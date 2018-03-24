@@ -488,10 +488,142 @@ Expected results:
 */
 ```
   * \+ [Bug 1334799](https://bugzilla.mozilla.org/show_bug.cgi?id=1334799)
+``` javascript
+function assertEq(a, b) {
+  console.log(a.toString() + " == " + b + ": " + (a == b));
+}
+
+var called = 0;
+function reset() {
+  called = 0;
+}
+var obj = {
+  [Symbol.iterator]() {
+    return {
+      next() {
+        return { value: 10, done: false };
+      },
+      return() {
+        called++;
+        return {};
+      }
+    };
+  }
+};
+
+var a = (function () {
+    for (var x in [0]) {
+        try {} finally {
+            return 11;
+        }
+    }
+})();
+assertEq(a, 11);
+
+reset();
+var b = (function () {
+    for (var x of obj) {
+        try {} finally {
+            return 12;
+        }
+    }
+})();
+assertEq(called, 1);
+assertEq(b, 12);
+
+reset();
+var c = (function () {
+    for (var x in [0]) {
+        for (var y of obj) {
+            try {} finally {
+                return 13;
+            }
+        }
+    }
+})();
+assertEq(called, 1);
+assertEq(c, 13);
+
+reset();
+var d = (function () {
+    for (var x in [0]) {
+        for (var y of obj) {
+            try {} finally {
+                for (var z in [0]) {
+                    for (var w of obj) {
+                        try {} finally {
+                            return 14;
+                        }
+                    }
+                }
+            }
+        }
+    }
+})();
+assertEq(called, 2);
+assertEq(d, 14);
+
+/*
+Actual results:
+
+[crash]
+
+Expected results:
+
+11 == 11: true
+1 == 1: true
+12 == 12: true
+1 == 1: true
+13 == 13: true
+2 == 2: true
+14 == 14: true
+*/
+```
   * \+ [Bug 1322069](https://bugzilla.mozilla.org/show_bug.cgi?id=1322069)
   * \+ [Bug 1333946](https://bugzilla.mozilla.org/show_bug.cgi?id=1333946)
   * \+ [Bug 1335996](https://bugzilla.mozilla.org/show_bug.cgi?id=1335996)
   * \+ [Bug 1338796](https://bugzilla.mozilla.org/show_bug.cgi?id=1338796)
+``` javascript
+var iterable = {
+    [Symbol.iterator]() {
+        return {
+            next(x) {
+                console.log("NEXT called");
+                return { done: false };
+            },
+            return(x) {
+                console.log("RETURN called");
+                return { done: true };
+            },
+            throw(e) {
+                console.log("THROW called");
+                throw e;
+            },
+        };
+    }
+};
+
+function* y() {
+    yield* iterable;
+}
+
+var g1 = y();
+g1.next();
+try { g1.throw(); } catch (e) { }
+
+/*
+Actual results:
+
+NEXT called
+THROW called
+RETURN called
+
+Expected results:
+
+NEXT called
+THROW called
+*/
+```
   * \+ [Bug 1341339](https://bugzilla.mozilla.org/show_bug.cgi?id=1341339)
   * \+ [Bug 1346862](https://bugzilla.mozilla.org/show_bug.cgi?id=1346862)
     * \+ [Bug 1344753](https://bugzilla.mozilla.org/show_bug.cgi?id=1344753)
