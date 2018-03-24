@@ -423,6 +423,70 @@ Expected results:
   * \+ [Bug 1331444](https://bugzilla.mozilla.org/show_bug.cgi?id=1331444)
   * \+ [Bug 1332155](https://bugzilla.mozilla.org/show_bug.cgi?id=1332155)
   * \+ [Bug 1332881](https://bugzilla.mozilla.org/show_bug.cgi?id=1332881)
+``` javascript
+function assertEq(a, b) {
+  console.log(a.toString() + " == " + b + ": " + (a == b));
+}
+
+var a = (function () {
+    for (var x in [0]) {
+        try {} finally {
+            return 11;
+        }
+    }
+})();
+assertEq(a, 11);
+
+var b = (function () {
+    for (var x of [0]) {
+        try {} finally {
+            return 12;
+        }
+    }
+})();
+assertEq(b, 12);
+
+var c = (function () {
+    for (var x in [0]) {
+        for (var y of [0]) {
+            try {} finally {
+                return 13;
+            }
+        }
+    }
+})();
+assertEq(c, 13);
+
+var d = (function () {
+    for (var x in [0]) {
+        for (var y of [0]) {
+            try {} finally {
+                for (var z in [0]) {
+                    for (var w of [0]) {
+                        try {} finally {
+                            return 14;
+                        }
+                    }
+                }
+            }
+        }
+    }
+})();
+assertEq(d, 14);
+
+/*
+Actual results:
+
+[crash]
+
+Expected results:
+
+11 == 11: true
+12 == 12: true
+13 == 13: true
+14 == 14: true
+*/
+```
   * \+ [Bug 1334799](https://bugzilla.mozilla.org/show_bug.cgi?id=1334799)
   * \+ [Bug 1322069](https://bugzilla.mozilla.org/show_bug.cgi?id=1322069)
   * \+ [Bug 1333946](https://bugzilla.mozilla.org/show_bug.cgi?id=1333946)
