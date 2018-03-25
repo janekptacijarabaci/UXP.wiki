@@ -670,6 +670,9 @@ function makeIterator(overrides) {
   return function() { return iterator; };
 };
 
+    var returnCalled = 0;
+    var returnCalledExpected = 0;
+    var iterable = {};    
     // throw in lhs ref calls IteratorClose with falsy "done".
     iterable[Symbol.iterator] = makeIterator({
         next: function() {
