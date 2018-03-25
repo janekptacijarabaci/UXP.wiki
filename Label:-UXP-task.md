@@ -420,6 +420,10 @@ Expected results:
 `lhs - rhs`
 */
 ```
+  * \+ [Bug 1310155](https://bugzilla.mozilla.org/show_bug.cgi?id=1310155)
+    * ...and dependencies
+  * \+ [Bug 1286505](https://bugzilla.mozilla.org/show_bug.cgi?id=1286505)
+    * ...and dependencies
   * \+ [Bug 1331444](https://bugzilla.mozilla.org/show_bug.cgi?id=1331444)
   * \+ [Bug 1332155](https://bugzilla.mozilla.org/show_bug.cgi?id=1332155)
   * \+ [Bug 1332881](https://bugzilla.mozilla.org/show_bug.cgi?id=1332881)
