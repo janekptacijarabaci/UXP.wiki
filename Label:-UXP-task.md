@@ -158,6 +158,9 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * ~~[Bug 1317397](https://bugzilla.mozilla.org/show_bug.cgi?id=1317397)~~
     * ~~\+ [Bug 1343375](https://bugzilla.mozilla.org/show_bug.cgi?id=1343375)~~
   * ~~[UXP@commit#8d5ec757ece850fb7ad5c712868f305636e41177](https://github.com/MoonchildProductions/UXP/commit/8d5ec757ece850fb7ad5c712868f305636e41177)~~
+* ~~[UXP@tree#js_array_values_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_values_1) (JS - support for `Array.prototype.values()`)~~
+  * ~~[Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)~~
+  * ~~[UXP@commit#424ed1b165e50f2e71c082c0c70fcda2a2764d18](https://github.com/MoonchildProductions/UXP/commit/424ed1b165e50f2e71c082c0c70fcda2a2764d18)~~
 
 ## 1) Installer bustage (Basilisk, then Pale Moon)
 
@@ -429,8 +432,6 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
 * [moebius#243](https://github.com/MoonchildProductions/moebius/pull/243) (XPCOM - `exportFunction()` - wrong `.length` attribute)
 * [UXP@tree#js_location_hash_1](https://github.com/janekptacijarabaci/UXP/tree/js_location_hash_1) (JS - location.hash - no escape single quote)
   * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
-* [UXP@tree#js_array_values_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_values_1) (JS - support for `Array.prototype.values()`)
-  * [Bug 1420101](https://bugzilla.mozilla.org/show_bug.cgi?id=1420101)
 * [ECMAScript 2018 (Draft); Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
 ``` javascript
 function latex(str) { 
