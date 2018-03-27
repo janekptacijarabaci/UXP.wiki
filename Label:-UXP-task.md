@@ -156,7 +156,7 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * ~~[UXP@commit#e19749682050ff716fc9ff3bbc05ee3911570670](https://github.com/MoonchildProductions/UXP/commit/e19749682050ff716fc9ff3bbc05ee3911570670)~~
 * ~~[UXP@tree#js_regexp_lastindex_1](https://github.com/janekptacijarabaci/UXP/tree/js_regexp_lastindex_1) (JS - support for `RegExp.lastIndex` changes)~~
   * ~~[Bug 1317397](https://bugzilla.mozilla.org/show_bug.cgi?id=1317397)~~
-    * ~~[Bug 1343375](https://bugzilla.mozilla.org/show_bug.cgi?id=1343375)~~
+    * ~~\+ [Bug 1343375](https://bugzilla.mozilla.org/show_bug.cgi?id=1343375)~~
   * ~~[UXP@commit#8d5ec757ece850fb7ad5c712868f305636e41177](https://github.com/MoonchildProductions/UXP/commit/8d5ec757ece850fb7ad5c712868f305636e41177)~~
 
 ## 1) Installer bustage (Basilisk, then Pale Moon)
