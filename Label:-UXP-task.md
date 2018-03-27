@@ -433,6 +433,8 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
 * [UXP@tree#js_location_hash_1](https://github.com/janekptacijarabaci/UXP/tree/js_location_hash_1) (JS - location.hash - no escape single quote)
   * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
 * [ECMAScript 2018 (Draft); Bug 1019116: Add finally method to Promises](https://bugzilla.mozilla.org/show_bug.cgi?id=1019116)
+  * \+ [Bug 1336705](https://bugzilla.mozilla.org/show_bug.cgi?id=1336705)
+    * \+ [Bug 1317376](https://bugzilla.mozilla.org/show_bug.cgi?id=1317376)
 * [ECMAScript Next; Bug 1380881: Implement optional catch binding proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1380881)
 * [ECMAScript Next; Bug 1421398: Implement `Array.prototype.flatten` and `Array.prototype.flatMap`](https://bugzilla.mozilla.org/show_bug.cgi?id=1421398)
 * [ECMAScript Next; Bug 1434007: Implement `String.prototype.trimStart` and `String.prototype.trimEnd`](https://bugzilla.mozilla.org/show_bug.cgi?id=1434007)
