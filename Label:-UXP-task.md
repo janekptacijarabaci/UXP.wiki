@@ -432,6 +432,24 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
 * [moebius#243](https://github.com/MoonchildProductions/moebius/pull/243) (XPCOM - `exportFunction()` - wrong `.length` attribute)
 * [UXP@tree#js_location_hash_1](https://github.com/janekptacijarabaci/UXP/tree/js_location_hash_1) (JS - location.hash - no escape single quote)
   * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
+* [ECMAScript 2018 (Draft); Bug 1317375: Implement "Template Literals Revision / Lifting Template Literal Restriction" ECMAScript proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
+  * \+ [Bug 1326454](https://bugzilla.mozilla.org/show_bug.cgi?id=1326454)
+``` javascript
+function latex(str) { 
+  return { "cooked": str[0], "raw": str.raw[0] }
+} 
+console.log(latex`\unicode`);
+
+/*
+Actual results:
+
+Exception: SyntaxError: malformed Unicode character escape sequence
+
+Expected results:
+
+{ cooked: undefined, raw: "\\unicode" }
+*/
+```
 * [ECMAScript 2018 (Draft); Bug 1019116: Add finally method to Promises](https://bugzilla.mozilla.org/show_bug.cgi?id=1019116)
   * \+ [Bug 1336705](https://bugzilla.mozilla.org/show_bug.cgi?id=1336705)
     * \+ [Bug 1317376](https://bugzilla.mozilla.org/show_bug.cgi?id=1317376)
