@@ -452,6 +452,7 @@ Expected results:
 ```
 * [ECMAScript 2018 (Draft); Bug 1019116: Add finally method to Promises](https://bugzilla.mozilla.org/show_bug.cgi?id=1019116)
   * \+ [Bug 1336705](https://bugzilla.mozilla.org/show_bug.cgi?id=1336705)
+    * \+ [Bug 1323324](https://bugzilla.mozilla.org/show_bug.cgi?id=1323324)
     * \+ [Bug 1317376](https://bugzilla.mozilla.org/show_bug.cgi?id=1317376)
 * [ECMAScript Next; Bug 1380881: Implement optional catch binding proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1380881)
 * [ECMAScript Next; Bug 1421398: Implement `Array.prototype.flatten` and `Array.prototype.flatMap`](https://bugzilla.mozilla.org/show_bug.cgi?id=1421398)
