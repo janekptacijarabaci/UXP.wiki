@@ -454,6 +454,7 @@ Expected results:
   * \+ [Bug 1336705](https://bugzilla.mozilla.org/show_bug.cgi?id=1336705)
     * \+ [Bug 1323324](https://bugzilla.mozilla.org/show_bug.cgi?id=1323324)
     * \+ [Bug 1317376](https://bugzilla.mozilla.org/show_bug.cgi?id=1317376)
+    * \+ [Bug 1320408 - part 20](https://hg.mozilla.org/mozilla-central/rev/906483bd4d5e)
 * [ECMAScript Next; Bug 1380881: Implement optional catch binding proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1380881)
 * [ECMAScript Next; Bug 1421398: Implement `Array.prototype.flatten` and `Array.prototype.flatMap`](https://bugzilla.mozilla.org/show_bug.cgi?id=1421398)
 * [ECMAScript Next; Bug 1434007: Implement `String.prototype.trimStart` and `String.prototype.trimEnd`](https://bugzilla.mozilla.org/show_bug.cgi?id=1434007)
