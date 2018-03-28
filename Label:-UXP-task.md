@@ -456,6 +456,78 @@ Expected results:
       * \+ [Bug 1323324](https://bugzilla.mozilla.org/show_bug.cgi?id=1323324)
       * \+ [Bug 1317376](https://bugzilla.mozilla.org/show_bug.cgi?id=1317376)
       * \+ [Bug 1320408 - part 20](https://hg.mozilla.org/mozilla-central/rev/906483bd4d5e)
+``` javascript
+// 1317376
+var resolve;
+
+var p1 = new Promise(function(_resolve) { resolve = _resolve; });
+var p2 = p1.then(function() {
+    return p2;
+});
+
+p2.then(function() {
+    console.log("Resolved");
+}, function(reason) {
+    console.log("Rejected");
+});
+
+resolve();
+/*
+Actual results:
+
+Expected results:
+
+"Rejected"
+*/
+```
+``` javascript
+// Go to: https://www.palemoon.org/
+// 1. Then + Finally
+var someUrl = "https://www.palemoon.org/";
+// 2. Catch + Finally
+// var someUrl = "https://www.basilisk-browser.org/";
+
+var body = document.getElementsByTagName("body")[0];
+
+var elmThen1 = document.createElement("span");
+elmThen1.appendChild(document.createTextNode("Then:"));
+var elmCatch1 = document.createElement("span");
+elmCatch1.appendChild(document.createTextNode("Catch:"));
+var elmFinally1 = document.createElement("span");
+elmFinally1.appendChild(document.createTextNode("Finally:"));
+
+var elmThen2 = document.createElement("div");
+elmThen2.setAttribute("id", "idThen");
+var elmCatch2 = document.createElement("div");
+elmCatch2.setAttribute("id", "idCatch");
+var elmFinally2 = document.createElement("div");
+elmFinally2.setAttribute("id", "idFinally");
+
+body.appendChild(elmThen1);
+body.appendChild(elmThen2);
+body.appendChild(elmCatch1);
+body.appendChild(elmCatch2);
+body.appendChild(elmFinally1);
+body.appendChild(elmFinally2);
+
+var fetchAndDisplay = ({ url }) => {
+  fetch(url)
+    .then((response) => response.text())
+    .then((text) => {
+      document.getElementById("idThen").textContent = text;
+    })
+    .catch((error) => {
+      document.getElementById("idCatch").textContent = error.message;
+    })
+    .finally(() => {
+      document.getElementById("idFinally").textContent = "finally";
+    });
+};
+
+fetchAndDisplay({
+  url: someUrl
+});
+```
 * [ECMAScript Next; Bug 1380881: Implement optional catch binding proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1380881)
 * [ECMAScript Next; Bug 1421398: Implement `Array.prototype.flatten` and `Array.prototype.flatMap`](https://bugzilla.mozilla.org/show_bug.cgi?id=1421398)
 * [ECMAScript Next; Bug 1434007: Implement `String.prototype.trimStart` and `String.prototype.trimEnd`](https://bugzilla.mozilla.org/show_bug.cgi?id=1434007)
