@@ -927,7 +927,7 @@ Expected results:
     * \+ [Bug 1336705](https://bugzilla.mozilla.org/show_bug.cgi?id=1336705)
       * \+ [Bug 1323324](https://bugzilla.mozilla.org/show_bug.cgi?id=1323324)
       * \+ [Bug 1317376](https://bugzilla.mozilla.org/show_bug.cgi?id=1317376)
-      * \+ [Bug 1320408 - part 20](https://hg.mozilla.org/mozilla-central/rev/906483bd4d5e)
+      * \+ [Bug 1320408 - Part 20](https://hg.mozilla.org/mozilla-central/rev/906483bd4d5e)
 ``` javascript
 // Bug 1317376
 var resolve;
