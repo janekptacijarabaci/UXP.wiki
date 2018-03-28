@@ -1001,8 +1001,93 @@ fetchAndDisplay({
 });
 ```
 * [ECMAScript Next; Bug 1380881: Implement optional catch binding proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1380881)
-* [ECMAScript Next; Bug 1421398: Implement `Array.prototype.flatten` and `Array.prototype.flatMap`](https://bugzilla.mozilla.org/show_bug.cgi?id=1421398)
-* [ECMAScript Next; Bug 1434007: Implement `String.prototype.trimStart` and `String.prototype.trimEnd`](https://bugzilla.mozilla.org/show_bug.cgi?id=1434007)
+
+* [UXP@tree#js_array_flatten_flatMap_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_flatten_flatMap_1) (JS - support for `Array.prototype.flatten` and `Array.prototype.flatMap` [ECMAScript Next])
+  * [Bug 1421398](https://bugzilla.mozilla.org/show_bug.cgi?id=1421398)
+``` javascript
+var arr1 = [1, 2, [3, 4]];
+console.log(arr1.flatten());
+// [1, 2, 3, 4]
+
+var arr2 = [1, 2, [3, 4, [5, 6]]];
+console.log(arr2.flatten());
+// [1, 2, 3, 4, [5, 6]]
+
+var arr3 = [1, 2, [3, 4, [5, 6]]];
+console.log(arr3.flatten(2));
+// [1, 2, 3, 4, 5, 6]
+```
+``` javascript
+var arr4 = [1, 2, , 4, 5];
+console.log(arr4.flatten());
+// [1, 2, 4, 5]
+```
+``` javascript
+var arr1 = [1, 2, [3, 4]];
+console.log(arr1.flatten());
+// is equivalent to
+console.log(arr1.reduce((acc, val) => acc.concat(val), []));
+// [1, 2, 3, 4]
+```
+``` javascript
+var arr1 = [1, 2, 3, 4];
+
+console.log(arr1.map(x => [x * 2])); 
+// [[2], [4], [6], [8]]
+
+console.log(arr1.flatMap(x => [x * 2]));
+// [2, 4, 6, 8]
+
+// only one level is flattened
+console.log(arr1.flatMap(x => [[x * 2]]));
+// [[2], [4], [6], [8]]
+```
+``` javascript
+var arr1 = [1, 2, 3, 4];
+
+console.log(arr1.flatMap(x => [x * 2]));
+// is equivalent to
+console.log(arr1.reduce((acc, x) => acc.concat([x * 2]), []));
+// [2, 4, 6, 8]
+```
+* [UXP@tree#js_string_trimStart_trimEnd_1](https://github.com/janekptacijarabaci/UXP/tree/js_string_trimStart_trimEnd_1) (JS - support for `String.prototype.trimStart` and `String.prototype.trimEnd` [ECMAScript Next])
+  * [Bug 1434007](https://bugzilla.mozilla.org/show_bug.cgi?id=1434007)
+    * \+ [Bug 1320408 - Part 18](https://hg.mozilla.org/mozilla-central/rev/21048aea2793)
+``` javascript
+var str;
+
+str = '   foo   ';
+
+console.log(str.length);      // 9
+
+str = str.trimStart();
+console.log(str.length);      // 6
+console.log('"' + str + '"'); // 'foo  '
+
+str = '   foo   ';
+
+console.log(str.length);      // 9
+
+str = str.trimEnd();
+console.log(str.length);      // 6
+console.log('"' + str + '"'); // '  foo'
+
+str = '   foo   ';
+
+console.log(str.length);      // 9
+
+str = str.trimLeft();
+console.log(str.length);      // 6
+console.log('"' + str + '"'); // 'foo  '
+
+str = '   foo   ';
+
+console.log(str.length);      // 9
+
+str = str.trimRight();
+console.log(str.length);      // 6
+console.log('"' + str + '"'); // '  foo'
+```
 
 ---
 
