@@ -1000,8 +1000,59 @@ fetchAndDisplay({
   url: someUrl
 });
 ```
-* [ECMAScript Next; Bug 1380881: Implement optional catch binding proposal](https://bugzilla.mozilla.org/show_bug.cgi?id=1380881)
+* [UXP@tree#js_try_catch_binding_1](https://github.com/janekptacijarabaci/UXP/tree/js_try_catch_binding_1) (JS - support for optional catch binding [ECMAScript Next])
+  * [Bug 1380881](https://bugzilla.mozilla.org/show_bug.cgi?id=1380881)
+``` javascript
+function assertEq(a, b) {
+  console.log(a + " == " + b + ": " + (a == b));
+}
 
+var state = 'initial';
+try {
+    throw new Error('caught');
+    state = 'unreachable';
+} catch { // Note the lack of a binding
+    assertEq(state, 'initial');
+    state = 'caught';
+}
+assertEq(state, 'caught');
+
+
+var sigil1 = {};
+try {
+  throw sigil1;
+} catch (e) {
+  assertEq(e, sigil1);
+}
+
+
+var sigil2 = {};
+var reached = false;
+try {
+  try {
+    throw sigil1;
+  } catch {
+    reached = true;
+  } finally {
+    throw sigil2;
+  }
+} catch (e) {
+  assertEq(e, sigil2);
+}
+assertEq(reached, true);
+/*
+Actual results:
+
+Exception: SyntaxError: missing ( before catch
+
+Expected results:
+
+initial == initial: true
+caught == caught: true
+[object Object] == [object Object]: true
+true == true: true
+*/
+```
 * [UXP@tree#js_array_flatten_flatMap_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_flatten_flatMap_1) (JS - support for `Array.prototype.flatten` and `Array.prototype.flatMap` [ECMAScript Next])
   * [Bug 1421398](https://bugzilla.mozilla.org/show_bug.cgi?id=1421398)
 ``` javascript
