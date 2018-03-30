@@ -411,6 +411,7 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * \+ [Bug 1381421](https://bugzilla.mozilla.org/show_bug.cgi?id=1381421)
   * \+ [Bug 1371111](https://bugzilla.mozilla.org/show_bug.cgi?id=1371111)
     * \+ [Bug 1341029](https://bugzilla.mozilla.org/show_bug.cgi?id=1341029) (partially - fix typo in `removeEventListener`)
+    * \+ [Bug 1410292](https://bugzilla.mozilla.org/show_bug.cgi?id=1410292)
   * \+ [Bug 1390794](https://bugzilla.mozilla.org/show_bug.cgi?id=1390794)
   * \+ [Bug 1401876](https://bugzilla.mozilla.org/show_bug.cgi?id=1401876)
   * \+ [Bug 1397114](https://bugzilla.mozilla.org/show_bug.cgi?id=1397114)
