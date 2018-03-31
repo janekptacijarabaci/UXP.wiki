@@ -416,7 +416,6 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * \+ [Bug 1401876](https://bugzilla.mozilla.org/show_bug.cgi?id=1401876)
   * \+ [Bug 1397114](https://bugzilla.mozilla.org/show_bug.cgi?id=1397114)
   * \+ [Bug 1406859](https://bugzilla.mozilla.org/show_bug.cgi?id=1406859)
-  * \+ [Bug 1409731](https://bugzilla.mozilla.org/show_bug.cgi?id=1409731)
   * \+ [Bug 1446342](https://bugzilla.mozilla.org/show_bug.cgi?id=1446342)
 * ~~[moebius#97](https://github.com/MoonchildProductions/moebius/pull/97) (JS - Object - TypeError mentioning file and property name)~~
   * ~~[UXP@commit#c43c8f17629f2dde26f91d69f241fa7bd2165dab](https://github.com/MoonchildProductions/UXP/commit/c43c8f17629f2dde26f91d69f241fa7bd2165dab)~~
