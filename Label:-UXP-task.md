@@ -26,19 +26,6 @@
 </menulist>
 </overlay>
 ```
-* [UXP@tree#_native_52ESR_html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_html_input_datetime_1) (HTML - input - support for `datetime` - 1/2)
-  * [Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)
-    * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
-      * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
-  * [Bug 1283385](https://bugzilla.mozilla.org/show_bug.cgi?id=1283385)
-  * [Bug 1323109](https://bugzilla.mozilla.org/show_bug.cgi?id=1323109)
-  * [Bug 1314544](https://bugzilla.mozilla.org/show_bug.cgi?id=1314544)
-  * [Bug 1286182](https://bugzilla.mozilla.org/show_bug.cgi?id=1286182)
-  * [Bug 1325922](https://bugzilla.mozilla.org/show_bug.cgi?id=1325922)
-    * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
-      * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
-  * [Bug 1320225](https://bugzilla.mozilla.org/show_bug.cgi?id=1320225)
-  * [Bug 1341190](https://bugzilla.mozilla.org/show_bug.cgi?id=1341190)
 * ~~[Bug 1323193](https://bugzilla.mozilla.org/show_bug.cgi?id=1323193) (DevTools: Inspector - `Markup View`)~~
   * ~~[UXP#5](https://github.com/MoonchildProductions/UXP/pull/5)~~
 * ~~[Bug 1323700](https://bugzilla.mozilla.org/show_bug.cgi?id=1323700) (DevTools: Inspector - `CSS Path`)~~
@@ -387,7 +374,8 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * \+ [Bug 1321031](https://bugzilla.mozilla.org/show_bug.cgi?id=1321031)
   * \+ [Bug 1331683](https://bugzilla.mozilla.org/show_bug.cgi?id=1331683)
   * \+ [Bug 1342315](https://bugzilla.mozilla.org/show_bug.cgi?id=1342315)
-* [moebius#92](https://github.com/MoonchildProductions/moebius/pull/92) (HTML - input - support for `datetime`)
+* [UXP@tree#html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/html_input_datetime_1) (HTML - input - support for `datetime`)
+  * [moebius#92](https://github.com/MoonchildProductions/moebius/pull/92)
   * [Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)
     * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
       * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
@@ -416,7 +404,6 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * \+ [Bug 1401876](https://bugzilla.mozilla.org/show_bug.cgi?id=1401876)
   * \+ [Bug 1397114](https://bugzilla.mozilla.org/show_bug.cgi?id=1397114)
   * \+ [Bug 1406859](https://bugzilla.mozilla.org/show_bug.cgi?id=1406859)
-  * \+ [Bug 1446342](https://bugzilla.mozilla.org/show_bug.cgi?id=1446342)
 * ~~[moebius#97](https://github.com/MoonchildProductions/moebius/pull/97) (JS - Object - TypeError mentioning file and property name)~~
   * ~~[UXP@commit#c43c8f17629f2dde26f91d69f241fa7bd2165dab](https://github.com/MoonchildProductions/UXP/commit/c43c8f17629f2dde26f91d69f241fa7bd2165dab)~~
 * ~~[moebius#99](https://github.com/MoonchildProductions/moebius/pull/99) (CSP 2 - ignore `(x-)frame-options` if CSP with frame-ancestors directive exists)~~
