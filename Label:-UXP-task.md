@@ -225,7 +225,6 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * ~~[UXP@commit#1275cfecf8608fd8724ba8ac94349f10e266582e](https://github.com/MoonchildProductions/UXP/commit/1275cfecf8608fd8724ba8ac94349f10e266582e)~~
 * ~~[moebius#70](https://github.com/MoonchildProductions/moebius/pull/70) (Application/Toolkit: Places - livemarks - `0x80070057`)~~
   * ~~[UXP@commit#eda34d02aa8159def0d811846e9417c37cea15cd](https://github.com/MoonchildProductions/UXP/commit/eda34d02aa8159def0d811846e9417c37cea15cd)~~
-* [moebius#72](https://github.com/MoonchildProductions/moebius/pull/72) (tests: Marionette's DateTimeValue)
 * ~~[moebius#74](https://github.com/MoonchildProductions/moebius/pull/74) (DevTools: CSS - css-color-4 - fix typo)~~
   * ~~[UXP#7](https://github.com/MoonchildProductions/UXP/pull/7)~~
 * ~~[moebius#93](https://github.com/MoonchildProductions/moebius/pull/93) (DevTools: Network - transferred size, `DOMContentLoaded` and `load`)~~
@@ -405,6 +404,8 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * \+ [Bug 1397114](https://bugzilla.mozilla.org/show_bug.cgi?id=1397114)
   * \+ [Bug 1406859](https://bugzilla.mozilla.org/show_bug.cgi?id=1406859)
   * \+ [Bug 1446342](https://bugzilla.mozilla.org/show_bug.cgi?id=1446342)
+  * [moebius#72](https://github.com/MoonchildProductions/moebius/pull/72) (tests: Marionette's DateTimeValue)
+  * [moebius#110](https://github.com/MoonchildProductions/moebius/pull/110) (HTML - input - datetime - Datepicker shows incorrect month)
 ```
 <!--
 about:config
@@ -416,8 +417,10 @@ about:config
 <!--
 Bug 1446342: https://bugzilla.mozilla.org/show_bug.cgi?id=1446342
 
-TypeError: document.getAnonymousElementByAttribute is not a function  datetimebox.xml:1066:11
-TypeError: document.getAnonymousElementByAttribute is not a function  datetimebox.xml:52:11
+TypeError: document.getAnonymousElementByAttribute is not a function
+datetimebox.xml:1066:11
+TypeError: document.getAnonymousElementByAttribute is not a function
+datetimebox.xml:52:11
 -->
 <form>
   <input type="date">
@@ -443,7 +446,6 @@ TypeError: document.getAnonymousElementByAttribute is not a function  datetimebo
 * [moebius#106](https://github.com/MoonchildProductions/moebius/pull/106) (SVG - CanvasImageSource)
 * ~~[moebius#109](https://github.com/MoonchildProductions/moebius/pull/109) (Plugins - cross-origin iframe hides Flash from `navigator.plugins` even)~~
   * ~~[UXP@commit#6bb68deb2a1de8e2a54ffb6cfefa2d6eebb883ef](https://github.com/MoonchildProductions/UXP/commit/6bb68deb2a1de8e2a54ffb6cfefa2d6eebb883ef)~~
-* [moebius#110](https://github.com/MoonchildProductions/moebius/pull/110) (HTML - input - datetime - Datepicker shows incorrect month)
 * [moebius#119](https://github.com/MoonchildProductions/moebius/pull/119) ((Windows) Security - Certificate Stores - NSSCertDBTrustDomain allows end-entities)
 * [moebius#121](https://github.com/MoonchildProductions/moebius/pull/121) (JS - DOM - Selection API - `getSelection()`)
 * [moebius#123](https://github.com/MoonchildProductions/moebius/pull/123) (JS - DOM - Events - support for createEvent(`FocusEvent`))
