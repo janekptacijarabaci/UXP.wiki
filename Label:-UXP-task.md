@@ -1199,7 +1199,8 @@ console.log('"' + str + '"'); // '  foo'
 ---
 
 ## 6) Old UXP-task
-* [Pale-Moon#335](https://github.com/MoonchildProductions/Pale-Moon/pull/335) (Download API)
+* ~~[Pale-Moon#335](https://github.com/MoonchildProductions/Pale-Moon/pull/335) (Download API)~~
+  * ~~Currently is implemented~~
 * [Pale-Moon#583](https://github.com/MoonchildProductions/Pale-Moon/pull/583) (Plugin placeholder image/text)
 * [Pale-Moon#588](https://github.com/MoonchildProductions/Pale-Moon/pull/588) (Print preview)
 * [Pale-Moon#645](https://github.com/MoonchildProductions/Pale-Moon/pull/645) (DevTools: Storage)
