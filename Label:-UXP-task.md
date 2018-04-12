@@ -1213,7 +1213,8 @@ console.log('"' + str + '"'); // '  foo'
 * [Pale-Moon#903](https://github.com/MoonchildProductions/Pale-Moon/pull/903) (Customizable toolbars)
 * [Pale-Moon#975](https://github.com/MoonchildProductions/Pale-Moon/pull/975) (Customizable toolbars)
 * [Pale-Moon#1049](https://github.com/MoonchildProductions/Pale-Moon/pull/1049) (`about:permissions`; ForgetAboutSite)
-* [Pale-Moon#1069](https://github.com/MoonchildProductions/Pale-Moon/pull/1069) (`about:addons` - category icon)
+* ~~[Pale-Moon#1069](https://github.com/MoonchildProductions/Pale-Moon/pull/1069) (`about:addons` - category icon)~~
+  * ~~[UXP@commit#deea787c2efbb9c89caec8d9efc023ffafe75613](https://github.com/MoonchildProductions/UXP/commit/deea787c2efbb9c89caec8d9efc023ffafe75613)~~
 * [Pale-Moon#1071](https://github.com/MoonchildProductions/Pale-Moon/pull/1071) (Plugins - CSS)
 * ~~[Pale-Moon#1164](https://github.com/MoonchildProductions/Pale-Moon/pull/1164) (JS - `SourceMap` header)~~
   * ~~[moebius@commit#f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e](https://github.com/MoonchildProductions/moebius/commit/f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e)~~
