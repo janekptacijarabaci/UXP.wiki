@@ -221,7 +221,7 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
 * ~~[moebius#63](https://github.com/MoonchildProductions/moebius/pull/63) (DevTools: Network - proxy - remoteAddress)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#64](https://github.com/MoonchildProductions/moebius/pull/64) (Application/Toolkit: `about:support` - style clean up)~~
-  * ~~Is not used~~
+  * ~~Not used~~
 * [moebius#65](https://github.com/MoonchildProductions/moebius/pull/65) (Application/Toolkit: `about:...` - throws an errors)
 * ~~[moebius#68](https://github.com/MoonchildProductions/moebius/pull/68) (Application/Toolkit: Places - bookmarks - HTML export)~~
   * ~~[UXP@commit#8d709fbc81d3f2cbe285e0bba57b68f5d56732a1](https://github.com/MoonchildProductions/UXP/commit/8d709fbc81d3f2cbe285e0bba57b68f5d56732a1)~~
