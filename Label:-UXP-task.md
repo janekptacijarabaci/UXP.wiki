@@ -62,7 +62,7 @@ xhr2.onreadystatechange = function () {
   }
 };
 // This should cause a readystatechange event that calls abort().
-xhr2.open("GET", "...", true);
+xhr2.open("GET", "#", true);
 // Should not throw since abort() was a no-op.
 xhr2.send();
 
