@@ -249,7 +249,8 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#116](https://github.com/MoonchildProductions/moebius/pull/116) (DevTools: Network - the `secureConnectionStart`/the PerformanceTiming)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
-* [moebius#117](https://github.com/MoonchildProductions/moebius/pull/117) (Application/Toolkit: Login Manager Prompter - auth)
+* ~~[moebius#117](https://github.com/MoonchildProductions/moebius/pull/117) (Application/Toolkit: Login Manager Prompter - auth)~~
+  * ~~[UXP#125](https://github.com/MoonchildProductions/UXP/pull/125)~~
 * ~~[moebius#118](https://github.com/MoonchildProductions/moebius/pull/118) (DevTools: Network - security)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#124](https://github.com/MoonchildProductions/moebius/pull/124) (DevTools: Style editor - StyleSheetsActor)~~
