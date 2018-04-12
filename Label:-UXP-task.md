@@ -475,8 +475,9 @@ datetimebox.xml:52:11
 * [moebius#243](https://github.com/MoonchildProductions/moebius/pull/243) (XPCOM - `exportFunction()` - wrong `.length` attribute)
 * [UXP@tree#js_location_hash_1](https://github.com/janekptacijarabaci/UXP/tree/js_location_hash_1) (JS - location.hash - no escape single quote)
   * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
-* [UXP@tree#js_X-Content-Type-Options_nosniff_json_1](https://github.com/janekptacijarabaci/UXP/tree/js_X-Content-Type-Options_nosniff_json_1) (JS - change `X-Content-Type-Options: nosniff` allowed script MIME types to match the spec)
-  * [Bug 1431095](https://bugzilla.mozilla.org/show_bug.cgi?id=1431095)
+* ~~[UXP@tree#js_X-Content-Type-Options_nosniff_json_1](https://github.com/janekptacijarabaci/UXP/tree/js_X-Content-Type-Options_nosniff_json_1) (JS - change `X-Content-Type-Options: nosniff` allowed script MIME types to match the spec)~~
+  * ~~[Bug 1431095](https://bugzilla.mozilla.org/show_bug.cgi?id=1431095)~~
+  * ~~[UXP#126](https://github.com/MoonchildProductions/UXP/pull/126)~~
 * [UXP@tree#js_template_literals_1](https://github.com/janekptacijarabaci/UXP/tree/js_template_literals_1) (JS - support for `Template Literals Revision / Lifting Template Literal Restriction` [ECMAScript 2018 (Draft)])
   * [Bug 1317375](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
     * \+ [Bug 1326454](https://bugzilla.mozilla.org/show_bug.cgi?id=1326454)
