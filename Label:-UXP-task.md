@@ -191,18 +191,21 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
 * [UXP@tree#ForgetAboutSite_1](https://github.com/janekptacijarabaci/UXP/tree/ForgetAboutSite_1)
   * [moebius#30](https://github.com/MoonchildProductions/moebius/pull/30) (Application/Toolkit: ForgetAboutSite; + fix: tests)
   * [moebius#37](https://github.com/MoonchildProductions/moebius/pull/37) (Application/Toolkit: ForgetAboutSite; + fix: `ReferenceError: httpsURI is not defined`)
-* [moebius#40](https://github.com/MoonchildProductions/moebius/pull/40) (Application/Toolkit: Build - the updater)
-  * [Pale-Moon@commit#61ce72d7ad1702a784960680e1f4bff16db53a04](https://github.com/MoonchildProductions/Pale-Moon/commit/61ce72d7ad1702a784960680e1f4bff16db53a04)
+* ~~[moebius#40](https://github.com/MoonchildProductions/moebius/pull/40) (Application/Toolkit: Build - the updater)~~
+  * ~~[Pale-Moon@commit#61ce72d7ad1702a784960680e1f4bff16db53a04](https://github.com/MoonchildProductions/Pale-Moon/commit/61ce72d7ad1702a784960680e1f4bff16db53a04)~~
     * ~~[UXP@commit#0f99df52d5309158c7b916581c5a79496b1844db](https://github.com/MoonchildProductions/UXP/commit/0f99df52d5309158c7b916581c5a79496b1844db)~~
-    * [Missing fix - `*`](https://github.com/MoonchildProductions/UXP/blob/Checkpoint_1/toolkit/content/jar.mn#L31)
+    * ~~[Missing fix - `*`](https://github.com/MoonchildProductions/UXP/blob/Checkpoint_1/toolkit/content/jar.mn#L31)~~
+      * ~~[UXP@commit#ac05ab923af8bc5b0c077fe3a271492af19dbea8](https://github.com/MoonchildProductions/UXP/commit/ac05ab923af8bc5b0c077fe3a271492af19dbea8)~~
 * ~~[moebius#41](https://github.com/MoonchildProductions/moebius/pull/41) (Application/Toolkit: Places - bookmarks)~~
   * ~~[UXP@commit#442e2e04efa366a08f6b278e5241d53ba85d1d04](https://github.com/MoonchildProductions/UXP/commit/442e2e04efa366a08f6b278e5241d53ba85d1d04)~~
 * ~~[moebius#42](https://github.com/MoonchildProductions/moebius/pull/42) (Application/Toolkit: `about:license`)~~
   * ~~[UXP@commit#31c0e9aa6891cdc0cbeb81f2277626aa1cc7235a](https://github.com/MoonchildProductions/UXP/commit/31c0e9aa6891cdc0cbeb81f2277626aa1cc7235a)~~
 * ~~[moebius#43](https://github.com/MoonchildProductions/moebius/pull/43) (DevTools: Network - `Copy as cURL` (http version))~~
   * ~~[UXP@commit#814bfaddb9bd3d27bfb51e6229db9547177fe159](https://github.com/MoonchildProductions/UXP/commit/814bfaddb9bd3d27bfb51e6229db9547177fe159)~~
-* [moebius#46](https://github.com/MoonchildProductions/moebius/pull/46) (Application/Toolkit: Notifications - Desktop Notifications)
-* [moebius#47](https://github.com/MoonchildProductions/moebius/pull/47) (Application/Toolkit: Crypto Services (utils) - SHA224-512)
+* ~~[moebius#46](https://github.com/MoonchildProductions/moebius/pull/46) (Application/Toolkit: Notifications - Desktop Notifications)~~
+  * ~~[UXP@commit#d8598c1ed3264de0e7b6de21f62d4d5125177677](https://github.com/MoonchildProductions/UXP/commit/d8598c1ed3264de0e7b6de21f62d4d5125177677)~~
+* ~~[moebius#47](https://github.com/MoonchildProductions/moebius/pull/47) (Application/Toolkit: Crypto Services (utils) - SHA224-512)~~
+  * ~~[UXP@commit#c023a51e604fb16f64f93a9ffb59bf18515d9033](https://github.com/MoonchildProductions/UXP/commit/c023a51e604fb16f64f93a9ffb59bf18515d9033)~~
 * ~~[moebius#50](https://github.com/MoonchildProductions/moebius/pull/50) (DevTools: Scratchpad - `Reload and Run`)~~
   * ~~Not fixed: [UXP@commit#a80b5f2728fdb0d2eaeace78528ea8c64427d39e](https://github.com/MoonchildProductions/UXP/commit/a80b5f2728fdb0d2eaeace78528ea8c64427d39e)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
