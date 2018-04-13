@@ -243,7 +243,8 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#124](https://github.com/MoonchildProductions/moebius/pull/124) (DevTools: Style editor - StyleSheetsActor)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
-* [moebius#126](https://github.com/MoonchildProductions/moebius/pull/126) (typo: In a comment)
+* ~~[moebius#126](https://github.com/MoonchildProductions/moebius/pull/126) (typo: In a comment)~~
+  * ~~[UXP#149](https://github.com/MoonchildProductions/UXP/pull/149)~~
 * ~~[moebius#127](https://github.com/MoonchildProductions/moebius/pull/127) (DevTools: Network - security)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * [moebius#144](https://github.com/MoonchildProductions/moebius/pull/144) (Application/Toolkit: The cmd line - `-migration -p`)
@@ -263,7 +264,8 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
 * [moebius#228](https://github.com/MoonchildProductions/moebius/pull/228) (Application/Toolkit: [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227) - above - Installer bustage)
 * ~~[moebius#250](https://github.com/MoonchildProductions/moebius/pull/250) (DevTools: The cmd line - `-jsdebugger` - fix typo)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
-* [moebius#255](https://github.com/MoonchildProductions/moebius/pull/255) (Application/Toolkit: Style clean up)
+* ~~[moebius#255](https://github.com/MoonchildProductions/moebius/pull/255) (Application/Toolkit: Style clean up)~~
+  * ~~[UXP#148](https://github.com/MoonchildProductions/UXP/pull/148)~~
 * ~~[moebius#256](https://github.com/MoonchildProductions/moebius/pull/256) (DevTools: The cmd line - `-help`)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#257](https://github.com/MoonchildProductions/moebius/pull/257) (DevTool: The cmd line - `-browserconsole`)~~
@@ -331,9 +333,10 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * ~~[UXP@commit#b884cfd05e35ba96f26a864408d9cd67b913a13b](https://github.com/MoonchildProductions/UXP/commit/71119b4926181014e35094de9b8c48ed87be446c)~~
 * [moebius#71](https://github.com/MoonchildProductions/moebius/pull/71) (DOM - Pointer Events)
 * [moebius#73](https://github.com/MoonchildProductions/moebius/pull/73) (DOM - `window.requestIdleCallback`)
-* [moebius#76](https://github.com/MoonchildProductions/moebius/pull/76) (JS - DOM - Selection API - crashes)
-  * [Pale-Moon#1214](https://github.com/MoonchildProductions/Pale-Moon/pull/1214)
-    * [Bug 1350972](https://bugzilla.mozilla.org/show_bug.cgi?id=1350972)
+* ~~[moebius#76](https://github.com/MoonchildProductions/moebius/pull/76) (JS - DOM - Selection API - crashes)~~
+  * ~~[Pale-Moon#1214](https://github.com/MoonchildProductions/Pale-Moon/pull/1214)~~
+    * ~~[Bug 1350972](https://bugzilla.mozilla.org/show_bug.cgi?id=1350972)~~
+    * ~~[UXP#151](https://github.com/MoonchildProductions/UXP/pull/151)~~
 * ~~[moebius#77](https://github.com/MoonchildProductions/moebius/pull/77) (JS - DOM - `document.onvisibilitychange`)~~
   * ~~[UXP@commit#4577efd50f8361ffa787d7fcba5f5894438f826c](https://github.com/MoonchildProductions/UXP/commit/4577efd50f8361ffa787d7fcba5f5894438f826c)~~
 * ~~[moebius#78](https://github.com/MoonchildProductions/moebius/pull/78) (SVG v2 - support for radialGradient `fr` attribute)~~
@@ -356,6 +359,7 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * ~~[UXP@commit#6be9e507077bfdd2b8c82c203cf70f010ecce086](https://github.com/MoonchildProductions/UXP/commit/6be9e507077bfdd2b8c82c203cf70f010ecce086)~~
   * ~~[UXP@commit#ea44e60b7ed5f674b6de65fad669ac43a45438cc](https://github.com/MoonchildProductions/UXP/commit/ea44e60b7ed5f674b6de65fad669ac43a45438cc)~~
   * [UXP#commitcomment-28047433](https://github.com/MoonchildProductions/UXP/commit/6be9e507077bfdd2b8c82c203cf70f010ecce086#commitcomment-28047433)
+    * ~~[UXP#147](https://github.com/MoonchildProductions/UXP/pull/147)~~
 * [UXP@tree#js_dom_animationcancel_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_animationcancel_1) (JS - DOM - support for `animationcancel` event)
   * [moebius#89](https://github.com/MoonchildProductions/moebius/pull/89)
   * \+ [Bug 1202333](https://bugzilla.mozilla.org/show_bug.cgi?id=1202333)
