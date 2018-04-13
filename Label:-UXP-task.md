@@ -8,24 +8,10 @@
 * [UXP@tree#_native_52ESR_events_auxclick_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_events_auxclick_1)
   * [Pale-Moon#1175](https://github.com/MoonchildProductions/Pale-Moon/pull/1175) (Core: UI Events - support for `auxclick`)
     * [Bug 1304044](https://bugzilla.mozilla.org/show_bug.cgi?id=1304044)
-* [UXP@tree#_native_52ESR_xulWidgets_menulist_editable_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_xulWidgets_menulist_editable_1)
-  * [Pale-Moon#1203](https://github.com/MoonchildProductions/Pale-Moon/pull/1203) (Application/Toolkit: Places - livemarks - `menulist.xml`)
-    * [Bug 1142224](https://bugzilla.mozilla.org/show_bug.cgi?id=1142224) - an example:
-```
-<?xml version="1.0"?>
-<overlay xmlns="http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul">
-<!-- dom.allow_XUL_XBL_for_file = true (temporary) -->
-<menulist editable="true" oncommand="this.editable=false;"
-          style="width: 300px; max-height: 50px;">
-  <menupopup>
-    <menuitem label="option 1" value="1"/>
-    <menuitem label="option 2" value="2"/>
-    <menuitem label="option 3" value="3"/>
-    <menuitem label="option 4" value="4"/>
-  </menupopup>
-</menulist>
-</overlay>
-```
+* ~~[UXP@tree#_native_52ESR_xulWidgets_menulist_editable_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_xulWidgets_menulist_editable_1)~~
+  * ~~[Pale-Moon#1203](https://github.com/MoonchildProductions/Pale-Moon/pull/1203) (Application/Toolkit: Places - livemarks - `menulist.xml`)~~
+    * ~~[Bug 1142224](https://bugzilla.mozilla.org/show_bug.cgi?id=1142224)~~
+    * ~~[UXP#129](https://github.com/MoonchildProductions/UXP/pull/129)~~
 * ~~[Bug 1323193](https://bugzilla.mozilla.org/show_bug.cgi?id=1323193) (DevTools: Inspector - `Markup View`)~~
   * ~~[UXP#5](https://github.com/MoonchildProductions/UXP/pull/5)~~
 * ~~[Bug 1323700](https://bugzilla.mozilla.org/show_bug.cgi?id=1323700) (DevTools: Inspector - `CSS Path`)~~
@@ -215,7 +201,8 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * ~~\+ [moebius@commit#dbfcdcda8a4fa44d066469543743f6371801664a](https://github.com/MoonchildProductions/moebius/commit/dbfcdcda8a4fa44d066469543743f6371801664a)~~
   * ~~\+ [UXP@commit#56bd82c6fce2bce285baeec700a1eb3ecee2c7c6](https://github.com/MoonchildProductions/UXP/commit/56bd82c6fce2bce285baeec700a1eb3ecee2c7c6)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
-* [moebius#57](https://github.com/MoonchildProductions/moebius/pull/57) (Application/Toolkit: `about:support` - `Copy text to clipboard`)
+* ~~[moebius#57](https://github.com/MoonchildProductions/moebius/pull/57) (Application/Toolkit: `about:support` - `Copy text to clipboard`)~~
+  * ~~[UXP#135](https://github.com/MoonchildProductions/UXP/pull/135)~~
 * ~~[moebius#58](https://github.com/MoonchildProductions/moebius/pull/58) (DevTools: The cmd line - `-help`)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#63](https://github.com/MoonchildProductions/moebius/pull/63) (DevTools: Network - proxy - remoteAddress)~~
@@ -260,7 +247,8 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
 * ~~[moebius#127](https://github.com/MoonchildProductions/moebius/pull/127) (DevTools: Network - security)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * [moebius#144](https://github.com/MoonchildProductions/moebius/pull/144) (Application/Toolkit: The cmd line - `-migration -p`)
-* [moebius#154](https://github.com/MoonchildProductions/moebius/pull/154) (Application/Toolkit: Notifications - user settings)
+* ~~[moebius#154](https://github.com/MoonchildProductions/moebius/pull/154) (Application/Toolkit: Notifications - user settings)~~
+  * ~~[UXP#132](https://github.com/MoonchildProductions/UXP/pull/132)~~
 * ~~[moebius#162](https://github.com/MoonchildProductions/moebius/pull/162) (DevTools: Throws an error - `String contains an invalid character`))~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#166](https://github.com/MoonchildProductions/moebius/pull/166) (DevTools: gcli commands - screenshot - the vertical mode)~~
@@ -317,8 +305,9 @@ when readyState is 1 and send() flag is unset - (1 == 1): true
   * ~~[UXP#46](https://github.com/MoonchildProductions/UXP/pull/46)~~
 * ~~[UXP#inspector.properties#L69](https://github.com/MoonchildProductions/UXP/blob/Checkpoint_1/devtools/client/locales/en-US/inspector.properties#L69) (DevTools: typo - in a comment)~~
   * ~~[UXP#48](https://github.com/MoonchildProductions/UXP/pull/48)~~
-* [UXP@tree#places_error_1](https://github.com/janekptacijarabaci/UXP/tree/places_error_1) (Application/Toolkit:  Places - history - `0x80004005`)
-  * [Bug 1349823](https://bugzilla.mozilla.org/show_bug.cgi?id=1349823)
+* ~~[UXP@tree#places_error_1](https://github.com/janekptacijarabaci/UXP/tree/places_error_1) (Application/Toolkit:  Places - history - `0x80004005`)~~
+  * ~~[Bug 1349823](https://bugzilla.mozilla.org/show_bug.cgi?id=1349823)~~
+  * ~~[UXP#134](https://github.com/MoonchildProductions/UXP/pull/134)~~
 
 ## 3) WebExtensions
 * [moebius#217](https://github.com/MoonchildProductions/moebius/pull/217) (`runtime.onMessageExternal/onConnectExternal`)
