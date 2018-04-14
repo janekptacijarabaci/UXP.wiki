@@ -18,65 +18,9 @@
   * ~~[UXP#6](https://github.com/MoonchildProductions/UXP/pull/6)~~
 * ~~[Bug 1310681](https://bugzilla.mozilla.org/show_bug.cgi?id=1310681) (DevTools: Inspector - css-color-4)~~
   * ~~[UXP#7](https://github.com/MoonchildProductions/UXP/pull/7)~~
-* [UXP@tree#js_dom_xmlhttprequest_abort_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_xmlhttprequest_abort_1)
-  * [Bug 1311798](https://bugzilla.mozilla.org/show_bug.cgi?id=1311798) (Align XMLHttpRequest `abort()` with the spec)
-``` javascript
-function assert_equals(a, b, c) {
-  console.log(
-      "(" + ((c) ? (c + " - ") : "")
-      + a.toString() + " == " + b.toString() + "): " + (a === b));
-}
-
-var xhr1 = new XMLHttpRequest();
-xhr1.open("GET", "https://www.palemoon.org/");
-assert_equals(xhr1.readyState, 1, "before abort()");
-assert_equals(xhr1.status, 0);
-assert_equals(xhr1.statusText, "");
-xhr1.abort();
-assert_equals(xhr1.readyState, 1, "after abort()");
-assert_equals(xhr1.status, 0);
-assert_equals(xhr1.statusText, "");
-
-var xhr2 = new XMLHttpRequest();
-xhr2.onreadystatechange = function () {
-  if (xhr2.readyState == 1) {
-    xhr2.abort();
-    assert_equals(
-        xhr2.readyState, 1,
-        "abort() cannot change readyState"
-        + " when readyState is 1 and send() flag is unset");
-  }
-};
-// This should cause a readystatechange event that calls abort().
-xhr2.open("GET", "#", true);
-// Should not throw since abort() was a no-op.
-xhr2.send();
-
-/*
-Actual results:
-
-before abort() - (1 == 1): true
-(0 == 0): true
-( == ): true
-after abort() - (0 == 1): false
-(0 == 0): true
-( == ): true
-abort() cannot change readyState
-when readyState is 1 and send() flag is unset - (0 == 1): false
-InvalidStateError: XMLHttpRequest state must be OPENED.
-
-Expected results:
-
-before abort() - (1 == 1): true
-(0 == 0): true
-( == ): true
-after abort() - (1 == 1): true
-(0 == 0): true
-( == ): true
-abort() cannot change readyState
-when readyState is 1 and send() flag is unset - (1 == 1): true
-*/
-```
+* ~~[UXP@tree#js_dom_xmlhttprequest_abort_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_xmlhttprequest_abort_1)~~
+  * ~~[Bug 1311798](https://bugzilla.mozilla.org/show_bug.cgi?id=1311798) (Align XMLHttpRequest `abort()` with the spec)~~
+  * ~~[UXP#130](https://github.com/MoonchildProductions/UXP/issues/130)~~
 * ~~[UXP@tree#js_variable_unicode_1](https://github.com/janekptacijarabaci/UXP/tree/js_variable_unicode_1)
 (JS - Correctly tokenize valid JS names that use non-BMP code points)~~
   * ~~[Bug 1197230](https://bugzilla.mozilla.org/show_bug.cgi?id=1197230)~~
