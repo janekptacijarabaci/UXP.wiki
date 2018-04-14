@@ -218,7 +218,8 @@
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#302](https://github.com/MoonchildProductions/moebius/pull/302) (DevTools: Actors - tab - `NS_BINDING_ABORTED`)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
-* [moebius#304](https://github.com/MoonchildProductions/moebius/pull/304) (Application/Toolkit: ReaderMode - don't try to use `doc` reference)
+* ~~[moebius#304](https://github.com/MoonchildProductions/moebius/pull/304) (Application/Toolkit: ReaderMode - don't try to use `doc` reference)~~
+  * ~~Unconfirmed/Unaffected for UXP~~
 * ~~[moebius#323](https://github.com/MoonchildProductions/moebius/pull/323) (DevTools: Network - raw headers - the Status Line)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#337](https://github.com/MoonchildProductions/moebius/pull/337) (DevTools: Storage - remove all session cookies)~~
