@@ -1128,10 +1128,12 @@ console.log('"' + str + '"'); // '  foo'
 
 ## 5) Build warnings
 
-* `[drive]:/[path]/browser/components/BrowserComponents.manifest: WARNING: no useful preprocessor directives found`
-  * [UXP#moz.build](http://xref.palemoon.org/uxp-trunk/source/browser/components/moz.build#41)
+* ~~`[drive]:/[path]/browser/components/BrowserComponents.manifest: WARNING: no useful preprocessor directives found`~~
+  * ~~[UXP#moz.build](http://xref.palemoon.org/uxp-trunk/source/browser/components/moz.build#41)~~
+  * ~~[UXP#160](https://github.com/MoonchildProductions/UXP/pull/160)~~
 * `[drive]:\[path]\toolkit\mozapps\webextensions\content/extensions.js: WARNING: no preprocessor directives found`
   * [UXP#jar.mn](https://github.com/MoonchildProductions/UXP/blob/TLS-1.3/toolkit/mozapps/webextensions/jar.mn#L10)
+  * [UXP#161](https://github.com/MoonchildProductions/UXP/pull/161)
 * `warning: interface 'nsISelectionPrivate' is scriptable but derives from non-scriptable 'nsISelection', ../../../dist/idl/nsISelectionPrivate.idl`
   * [Bug 1216885](https://bugzilla.mozilla.org/show_bug.cgi?id=1216885)
   * [Bug 338865](https://bugzilla.mozilla.org/show_bug.cgi?id=338865)
