@@ -266,7 +266,8 @@
 ## 4) The core
 * ~~[moebius#45](https://github.com/MoonchildProductions/moebius/pull/45) (Build - error C2872: `ipc`: ambiguous symbol) (FF53+ - does not apply)~~
 * [moebius#49](https://github.com/MoonchildProductions/moebius/pull/49) (JS - URL - support for `toJSON`)
-* [moebius#52](https://github.com/MoonchildProductions/moebius/pull/52) (JS - `window.pageYOffset/pageXOffset/scrollX/scrollY` double)
+* ~~[moebius#52](https://github.com/MoonchildProductions/moebius/pull/52) (JS - `window.pageYOffset/pageXOffset/scrollX/scrollY` double)~~
+    * ~~[UXP@commit#4fd939e8c9dd97c45e7fcd1314f3ab482a2cf23d](https://github.com/MoonchildProductions/UXP/commit/4fd939e8c9dd97c45e7fcd1314f3ab482a2cf23d)~~
 * [moebius#53](https://github.com/MoonchildProductions/moebius/pull/53) (HTML - input - dynamic `maxlength`)
 * [moebius#56](https://github.com/MoonchildProductions/moebius/pull/56) (DataTransfer - pasting image from clipboard)
 * ~~[moebius#62](https://github.com/MoonchildProductions/moebius/pull/62) (Security - TLS 1.3 - base - 2/2)~~
