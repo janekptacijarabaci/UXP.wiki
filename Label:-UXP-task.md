@@ -268,7 +268,8 @@
 * [moebius#49](https://github.com/MoonchildProductions/moebius/pull/49) (JS - URL - support for `toJSON`)
 * ~~[moebius#52](https://github.com/MoonchildProductions/moebius/pull/52) (JS - `window.pageYOffset/pageXOffset/scrollX/scrollY` double)~~
     * ~~[UXP@commit#4fd939e8c9dd97c45e7fcd1314f3ab482a2cf23d](https://github.com/MoonchildProductions/UXP/commit/4fd939e8c9dd97c45e7fcd1314f3ab482a2cf23d)~~
-* [moebius#53](https://github.com/MoonchildProductions/moebius/pull/53) (HTML - input - dynamic `maxlength`)
+* ~~[moebius#53](https://github.com/MoonchildProductions/moebius/pull/53) (HTML - input - dynamic `maxlength`)~~
+  * ~~[UXP#166](https://github.com/MoonchildProductions/UXP/pull/166)~~
 * [moebius#56](https://github.com/MoonchildProductions/moebius/pull/56) (DataTransfer - pasting image from clipboard)
 * ~~[moebius#62](https://github.com/MoonchildProductions/moebius/pull/62) (Security - TLS 1.3 - base - 2/2)~~
   * ~~\+ [Bug 1420060](https://bugzilla.mozilla.org/show_bug.cgi?id=1420060)~~
@@ -394,11 +395,13 @@ datetimebox.xml:52:11
 * [moebius#136](https://github.com/MoonchildProductions/moebius/pull/136) (URL parser - don't allow empty host name - follow up)
 * [moebius#137](https://github.com/MoonchildProductions/moebius/pull/137) (URL parser - stop preserving empty passwords - follow up)
 * [moebius#138](https://github.com/MoonchildProductions/moebius/pull/138) (DOM - elements - optimize operations on root of deeply-nested frame tree)
-* [moebius#140](https://github.com/MoonchildProductions/moebius/pull/140) (Fetch - headers should sort and combine)
+* ~~[moebius#140](https://github.com/MoonchildProductions/moebius/pull/140) (Fetch - headers should sort and combine)~~
+  * ~~[UXP#167](https://github.com/MoonchildProductions/UXP/pull/167)~~
 * [moebius#146](https://github.com/MoonchildProductions/moebius/pull/146) (Build - `--enable-debug` - some warnings)
 * [moebius#157](https://github.com/MoonchildProductions/moebius/pull/157) (DOM - the Performance Observer)
 * [moebius#158](https://github.com/MoonchildProductions/moebius/pull/158) (DOM - the Performance Resource Timing - 1/2)
-* [moebius#159](https://github.com/MoonchildProductions/moebius/pull/159) (CSP - support for `frame-ancestors` in `Content-Security-Policy-Report-Only`)
+* ~~[moebius#159](https://github.com/MoonchildProductions/moebius/pull/159) (CSP - support for `frame-ancestors` in `Content-Security-Policy-Report-Only`)~~
+  * ~~[UXP#169](https://github.com/MoonchildProductions/UXP/pull/169)~~
 * [moebius#161](https://github.com/MoonchildProductions/moebius/pull/161) (DOM - the Performance Resource Timing - 2/2)
 * ~~[moebius#169](https://github.com/MoonchildProductions/moebius/pull/169) (CSP 3 - support for `worker-src`)~~
   * ~~[UXP@commit#c3039dadd95f5487e84311a9719604fa901aacd7](https://github.com/MoonchildProductions/UXP/commit/c3039dadd95f5487e84311a9719604fa901aacd7)~~
