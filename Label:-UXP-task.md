@@ -314,65 +314,40 @@
   * Currently not implemented: [UXP#55](https://github.com/MoonchildProductions/UXP/issues/55)
 * [UXP@tree#css_text-justify_1](https://github.com/janekptacijarabaci/UXP/tree/css_text-justify_1) (CSS - support for `text-justify` property)
   * [moebius#90](https://github.com/MoonchildProductions/moebius/pull/90)
-* [UXP@tree#html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/html_input_datetime_1) (HTML - input - support for `datetime`)
-  * [moebius#92](https://github.com/MoonchildProductions/moebius/pull/92)
-  * [Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)
-    * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
-      * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
-  * [Bug 1283385](https://bugzilla.mozilla.org/show_bug.cgi?id=1283385)
-  * [Bug 1323109](https://bugzilla.mozilla.org/show_bug.cgi?id=1323109)
-  * [Bug 1314544](https://bugzilla.mozilla.org/show_bug.cgi?id=1314544)
-  * [Bug 1286182](https://bugzilla.mozilla.org/show_bug.cgi?id=1286182)
-  * [Bug 1325922](https://bugzilla.mozilla.org/show_bug.cgi?id=1325922)
-    * A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)
-      * `*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`
-  * [Bug 1320225](https://bugzilla.mozilla.org/show_bug.cgi?id=1320225)
-  * [Bug 1341190](https://bugzilla.mozilla.org/show_bug.cgi?id=1341190)
-  * [Bug 1287677](https://bugzilla.mozilla.org/show_bug.cgi?id=1287677)
-  * [Bug 1310078](https://bugzilla.mozilla.org/show_bug.cgi?id=1310078)
-  * [Bug 1310079](https://bugzilla.mozilla.org/show_bug.cgi?id=1310079)
-  * \+ [Bug 1310080](https://bugzilla.mozilla.org/show_bug.cgi?id=1310080)
-  * \+ [Bug 1363672](https://bugzilla.mozilla.org/show_bug.cgi?id=1363672)
-    * \+ [Bug 1374967](https://bugzilla.mozilla.org/show_bug.cgi?id=1374967) (partially - support for `getStep`/`getStepBase`)
-  * \+ [Bug 1364026](https://bugzilla.mozilla.org/show_bug.cgi?id=1364026)
-  * \+ [Bug 1382175](https://bugzilla.mozilla.org/show_bug.cgi?id=1382175)
-  * \+ [Bug 1381421](https://bugzilla.mozilla.org/show_bug.cgi?id=1381421)
-  * \+ [Bug 1371111](https://bugzilla.mozilla.org/show_bug.cgi?id=1371111)
-    * \+ [Bug 1341029](https://bugzilla.mozilla.org/show_bug.cgi?id=1341029) (partially - fix typo in `removeEventListener`)
-    * \+ [Bug 1410292](https://bugzilla.mozilla.org/show_bug.cgi?id=1410292)
-  * \+ [Bug 1390794](https://bugzilla.mozilla.org/show_bug.cgi?id=1390794)
-  * \+ [Bug 1401876](https://bugzilla.mozilla.org/show_bug.cgi?id=1401876)
-  * \+ [Bug 1397114](https://bugzilla.mozilla.org/show_bug.cgi?id=1397114)
-  * \+ [Bug 1406859](https://bugzilla.mozilla.org/show_bug.cgi?id=1406859)
-  * \+ [Bug 1446342](https://bugzilla.mozilla.org/show_bug.cgi?id=1446342)
-  * [moebius#72](https://github.com/MoonchildProductions/moebius/pull/72) (tests: Marionette's DateTimeValue)
-  * [moebius#110](https://github.com/MoonchildProductions/moebius/pull/110) (HTML - input - datetime - Datepicker shows incorrect month)
-```
-<!--
-about:config
-- dom.forms.datetime
-- dom.forms.datetime.timepicker
--->
-<input type="date" style="padding-right: 20px;" /><input type="time" />
-
-<!--
-Bug 1446342: https://bugzilla.mozilla.org/show_bug.cgi?id=1446342
-
-TypeError: document.getAnonymousElementByAttribute is not a function
-datetimebox.xml:1066:11
-TypeError: document.getAnonymousElementByAttribute is not a function
-datetimebox.xml:52:11
--->
-<form>
-  <input type="date">
-  <input name="document" type="file">
-</form>
-
-<form>
-  <input type="date">
-  <input type="file">
-</form>
-```
+* ~~[UXP@tree#html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/html_input_datetime_1) (HTML - input - support for `datetime`)~~
+  * ~~[moebius#92](https://github.com/MoonchildProductions/moebius/pull/92)~~
+  * ~~[Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)~~
+    * ~~A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)~~
+      * ~~`*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`~~
+  * ~~[Bug 1283385](https://bugzilla.mozilla.org/show_bug.cgi?id=1283385)~~
+  * ~~[Bug 1323109](https://bugzilla.mozilla.org/show_bug.cgi?id=1323109)~~
+  * ~~[Bug 1314544](https://bugzilla.mozilla.org/show_bug.cgi?id=1314544)~~
+  * ~~[Bug 1286182](https://bugzilla.mozilla.org/show_bug.cgi?id=1286182)~~
+  * ~~[Bug 1325922](https://bugzilla.mozilla.org/show_bug.cgi?id=1325922)~~
+    * ~~A note - not implemented: [Bug 1282768](https://bugzilla.mozilla.org/show_bug.cgi?id=1282768)~~
+      * ~~`*.css`: `filter: url("chrome://global/skin/filters.svg#fill");`, `fill:`~~
+  * ~~[Bug 1320225](https://bugzilla.mozilla.org/show_bug.cgi?id=1320225)~~
+  * ~~[Bug 1341190](https://bugzilla.mozilla.org/show_bug.cgi?id=1341190)~~
+  * ~~[Bug 1287677](https://bugzilla.mozilla.org/show_bug.cgi?id=1287677)~~
+  * ~~[Bug 1310078](https://bugzilla.mozilla.org/show_bug.cgi?id=1310078)~~
+  * ~~[Bug 1310079](https://bugzilla.mozilla.org/show_bug.cgi?id=1310079)~~
+  * ~~\+ [Bug 1310080](https://bugzilla.mozilla.org/show_bug.cgi?id=1310080)~~
+  * ~~\+ [Bug 1363672](https://bugzilla.mozilla.org/show_bug.cgi?id=1363672)~~
+    * \+ [Bug 1374967](https://bugzilla.mozilla.org/show_bug.cgi?id=1374967) (partially - support for `getStep`/`getStepBase`)~~
+  * ~~\+ [Bug 1364026](https://bugzilla.mozilla.org/show_bug.cgi?id=1364026)~~
+  * ~~\+ [Bug 1382175](https://bugzilla.mozilla.org/show_bug.cgi?id=1382175)~~
+  * ~~\+ [Bug 1381421](https://bugzilla.mozilla.org/show_bug.cgi?id=1381421)~~
+  * ~~\+ [Bug 1371111](https://bugzilla.mozilla.org/show_bug.cgi?id=1371111)~~
+    * ~~\+ [Bug 1341029](https://bugzilla.mozilla.org/show_bug.cgi?id=1341029) (partially - fix typo in `removeEventListener`)~~
+    * ~~\+ [Bug 1410292](https://bugzilla.mozilla.org/show_bug.cgi?id=1410292)~~
+  * ~~\+ [Bug 1390794](https://bugzilla.mozilla.org/show_bug.cgi?id=1390794)~~
+  * ~~\+ [Bug 1401876](https://bugzilla.mozilla.org/show_bug.cgi?id=1401876)~~
+  * ~~\+ [Bug 1397114](https://bugzilla.mozilla.org/show_bug.cgi?id=1397114)~~
+  * ~~\+ [Bug 1406859](https://bugzilla.mozilla.org/show_bug.cgi?id=1406859)~~
+  * ~~\+ [Bug 1446342](https://bugzilla.mozilla.org/show_bug.cgi?id=1446342)~~
+  * ~~[moebius#72](https://github.com/MoonchildProductions/moebius/pull/72) (tests: Marionette's DateTimeValue)~~
+  * ~~[moebius#110](https://github.com/MoonchildProductions/moebius/pull/110) (HTML - input - datetime - Datepicker shows incorrect month)~~
+  * ~~[UXP#162](https://github.com/MoonchildProductions/UXP/issues/162)~~
 * ~~[moebius#97](https://github.com/MoonchildProductions/moebius/pull/97) (JS - Object - TypeError mentioning file and property name)~~
   * ~~[UXP@commit#c43c8f17629f2dde26f91d69f241fa7bd2165dab](https://github.com/MoonchildProductions/UXP/commit/c43c8f17629f2dde26f91d69f241fa7bd2165dab)~~
 * ~~[moebius#99](https://github.com/MoonchildProductions/moebius/pull/99) (CSP 2 - ignore `(x-)frame-options` if CSP with frame-ancestors directive exists)~~
@@ -384,16 +359,21 @@ datetimebox.xml:52:11
 * ~~[moebius#102](https://github.com/MoonchildProductions/moebius/pull/102) (CSP 2/3 - IDN in `connect-src`; CSP - `connect-src` `self` (`https:`, `wss:`))~~
   * ~~[UXP@commit#cdcfbde10dbcf0fab0630d5ee0146be45d7a6572](https://github.com/MoonchildProductions/UXP/commit/cdcfbde10dbcf0fab0630d5ee0146be45d7a6572)~~
   * ~~[UXP@commit#896e23c20eba71bffa77cb0874b9b341e1b6c264](https://github.com/MoonchildProductions/UXP/commit/896e23c20eba71bffa77cb0874b9b341e1b6c264)~~
-* [moebius#106](https://github.com/MoonchildProductions/moebius/pull/106) (SVG - CanvasImageSource)
+* ~~[moebius#106](https://github.com/MoonchildProductions/moebius/pull/106) (SVG - CanvasImageSource)~~
+  * ~~[UXP#172](https://github.com/MoonchildProductions/UXP/pull/172)~~
 * ~~[moebius#109](https://github.com/MoonchildProductions/moebius/pull/109) (Plugins - cross-origin iframe hides Flash from `navigator.plugins` even)~~
   * ~~[UXP@commit#6bb68deb2a1de8e2a54ffb6cfefa2d6eebb883ef](https://github.com/MoonchildProductions/UXP/commit/6bb68deb2a1de8e2a54ffb6cfefa2d6eebb883ef)~~
 * [moebius#119](https://github.com/MoonchildProductions/moebius/pull/119) ((Windows) Security - Certificate Stores - NSSCertDBTrustDomain allows end-entities)
 * [moebius#121](https://github.com/MoonchildProductions/moebius/pull/121) (JS - DOM - Selection API - `getSelection()`)
 * [moebius#123](https://github.com/MoonchildProductions/moebius/pull/123) (JS - DOM - Events - support for createEvent(`FocusEvent`))
-* [moebius#132](https://github.com/MoonchildProductions/moebius/pull/132) (URL parser - don't allow empty host name)
-* [moebius#133](https://github.com/MoonchildProductions/moebius/pull/133) (URL parser - stop preserving empty passwords)
-* [moebius#136](https://github.com/MoonchildProductions/moebius/pull/136) (URL parser - don't allow empty host name - follow up)
-* [moebius#137](https://github.com/MoonchildProductions/moebius/pull/137) (URL parser - stop preserving empty passwords - follow up)
+* ~~[moebius#132](https://github.com/MoonchildProductions/moebius/pull/132) (URL parser - don't allow empty host name)~~
+  * ~~[UXP#174](https://github.com/MoonchildProductions/UXP/pull/174)~~
+* ~~[moebius#133](https://github.com/MoonchildProductions/moebius/pull/133) (URL parser - stop preserving empty passwords)~~
+  * ~~[UXP#175](https://github.com/MoonchildProductions/UXP/pull/175)~~
+* ~~[moebius#136](https://github.com/MoonchildProductions/moebius/pull/136) (URL parser - don't allow empty host name - follow up)~~
+  * ~~[UXP#174](https://github.com/MoonchildProductions/UXP/pull/174)~~
+* ~~[moebius#137](https://github.com/MoonchildProductions/moebius/pull/137) (URL parser - stop preserving empty passwords - follow up)~~
+  * ~~[UXP#175](https://github.com/MoonchildProductions/UXP/pull/175)~~
 * [moebius#138](https://github.com/MoonchildProductions/moebius/pull/138) (DOM - elements - optimize operations on root of deeply-nested frame tree)
 * ~~[moebius#140](https://github.com/MoonchildProductions/moebius/pull/140) (Fetch - headers should sort and combine)~~
   * ~~[UXP#167](https://github.com/MoonchildProductions/UXP/pull/167)~~
@@ -406,7 +386,8 @@ datetimebox.xml:52:11
 * ~~[moebius#169](https://github.com/MoonchildProductions/moebius/pull/169) (CSP 3 - support for `worker-src`)~~
   * ~~[UXP@commit#c3039dadd95f5487e84311a9719604fa901aacd7](https://github.com/MoonchildProductions/UXP/commit/c3039dadd95f5487e84311a9719604fa901aacd7)~~
 * [moebius#187](https://github.com/MoonchildProductions/moebius/pull/187) (DOM - `nsIContentPolicy` - context (document))
-* [moebius#191](https://github.com/MoonchildProductions/moebius/pull/191) (HTML - table - editor (contenteditable))
+* ~~[moebius#191](https://github.com/MoonchildProductions/moebius/pull/191) (HTML - table - editor (contenteditable))~~
+  * ~~[UXP#173](https://github.com/MoonchildProductions/UXP/pull/173)~~
 * [moebius#195](https://github.com/MoonchildProductions/moebius/pull/195) (DOM - PointerEvent)
 * ~~[moebius#211](https://github.com/MoonchildProductions/moebius/pull/211) (HTTP - two (and more) extensions together - http resume - crashes)~~
   * ~~[UXP@commit#83c4b04a70d2319d4c292e7aa0c8872e7c1cd7fa](https://github.com/MoonchildProductions/UXP/commit/83c4b04a70d2319d4c292e7aa0c8872e7c1cd7fa)~~
@@ -416,8 +397,9 @@ datetimebox.xml:52:11
 * [moebius#230](https://github.com/MoonchildProductions/moebius/pull/230) (DOM - consider blocking top level window data: URIs - 4/5)
 * [moebius#231](https://github.com/MoonchildProductions/moebius/pull/231) (DOM - consider blocking top level window data: URIs - 5/5)
 * [moebius#243](https://github.com/MoonchildProductions/moebius/pull/243) (XPCOM - `exportFunction()` - wrong `.length` attribute)
-* [UXP@tree#js_location_hash_1](https://github.com/janekptacijarabaci/UXP/tree/js_location_hash_1) (JS - location.hash - no escape single quote)
-  * [Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)
+* ~~[UXP@tree#js_location_hash_1](https://github.com/janekptacijarabaci/UXP/tree/js_location_hash_1) (JS - location.hash - no escape single quote)~~
+  * ~~[Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)~~
+  * ~~[UXP#171](https://github.com/MoonchildProductions/UXP/issues/171)~~
 * ~~[UXP@tree#js_X-Content-Type-Options_nosniff_json_1](https://github.com/janekptacijarabaci/UXP/tree/js_X-Content-Type-Options_nosniff_json_1) (JS - change `X-Content-Type-Options: nosniff` allowed script MIME types to match the spec)~~
   * ~~[Bug 1431095](https://bugzilla.mozilla.org/show_bug.cgi?id=1431095)~~
   * ~~[UXP#126](https://github.com/MoonchildProductions/UXP/pull/126)~~
@@ -1156,8 +1138,10 @@ console.log('"' + str + '"'); // '  foo'
   * ~~Currently not implemented: [UXP#21](https://github.com/MoonchildProductions/UXP/issues/21)~~
 * ~~[Pale-Moon#873](https://github.com/MoonchildProductions/Pale-Moon/pull/873) (Navigator - the useragent)~~
   * ~~[UXP@commit#3458dde44f5693ef2c1c2ff8b056fc1f4022701d](https://github.com/MoonchildProductions/UXP/commit/3458dde44f5693ef2c1c2ff8b056fc1f4022701d)~~
-* [Pale-Moon#903](https://github.com/MoonchildProductions/Pale-Moon/pull/903) (Customizable toolbars)
-* [Pale-Moon#975](https://github.com/MoonchildProductions/Pale-Moon/pull/975) (Customizable toolbars)
+* ~~[Pale-Moon#903](https://github.com/MoonchildProductions/Pale-Moon/pull/903) (Customizable toolbars)~~
+  * ~~[UXP#195](https://github.com/MoonchildProductions/UXP/pull/195)~~
+* ~~[Pale-Moon#975](https://github.com/MoonchildProductions/Pale-Moon/pull/975) (Customizable toolbars)~~
+  * ~~[UXP#195](https://github.com/MoonchildProductions/UXP/pull/195)~~
 * [Pale-Moon#1049](https://github.com/MoonchildProductions/Pale-Moon/pull/1049) (`about:permissions`; ForgetAboutSite)
 * ~~[Pale-Moon#1069](https://github.com/MoonchildProductions/Pale-Moon/pull/1069) (`about:addons` - category icon)~~
   * ~~[UXP@commit#deea787c2efbb9c89caec8d9efc023ffafe75613](https://github.com/MoonchildProductions/UXP/commit/deea787c2efbb9c89caec8d9efc023ffafe75613)~~
