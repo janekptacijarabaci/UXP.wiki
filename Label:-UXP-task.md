@@ -280,7 +280,8 @@
     * ~~[UXP@commit#a910f57af64271e391c1fb33cbdd97da1ddfe2d6](https://github.com/MoonchildProductions/UXP/commit/a910f57af64271e391c1fb33cbdd97da1ddfe2d6)~~
   * ~~[UXP@commit#b884cfd05e35ba96f26a864408d9cd67b913a13b](https://github.com/MoonchildProductions/UXP/commit/71119b4926181014e35094de9b8c48ed87be446c)~~
 * [moebius#71](https://github.com/MoonchildProductions/moebius/pull/71) (DOM - Pointer Events)
-* [moebius#73](https://github.com/MoonchildProductions/moebius/pull/73) (DOM - `window.requestIdleCallback`)
+* [UXP@tree#js_dom_window_requestIdleCallback_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_window_requestIdleCallback_1) (DOM - `window.requestIdleCallback`)
+  * [moebius#73](https://github.com/MoonchildProductions/moebius/pull/73)
 * ~~[moebius#76](https://github.com/MoonchildProductions/moebius/pull/76) (JS - DOM - Selection API - crashes)~~
   * ~~[Pale-Moon#1214](https://github.com/MoonchildProductions/Pale-Moon/pull/1214)~~
     * ~~[Bug 1350972](https://bugzilla.mozilla.org/show_bug.cgi?id=1350972)~~
