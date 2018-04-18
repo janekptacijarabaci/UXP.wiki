@@ -265,9 +265,10 @@
 
 ## 4) The core
 * ~~[moebius#45](https://github.com/MoonchildProductions/moebius/pull/45) (Build - error C2872: `ipc`: ambiguous symbol) (FF53+ - does not apply)~~
-* [moebius#49](https://github.com/MoonchildProductions/moebius/pull/49) (JS - URL - support for `toJSON`)
+* ~~[moebius#49](https://github.com/MoonchildProductions/moebius/pull/49) (JS - URL - support for `toJSON`)~~
+    * ~~[UXP@commit#2e1e954eac00c69c76a6fbbcc343a82516275ca2](https://github.com/MoonchildProductions/UXP/commit/2e1e954eac00c69c76a6fbbcc343a82516275ca2)~~
 * ~~[moebius#52](https://github.com/MoonchildProductions/moebius/pull/52) (JS - `window.pageYOffset/pageXOffset/scrollX/scrollY` double)~~
-    * ~~[UXP@commit#4fd939e8c9dd97c45e7fcd1314f3ab482a2cf23d](https://github.com/MoonchildProductions/UXP/commit/4fd939e8c9dd97c45e7fcd1314f3ab482a2cf23d)~~
+  * ~~[UXP@commit#4fd939e8c9dd97c45e7fcd1314f3ab482a2cf23d](https://github.com/MoonchildProductions/UXP/commit/4fd939e8c9dd97c45e7fcd1314f3ab482a2cf23d)~~
 * ~~[moebius#53](https://github.com/MoonchildProductions/moebius/pull/53) (HTML - input - dynamic `maxlength`)~~
   * ~~[UXP#166](https://github.com/MoonchildProductions/UXP/pull/166)~~
 * [moebius#56](https://github.com/MoonchildProductions/moebius/pull/56) (DataTransfer - pasting image from clipboard)
@@ -333,7 +334,7 @@
   * ~~[Bug 1310079](https://bugzilla.mozilla.org/show_bug.cgi?id=1310079)~~
   * ~~\+ [Bug 1310080](https://bugzilla.mozilla.org/show_bug.cgi?id=1310080)~~
   * ~~\+ [Bug 1363672](https://bugzilla.mozilla.org/show_bug.cgi?id=1363672)~~
-    * \+ [Bug 1374967](https://bugzilla.mozilla.org/show_bug.cgi?id=1374967) (partially - support for `getStep`/`getStepBase`)~~
+    * ~~\+ [Bug 1374967](https://bugzilla.mozilla.org/show_bug.cgi?id=1374967) (partially - support for `getStep`/`getStepBase`)~~
   * ~~\+ [Bug 1364026](https://bugzilla.mozilla.org/show_bug.cgi?id=1364026)~~
   * ~~\+ [Bug 1382175](https://bugzilla.mozilla.org/show_bug.cgi?id=1382175)~~
   * ~~\+ [Bug 1381421](https://bugzilla.mozilla.org/show_bug.cgi?id=1381421)~~
@@ -396,7 +397,8 @@
 * [moebius#226](https://github.com/MoonchildProductions/moebius/pull/226) (DOM - consider blocking top level window data: URIs - 3/5)
 * [moebius#230](https://github.com/MoonchildProductions/moebius/pull/230) (DOM - consider blocking top level window data: URIs - 4/5)
 * [moebius#231](https://github.com/MoonchildProductions/moebius/pull/231) (DOM - consider blocking top level window data: URIs - 5/5)
-* [moebius#243](https://github.com/MoonchildProductions/moebius/pull/243) (XPCOM - `exportFunction()` - wrong `.length` attribute)
+* ~~[moebius#243](https://github.com/MoonchildProductions/moebius/pull/243) (XPCOM - `exportFunction()` - wrong `.length` attribute)~~
+  * ~~[UXP#168](https://github.com/MoonchildProductions/UXP/pull/168)~~
 * ~~[UXP@tree#js_location_hash_1](https://github.com/janekptacijarabaci/UXP/tree/js_location_hash_1) (JS - location.hash - no escape single quote)~~
   * ~~[Bug 1386683](https://bugzilla.mozilla.org/show_bug.cgi?id=1386683)~~
   * ~~[UXP#171](https://github.com/MoonchildProductions/UXP/issues/171)~~
@@ -1115,12 +1117,10 @@ console.log('"' + str + '"'); // '  foo'
 
 ## 5) Build warnings
 
-* ~~`[drive]:/[path]/browser/components/BrowserComponents.manifest: WARNING: no useful preprocessor directives found`~~
-  * ~~[UXP#moz.build](http://xref.palemoon.org/uxp-trunk/source/browser/components/moz.build#41)~~
-  * ~~[UXP#160](https://github.com/MoonchildProductions/UXP/pull/160)~~
 * `[drive]:\[path]\toolkit\mozapps\webextensions\content/extensions.js: WARNING: no preprocessor directives found`
-  * [UXP#jar.mn](https://github.com/MoonchildProductions/UXP/blob/TLS-1.3/toolkit/mozapps/webextensions/jar.mn#L10)
   * [UXP#161](https://github.com/MoonchildProductions/UXP/pull/161)
+* `[drive]:\[path]\application\palemoon\base\content/autocomplete.css: WARNING: no preprocessor directives found`
+* `[drive]:\[path]\application\palemoon\base\content/autocomplete.xml: WARNING: no preprocessor directives found`
 * `warning: interface 'nsISelectionPrivate' is scriptable but derives from non-scriptable 'nsISelection', ../../../dist/idl/nsISelectionPrivate.idl`
   * [Bug 1216885](https://bugzilla.mozilla.org/show_bug.cgi?id=1216885)
   * [Bug 338865](https://bugzilla.mozilla.org/show_bug.cgi?id=338865)
