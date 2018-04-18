@@ -1152,3 +1152,4 @@ console.log('"' + str + '"'); // '  foo'
   * ~~[moebius@commit#f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e](https://github.com/MoonchildProductions/moebius/commit/f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e)~~
   * ~~[UXP@commit#d795f4c2c2dfee7d6c1f86116e3213c8cd7c109f](https://github.com/MoonchildProductions/UXP/commit/d795f4c2c2dfee7d6c1f86116e3213c8cd7c109f)~~
 * [Pale-Moon#1278](https://github.com/MoonchildProductions/Pale-Moon/pull/1278) (Installer - style clean up)
+* [Pale-Moon#1351](https://github.com/MoonchildProductions/Pale-Moon/pull/1351) (Urlbar - switch to tab (`alt`, `shift`))
