@@ -201,8 +201,10 @@
   * ~~[moebius#205](https://github.com/MoonchildProductions/moebius/pull/205) (Application/Toolkit: The profile - resetting)~~
   * [UXP#212](https://github.com/MoonchildProductions/UXP/pull/212)
     * Basilisk
-      * Works - cookies, history, bookmarks, form data, session (tabs)
-      * Does not work - passwords
+      * Works
+        * cookies, history, bookmarks, form data, session (tabs)
+      * Does not work
+        * passwords
     * Currently not implemented: Pale Moon
 * [moebius#209](https://github.com/MoonchildProductions/moebius/pull/209) (typo: Throws an error - `CloudSync` is not defined)
   * [moebius@commit#7ff17a254ae8ebc0e05132670fb695ed9ab71c2e](https://github.com/MoonchildProductions/moebius/commit/7ff17a254ae8ebc0e05132670fb695ed9ab71c2e#diff-93a073116f214df77e256ba47aec2f3eL173)
