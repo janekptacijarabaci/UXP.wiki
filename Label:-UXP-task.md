@@ -1139,7 +1139,8 @@ console.log('"' + str + '"'); // '  foo'
   * ~~Currently is implemented~~
 * [Pale-Moon#583](https://github.com/MoonchildProductions/Pale-Moon/pull/583) (Plugin placeholder image/text)
 * [Pale-Moon#588](https://github.com/MoonchildProductions/Pale-Moon/pull/588) (Print preview)
-* [Pale-Moon#599](https://github.com/MoonchildProductions/Pale-Moon/pull/599) (Downloads - Internet Zone - throws an error)
+* ~~[Pale-Moon#599](https://github.com/MoonchildProductions/Pale-Moon/pull/599) (Downloads - Implemented selection internet zone information on downloaded files - follow up)~~
+  * ~~[UXP#215](https://github.com/MoonchildProductions/UXP/pull/215)~~
 * [Pale-Moon#645](https://github.com/MoonchildProductions/Pale-Moon/pull/645) (DevTools: Storage)
 * [Pale-Moon#669](https://github.com/MoonchildProductions/Pale-Moon/pull/669) (`about:licence`)
 * ~~[Pale-Moon#736](https://github.com/MoonchildProductions/Pale-Moon/pull/736) (DevTools: Telemetry)~~
