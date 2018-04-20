@@ -264,7 +264,8 @@
 * [moebius#217](https://github.com/MoonchildProductions/moebius/pull/217) (`runtime.onMessageExternal/onConnectExternal`)
 * [moebius#219](https://github.com/MoonchildProductions/moebius/pull/219) (`suggested_key` is null / missing)
 * [moebius#221](https://github.com/MoonchildProductions/moebius/pull/221) (shortcuts with space or numbers)
-* [moebius#234](https://github.com/MoonchildProductions/moebius/pull/234) (tests: `gecko` vs. `goanna`)
+* ~~[moebius#234](https://github.com/MoonchildProductions/moebius/pull/234) (tests: `gecko` vs. `goanna`)~~
+  * ~~Currently is implemented~~
 * [moebius#238](https://github.com/MoonchildProductions/moebius/pull/328) (a `sandboxName`)
 
 ## 4) The core
