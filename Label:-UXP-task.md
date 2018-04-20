@@ -104,13 +104,9 @@
 * ~~[moebius#170](https://github.com/MoonchildProductions/moebius/issues/170)~~
   * ~~[moebius@commit#a1685e0e934c4cb1d6db29a030f6067608943e29](https://github.com/MoonchildProductions/moebius/commit/a1685e0e934c4cb1d6db29a030f6067608943e29)~~
   * ~~[UXP@commit#aa752bce480514310b04a8cb05fe0faa9de85a5c](https://github.com/MoonchildProductions/UXP/commit/aa752bce480514310b04a8cb05fe0faa9de85a5c)~~
-* [moebius#271](https://github.com/MoonchildProductions/moebius/issues/271)
-  * [moebius@commit#cdef1d75eabfe6927aa0f4e0c18869653c9f1955](https://github.com/MoonchildProductions/moebius/commit/cdef1d75eabfe6927aa0f4e0c18869653c9f1955)
-    * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-d3260d0a1680923ce13d1073f6c99c61R8)
-    * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-e8927c21532195b7e9a9cd82b7dc35ba)
-    * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R393)
-    * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R775)
-    * [UXP@commit#bdf588d25c92813dd70d11952f0d0649613ac6cb](https://github.com/janekptacijarabaci/UXP/commit/bdf588d25c92813dd70d11952f0d0649613ac6cb#diff-36b5a4db76732243943b32b6eedf5668R779)
+* ~~[moebius#271](https://github.com/MoonchildProductions/moebius/issues/271)~~
+  * ~~[moebius@commit#cdef1d75eabfe6927aa0f4e0c18869653c9f1955](https://github.com/MoonchildProductions/moebius/commit/cdef1d75eabfe6927aa0f4e0c18869653c9f1955)~~
+    * ~~[UXP#210](https://github.com/MoonchildProductions/UXP/pull/210)~~
   * ~~[moebius@commit#a3dbd8e5b1da0277e6bee31d5ff560cd6645539e](https://github.com/MoonchildProductions/moebius/commit/a3dbd8e5b1da0277e6bee31d5ff560cd6645539e)~~
     * ~~[UXP@commit#a1aed76b5f709e4139f0165f3614b89fa1d93f0d](https://github.com/MoonchildProductions/UXP/commit/a1aed76b5f709e4139f0165f3614b89fa1d93f0d)~~
     * ~~[UXP@commit#3cdef72da397f3878dfb24a91281ddeaf0eece37](https://github.com/MoonchildProductions/UXP/commit/3cdef72da397f3878dfb24a91281ddeaf0eece37)~~
@@ -280,8 +276,9 @@
     * ~~[UXP@commit#a910f57af64271e391c1fb33cbdd97da1ddfe2d6](https://github.com/MoonchildProductions/UXP/commit/a910f57af64271e391c1fb33cbdd97da1ddfe2d6)~~
   * ~~[UXP@commit#b884cfd05e35ba96f26a864408d9cd67b913a13b](https://github.com/MoonchildProductions/UXP/commit/71119b4926181014e35094de9b8c48ed87be446c)~~
 * [moebius#71](https://github.com/MoonchildProductions/moebius/pull/71) (DOM - Pointer Events)
-* [UXP@tree#js_dom_window_requestIdleCallback_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_window_requestIdleCallback_1) (DOM - `window.requestIdleCallback`)
-  * [moebius#73](https://github.com/MoonchildProductions/moebius/pull/73)
+* ~~[UXP@tree#js_dom_window_requestIdleCallback_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_window_requestIdleCallback_1) (DOM - `window.requestIdleCallback`)~~
+  * ~~[moebius#73](https://github.com/MoonchildProductions/moebius/pull/73)~~
+  * ~~[UXP#207](https://github.com/MoonchildProductions/UXP/pull/207)~~
 * ~~[moebius#76](https://github.com/MoonchildProductions/moebius/pull/76) (JS - DOM - Selection API - crashes)~~
   * ~~[Pale-Moon#1214](https://github.com/MoonchildProductions/Pale-Moon/pull/1214)~~
     * ~~[Bug 1350972](https://bugzilla.mozilla.org/show_bug.cgi?id=1350972)~~
