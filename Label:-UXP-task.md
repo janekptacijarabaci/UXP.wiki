@@ -261,8 +261,10 @@
   * ~~[UXP#134](https://github.com/MoonchildProductions/UXP/pull/134)~~
 
 ## 3) WebExtensions
-* [moebius#217](https://github.com/MoonchildProductions/moebius/pull/217) (`runtime.onMessageExternal/onConnectExternal`)
-* [moebius#219](https://github.com/MoonchildProductions/moebius/pull/219) (`suggested_key` is null / missing)
+* ~~[moebius#217](https://github.com/MoonchildProductions/moebius/pull/217) (`runtime.onMessageExternal/onConnectExternal`)~~
+  * ~~[UXP#217](https://github.com/MoonchildProductions/UXP/pull/217)~~
+* ~~[moebius#219](https://github.com/MoonchildProductions/moebius/pull/219) (`suggested_key` is null / missing)~~
+  * ~~[UXP#218](https://github.com/MoonchildProductions/UXP/pull/218)~~
 * [moebius#221](https://github.com/MoonchildProductions/moebius/pull/221) (shortcuts with space or numbers)
 * ~~[moebius#234](https://github.com/MoonchildProductions/moebius/pull/234) (tests: `gecko` vs. `goanna`)~~
   * ~~Currently is implemented~~
@@ -276,7 +278,8 @@
   * ~~[UXP@commit#4fd939e8c9dd97c45e7fcd1314f3ab482a2cf23d](https://github.com/MoonchildProductions/UXP/commit/4fd939e8c9dd97c45e7fcd1314f3ab482a2cf23d)~~
 * ~~[moebius#53](https://github.com/MoonchildProductions/moebius/pull/53) (HTML - input - dynamic `maxlength`)~~
   * ~~[UXP#166](https://github.com/MoonchildProductions/UXP/pull/166)~~
-* [moebius#56](https://github.com/MoonchildProductions/moebius/pull/56) (DataTransfer - pasting image from clipboard)
+* ~~[moebius#56](https://github.com/MoonchildProductions/moebius/pull/56) (DataTransfer - pasting image from clipboard)~~
+  * ~~[UXP#225](https://github.com/MoonchildProductions/UXP/pull/225)~~
 * ~~[moebius#62](https://github.com/MoonchildProductions/moebius/pull/62) (Security - TLS 1.3 - base - 2/2)~~
   * ~~\+ [Bug 1420060](https://bugzilla.mozilla.org/show_bug.cgi?id=1420060)~~
     * ~~[UXP#15#issuecomment-364631782](https://github.com/MoonchildProductions/UXP/issues/15#issuecomment-364631782)~~
@@ -284,11 +287,12 @@
     * ~~[UXP@commit#f1a0f0a56fdd0fc39f255174ce08c06b91c66c94](https://github.com/MoonchildProductions/UXP/commit/f1a0f0a56fdd0fc39f255174ce08c06b91c66c94)~~
     * ~~[UXP@commit#a910f57af64271e391c1fb33cbdd97da1ddfe2d6](https://github.com/MoonchildProductions/UXP/commit/a910f57af64271e391c1fb33cbdd97da1ddfe2d6)~~
   * ~~[UXP@commit#b884cfd05e35ba96f26a864408d9cd67b913a13b](https://github.com/MoonchildProductions/UXP/commit/71119b4926181014e35094de9b8c48ed87be446c)~~
-* [moebius#71](https://github.com/MoonchildProductions/moebius/pull/71) (DOM - Pointer Events)
-  * \+ [Bug 1317030](https://bugzilla.mozilla.org/show_bug.cgi?id=1317030)
-  * \+ [Bug 1299197](https://bugzilla.mozilla.org/show_bug.cgi?id=1299197)
-  * \+ [Bug 1322994](https://bugzilla.mozilla.org/show_bug.cgi?id=1322994)
-  * \+ [Bug 1302297](https://bugzilla.mozilla.org/show_bug.cgi?id=1302297)
+* ~~[moebius#71](https://github.com/MoonchildProductions/moebius/pull/71) (DOM - Pointer Events)~~
+  * ~~\+ [Bug 1317030](https://bugzilla.mozilla.org/show_bug.cgi?id=1317030)~~
+  * ~~\+ [Bug 1299197](https://bugzilla.mozilla.org/show_bug.cgi?id=1299197)~~
+  * ~~\+ [Bug 1322994](https://bugzilla.mozilla.org/show_bug.cgi?id=1322994)~~
+  * ~~\+ [Bug 1302297](https://bugzilla.mozilla.org/show_bug.cgi?id=1302297)~~
+  * ~~[UXP#221](https://github.com/MoonchildProductions/UXP/pull/221)~~
 * ~~[UXP@tree#js_dom_window_requestIdleCallback_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_window_requestIdleCallback_1) (DOM - `window.requestIdleCallback`)~~
   * ~~[moebius#73](https://github.com/MoonchildProductions/moebius/pull/73)~~
   * ~~[UXP#207](https://github.com/MoonchildProductions/UXP/pull/207)~~
