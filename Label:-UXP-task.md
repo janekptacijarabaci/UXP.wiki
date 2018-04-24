@@ -149,7 +149,8 @@
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#64](https://github.com/MoonchildProductions/moebius/pull/64) (Application/Toolkit: `about:support` - style clean up)~~
   * ~~Not used~~
-* [moebius#65](https://github.com/MoonchildProductions/moebius/pull/65) (Application/Toolkit: `about:...` - throws an errors)
+* ~~[moebius#65](https://github.com/MoonchildProductions/moebius/pull/65) (Application/Toolkit: `about:...` - throws an errors)~~
+  * ~~[UXP#234](https://github.com/MoonchildProductions/UXP/pull/234)~~
 * ~~[moebius#68](https://github.com/MoonchildProductions/moebius/pull/68) (Application/Toolkit: Places - bookmarks - HTML export)~~
   * ~~[UXP@commit#8d709fbc81d3f2cbe285e0bba57b68f5d56732a1](https://github.com/MoonchildProductions/UXP/commit/8d709fbc81d3f2cbe285e0bba57b68f5d56732a1)~~
 * ~~[moebius#69](https://github.com/MoonchildProductions/moebius/pull/69) (Application/Toolkit: Places - bookmarks - `0x80070057`)~~
@@ -265,10 +266,12 @@
   * ~~[UXP#217](https://github.com/MoonchildProductions/UXP/pull/217)~~
 * ~~[moebius#219](https://github.com/MoonchildProductions/moebius/pull/219) (`suggested_key` is null / missing)~~
   * ~~[UXP#218](https://github.com/MoonchildProductions/UXP/pull/218)~~
-* [moebius#221](https://github.com/MoonchildProductions/moebius/pull/221) (shortcuts with space or numbers)
+* ~~[moebius#221](https://github.com/MoonchildProductions/moebius/pull/221) (shortcuts with space or numbers)~~
+  * ~~[UXP#232](https://github.com/MoonchildProductions/UXP/pull/232)~~
 * ~~[moebius#234](https://github.com/MoonchildProductions/moebius/pull/234) (tests: `gecko` vs. `goanna`)~~
   * ~~Currently is implemented~~
-* [moebius#238](https://github.com/MoonchildProductions/moebius/pull/328) (a `sandboxName`)
+* ~~[moebius#238](https://github.com/MoonchildProductions/moebius/pull/328) (a `sandboxName`)~~
+  * ~~[UXP#233](https://github.com/MoonchildProductions/UXP/pull/233)~~
 
 ## 4) The core
 * ~~[moebius#45](https://github.com/MoonchildProductions/moebius/pull/45) (Build - error C2872: `ipc`: ambiguous symbol) (FF53+ - does not apply)~~
@@ -379,9 +382,12 @@
   * ~~[UXP#172](https://github.com/MoonchildProductions/UXP/pull/172)~~
 * ~~[moebius#109](https://github.com/MoonchildProductions/moebius/pull/109) (Plugins - cross-origin iframe hides Flash from `navigator.plugins` even)~~
   * ~~[UXP@commit#6bb68deb2a1de8e2a54ffb6cfefa2d6eebb883ef](https://github.com/MoonchildProductions/UXP/commit/6bb68deb2a1de8e2a54ffb6cfefa2d6eebb883ef)~~
-* [moebius#119](https://github.com/MoonchildProductions/moebius/pull/119) ((Windows) Security - Certificate Stores - NSSCertDBTrustDomain allows end-entities)
-* [moebius#121](https://github.com/MoonchildProductions/moebius/pull/121) (JS - DOM - Selection API - `getSelection()`)
-* [moebius#123](https://github.com/MoonchildProductions/moebius/pull/123) (JS - DOM - Events - support for createEvent(`FocusEvent`))
+* ~~[moebius#119](https://github.com/MoonchildProductions/moebius/pull/119) ((Windows) Security - Certificate Stores - NSSCertDBTrustDomain allows end-entities)~~
+  * ~~[UXP#235](https://github.com/MoonchildProductions/UXP/pull/235)~~
+* ~~[moebius#121](https://github.com/MoonchildProductions/moebius/pull/121) (JS - DOM - Selection API - `getSelection()`)~~
+  * ~~[UXP#237](https://github.com/MoonchildProductions/UXP/pull/237)~~
+* ~~[moebius#123](https://github.com/MoonchildProductions/moebius/pull/123) (JS - DOM - Events - support for createEvent(`FocusEvent`))~~
+  * ~~[UXP#236](https://github.com/MoonchildProductions/UXP/pull/236)~~
 * ~~[moebius#132](https://github.com/MoonchildProductions/moebius/pull/132) (URL parser - don't allow empty host name)~~
   * ~~[UXP#174](https://github.com/MoonchildProductions/UXP/pull/174)~~
 * ~~[moebius#133](https://github.com/MoonchildProductions/moebius/pull/133) (URL parser - stop preserving empty passwords)~~
@@ -401,16 +407,22 @@
 * [moebius#161](https://github.com/MoonchildProductions/moebius/pull/161) (DOM - the Performance Resource Timing - 2/2)
 * ~~[moebius#169](https://github.com/MoonchildProductions/moebius/pull/169) (CSP 3 - support for `worker-src`)~~
   * ~~[UXP@commit#c3039dadd95f5487e84311a9719604fa901aacd7](https://github.com/MoonchildProductions/UXP/commit/c3039dadd95f5487e84311a9719604fa901aacd7)~~
-* [moebius#187](https://github.com/MoonchildProductions/moebius/pull/187) (DOM - `nsIContentPolicy` - context (document))
+* ~~[moebius#187](https://github.com/MoonchildProductions/moebius/pull/187) (DOM - `nsIContentPolicy` - context (document))~~
+  * ~~[UXP#231](https://github.com/MoonchildProductions/UXP/pull/231)~~
 * ~~[moebius#191](https://github.com/MoonchildProductions/moebius/pull/191) (HTML - table - editor (contenteditable))~~
   * ~~[UXP#173](https://github.com/MoonchildProductions/UXP/pull/173)~~
-* [moebius#195](https://github.com/MoonchildProductions/moebius/pull/195) (DOM - PointerEvent)
+* ~~[moebius#195](https://github.com/MoonchildProductions/moebius/pull/195) (DOM - PointerEvent)~~
+  * ~~[UXP#238](https://github.com/MoonchildProductions/UXP/pull/238)~~
 * ~~[moebius#211](https://github.com/MoonchildProductions/moebius/pull/211) (HTTP - two (and more) extensions together - http resume - crashes)~~
   * ~~[UXP@commit#83c4b04a70d2319d4c292e7aa0c8872e7c1cd7fa](https://github.com/MoonchildProductions/UXP/commit/83c4b04a70d2319d4c292e7aa0c8872e7c1cd7fa)~~
-* [moebius#223](https://github.com/MoonchildProductions/moebius/pull/223) (DOM - consider blocking top level window data: URIs - 1/5)
-* [moebius#224](https://github.com/MoonchildProductions/moebius/pull/224) (DOM - consider blocking top level window data: URIs - 2/5)
-* [moebius#226](https://github.com/MoonchildProductions/moebius/pull/226) (DOM - consider blocking top level window data: URIs - 3/5)
-* [moebius#230](https://github.com/MoonchildProductions/moebius/pull/230) (DOM - consider blocking top level window data: URIs - 4/5)
+* ~~[moebius#223](https://github.com/MoonchildProductions/moebius/pull/223) (DOM - consider blocking top level window data: URIs - 1/5)~~
+  * ~~[UXP#231](https://github.com/MoonchildProductions/UXP/pull/231)~~
+* ~~[moebius#224](https://github.com/MoonchildProductions/moebius/pull/224) (DOM - consider blocking top level window data: URIs - 2/5)~~
+  * ~~[UXP#231](https://github.com/MoonchildProductions/UXP/pull/231)~~
+* ~~[moebius#226](https://github.com/MoonchildProductions/moebius/pull/226) (DOM - consider blocking top level window data: URIs - 3/5)~~
+  * ~~[UXP#231](https://github.com/MoonchildProductions/UXP/pull/231)~~
+* ~~[moebius#230](https://github.com/MoonchildProductions/moebius/pull/230) (DOM - consider blocking top level window data: URIs - 4/5)~~
+  * ~~[UXP#231](https://github.com/MoonchildProductions/UXP/pull/231)~~
 * [moebius#231](https://github.com/MoonchildProductions/moebius/pull/231) (DOM - consider blocking top level window data: URIs - 5/5)
 * ~~[moebius#243](https://github.com/MoonchildProductions/moebius/pull/243) (XPCOM - `exportFunction()` - wrong `.length` attribute)~~
   * ~~[UXP#168](https://github.com/MoonchildProductions/UXP/pull/168)~~
@@ -1142,7 +1154,80 @@ console.log('"' + str + '"'); // '  foo'
 
 ---
 
-## 6) Old UXP-task
+## 6) Pale Moon (frontend vs backend)
+
+### 6) - 1) Files are not uploaded when drag and drop (to the browser area) is used:
+```
+Error: TypeError: aKeyword.toLowerCase is not a function
+Source File: resource://gre/modules/PlacesUtils.jsm
+Line: 1234
+```
+
+---
+
+__Throws a warning:__
+```
+Error: DEPRECATION WARNING: getURLAndPostDataForKeyword() is deprecated,
+please use PlacesUtils.keywords.fetch() instead
+```
+
+and
+
+__Files are not uploaded when drag and drop (to the browser area) is used:__
+```
+Error: TypeError: aKeyword.toLowerCase is not a function
+Source File: resource://gre/modules/PlacesUtils.jsm
+Line: 1234
+```
+
+---
+
+__A test branch e.g.:__
+[tree@pm_url_1](https://github.com/janekptacijarabaci/UXP/tree/pm_url_1)
+
+__Implemented:__
+[Bug 846635](https://hg.mozilla.org/mozilla-central/rev/19845a51b863) Use asynchronous getCharsetForURI in getShortcutOrURI
+[Bug 989984](https://hg.mozilla.org/mozilla-central/rev/336c25e3063e) getShortcutOrURIAndPostData should have a synchronous callback behavior
+[Bug 1100291](https://hg.mozilla.org/mozilla-central/rev/5727e5db4bb1) Make getShortcutOrURIAndPostData() async by calling the passed callback off a zero timeout
+[Bug 1100294](https://hg.mozilla.org/mozilla-central/rev/5541383f6c41) Turn getShortcutOrURIAndPostData() into a task that uses the new keywords API
+[Bug 92737](https://bugzilla.mozilla.org/show_bug.cgi?id=92737) DnD of multiple shortcuts from desktop only opens one
+
+`Verification needed` - It was tested very briefly...
+
+---
+
+### 6 - 2) The `Identity box` is not clickable:
+
+![box](https://user-images.githubusercontent.com/2373486/38770315-a29f7c1c-4000-11e8-8cd4-c7cef585e47c.png)
+
+(#241)
+
+### 6) - 3)
+
+```
+Warning: ‘nsIOService::NewChannel()’ deprecated,
+please use ‘nsIOService::NewChannel2()’  browser.xml:153:14
+
+Warning: ‘nsIAboutModule->newChannel(aURI)’ deprecated,
+please use ‘nsIAboutModule->newChannel(aURI, aLoadInfo)’  browser.xml:153:14
+```
+
+[Bug 1113431](https://bugzilla.mozilla.org/show_bug.cgi?id=1113431)
+
+#### 6) - 4) Pale Moon - resetting
+
+(#212) (https://github.com/MoonchildProductions/UXP/pull/212#issuecomment-383033020)
+- No manual migration from Places
+- No migration from other browsers
+- No the cmd: `-migration`
+
+#### 6) - 5) Permission Manager
+Visited pages (without special permissions) - permissions does not work and throws an error:
+```
+TypeError: aSite.host is undefined  aboutPermissions.js:932:5
+```
+
+## 7) Old UXP-task
 * ~~[Pale-Moon#335](https://github.com/MoonchildProductions/Pale-Moon/pull/335) (Download API)~~
   * ~~Currently is implemented~~
 * [Pale-Moon#583](https://github.com/MoonchildProductions/Pale-Moon/pull/583) (Plugin placeholder image/text)
