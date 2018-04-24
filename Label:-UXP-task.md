@@ -1188,11 +1188,11 @@ __A test branch e.g.:__
 [tree@pm_url_1](https://github.com/janekptacijarabaci/UXP/tree/pm_url_1)
 
 __Implemented:__
-[Bug 846635](https://hg.mozilla.org/mozilla-central/rev/19845a51b863) Use asynchronous getCharsetForURI in getShortcutOrURI
-[Bug 989984](https://hg.mozilla.org/mozilla-central/rev/336c25e3063e) getShortcutOrURIAndPostData should have a synchronous callback behavior
-[Bug 1100291](https://hg.mozilla.org/mozilla-central/rev/5727e5db4bb1) Make getShortcutOrURIAndPostData() async by calling the passed callback off a zero timeout
-[Bug 1100294](https://hg.mozilla.org/mozilla-central/rev/5541383f6c41) Turn getShortcutOrURIAndPostData() into a task that uses the new keywords API
-[Bug 92737](https://bugzilla.mozilla.org/show_bug.cgi?id=92737) DnD of multiple shortcuts from desktop only opens one
+- [Bug 846635](https://hg.mozilla.org/mozilla-central/rev/19845a51b863) Use asynchronous getCharsetForURI in getShortcutOrURI
+- [Bug 989984](https://hg.mozilla.org/mozilla-central/rev/336c25e3063e) getShortcutOrURIAndPostData should have a synchronous callback behavior
+- [Bug 1100291](https://hg.mozilla.org/mozilla-central/rev/5727e5db4bb1) Make getShortcutOrURIAndPostData() async by calling the passed callback off a zero timeout
+- [Bug 1100294](https://hg.mozilla.org/mozilla-central/rev/5541383f6c41) Turn getShortcutOrURIAndPostData() into a task that uses the new keywords API
+- [Bug 92737](https://bugzilla.mozilla.org/show_bug.cgi?id=92737) DnD of multiple shortcuts from desktop only opens one
 
 `Verification needed` - It was tested very briefly...
 
@@ -1218,7 +1218,7 @@ please use ‘nsIAboutModule->newChannel(aURI, aLoadInfo)’  browser.xml:153:14
 
 #### 6) - 4) Pale Moon - resetting
 
-([UXP#212](https://github.com/MoonchildProductions/UXP/pull/212)) [UXP#212#issuecomment-383033020]((https://github.com/MoonchildProductions/UXP/pull/212#issuecomment-383033020))
+([UXP#212](https://github.com/MoonchildProductions/UXP/pull/212)) ([UXP#212#issuecomment-383033020](https://github.com/MoonchildProductions/UXP/pull/212#issuecomment-383033020))
 - No manual migration from Places
 - No migration from other browsers
 - No the cmd: `-migration`
@@ -1244,8 +1244,10 @@ TypeError: aSite.host is undefined  aboutPermissions.js:932:5
   * ~~[UXP@commit#3458dde44f5693ef2c1c2ff8b056fc1f4022701d](https://github.com/MoonchildProductions/UXP/commit/3458dde44f5693ef2c1c2ff8b056fc1f4022701d)~~
 * ~~[Pale-Moon#903](https://github.com/MoonchildProductions/Pale-Moon/pull/903) (Customizable toolbars)~~
   * ~~[UXP#195](https://github.com/MoonchildProductions/UXP/pull/195)~~
+  * ~~[UXP#244](https://github.com/MoonchildProductions/UXP/pull/244)~~
 * ~~[Pale-Moon#975](https://github.com/MoonchildProductions/Pale-Moon/pull/975) (Customizable toolbars)~~
   * ~~[UXP#195](https://github.com/MoonchildProductions/UXP/pull/195)~~
+  * ~~[UXP#244](https://github.com/MoonchildProductions/UXP/pull/244)~~
 * [Pale-Moon#1049](https://github.com/MoonchildProductions/Pale-Moon/pull/1049) (`about:permissions`; ForgetAboutSite)
 * ~~[Pale-Moon#1069](https://github.com/MoonchildProductions/Pale-Moon/pull/1069) (`about:addons` - category icon)~~
   * ~~[UXP@commit#deea787c2efbb9c89caec8d9efc023ffafe75613](https://github.com/MoonchildProductions/UXP/commit/deea787c2efbb9c89caec8d9efc023ffafe75613)~~
