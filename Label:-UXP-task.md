@@ -367,6 +367,8 @@
   * ~~[moebius#72](https://github.com/MoonchildProductions/moebius/pull/72) (tests: Marionette's DateTimeValue)~~
   * ~~[moebius#110](https://github.com/MoonchildProductions/moebius/pull/110) (HTML - input - datetime - Datepicker shows incorrect month)~~
   * ~~[UXP#162](https://github.com/MoonchildProductions/UXP/issues/162)~~
+  * \+ [Bug 1341029](https://bugzilla.mozilla.org/show_bug.cgi?id=1341029)
+    * [datetimepopup.xml](https://hg.mozilla.org/mozilla-central/diff/6055065a2ed5/toolkit/content/widgets/datetimepopup.xml) First day in week is `Monday`/`Sunday`?
 * ~~[moebius#97](https://github.com/MoonchildProductions/moebius/pull/97) (JS - Object - TypeError mentioning file and property name)~~
   * ~~[UXP@commit#c43c8f17629f2dde26f91d69f241fa7bd2165dab](https://github.com/MoonchildProductions/UXP/commit/c43c8f17629f2dde26f91d69f241fa7bd2165dab)~~
 * ~~[moebius#99](https://github.com/MoonchildProductions/moebius/pull/99) (CSP 2 - ignore `(x-)frame-options` if CSP with frame-ancestors directive exists)~~
