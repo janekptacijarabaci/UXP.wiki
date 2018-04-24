@@ -1253,7 +1253,8 @@ TypeError: aSite.host is undefined  aboutPermissions.js:932:5
 * ~~[Pale-Moon#975](https://github.com/MoonchildProductions/Pale-Moon/pull/975) (Customizable toolbars)~~
   * ~~[UXP#195](https://github.com/MoonchildProductions/UXP/pull/195)~~
   * ~~[UXP#244](https://github.com/MoonchildProductions/UXP/pull/244)~~
-* [Pale-Moon#1049](https://github.com/MoonchildProductions/Pale-Moon/pull/1049) (`about:permissions`; ForgetAboutSite)
+* ~~[Pale-Moon#1049](https://github.com/MoonchildProductions/Pale-Moon/pull/1049) (`about:permissions`; ForgetAboutSite)~~
+  * ~~[UXP#258](https://github.com/MoonchildProductions/UXP/pull/258)~~
 * ~~[Pale-Moon#1069](https://github.com/MoonchildProductions/Pale-Moon/pull/1069) (`about:addons` - category icon)~~
   * ~~[UXP@commit#deea787c2efbb9c89caec8d9efc023ffafe75613](https://github.com/MoonchildProductions/UXP/commit/deea787c2efbb9c89caec8d9efc023ffafe75613)~~
 * ~~[Pale-Moon#1071](https://github.com/MoonchildProductions/Pale-Moon/pull/1071) (Plugins - CSS)~~
