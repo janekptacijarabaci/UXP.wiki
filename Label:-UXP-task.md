@@ -1202,7 +1202,7 @@ __Implemented:__
 
 ![box](https://user-images.githubusercontent.com/2373486/38770315-a29f7c1c-4000-11e8-8cd4-c7cef585e47c.png)
 
-(#241)
+([UXP#241](https://github.com/MoonchildProductions/UXP/pull/241))
 
 ### 6) - 3)
 
@@ -1218,7 +1218,7 @@ please use ‘nsIAboutModule->newChannel(aURI, aLoadInfo)’  browser.xml:153:14
 
 #### 6) - 4) Pale Moon - resetting
 
-(#212) (https://github.com/MoonchildProductions/UXP/pull/212#issuecomment-383033020)
+([UXP#212](https://github.com/MoonchildProductions/UXP/pull/212)) [UXP#212#issuecomment-383033020]((https://github.com/MoonchildProductions/UXP/pull/212#issuecomment-383033020))
 - No manual migration from Places
 - No migration from other browsers
 - No the cmd: `-migration`
