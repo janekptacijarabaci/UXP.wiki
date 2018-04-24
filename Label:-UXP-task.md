@@ -114,9 +114,10 @@
     * ~~[UXP@commit#afb673f1b21279c0b2dbe79cd8d738b029e6f376](https://github.com/MoonchildProductions/UXP/commit/afb673f1b21279c0b2dbe79cd8d738b029e6f376)~~
 
 ## 2) Application/Toolkit, DevTools
-* [UXP@tree#ForgetAboutSite_1](https://github.com/janekptacijarabaci/UXP/tree/ForgetAboutSite_1)
-  * [moebius#30](https://github.com/MoonchildProductions/moebius/pull/30) (Application/Toolkit: ForgetAboutSite; + fix: tests)
-  * [moebius#37](https://github.com/MoonchildProductions/moebius/pull/37) (Application/Toolkit: ForgetAboutSite; + fix: `ReferenceError: httpsURI is not defined`)
+* ~~[UXP@tree#ForgetAboutSite_1](https://github.com/janekptacijarabaci/UXP/tree/ForgetAboutSite_1)~~
+  * ~~[moebius#30](https://github.com/MoonchildProductions/moebius/pull/30) (Application/Toolkit: ForgetAboutSite; + fix: tests)~~
+  * ~~[moebius#37](https://github.com/MoonchildProductions/moebius/pull/37) (Application/Toolkit: ForgetAboutSite; + fix: `ReferenceError: httpsURI is not defined`)~~
+  * ~~[UXP#258](https://github.com/MoonchildProductions/UXP/pull/258)~~
 * ~~[moebius#40](https://github.com/MoonchildProductions/moebius/pull/40) (Application/Toolkit: Build - the updater)~~
   * ~~[Pale-Moon@commit#61ce72d7ad1702a784960680e1f4bff16db53a04](https://github.com/MoonchildProductions/Pale-Moon/commit/61ce72d7ad1702a784960680e1f4bff16db53a04)~~
     * ~~[UXP@commit#0f99df52d5309158c7b916581c5a79496b1844db](https://github.com/MoonchildProductions/UXP/commit/0f99df52d5309158c7b916581c5a79496b1844db)~~
@@ -208,8 +209,9 @@
       * Does not work
         * passwords
     * Currently not implemented: Pale Moon
-* [moebius#209](https://github.com/MoonchildProductions/moebius/pull/209) (typo: Throws an error - `CloudSync` is not defined)
-  * [moebius@commit#7ff17a254ae8ebc0e05132670fb695ed9ab71c2e](https://github.com/MoonchildProductions/moebius/commit/7ff17a254ae8ebc0e05132670fb695ed9ab71c2e#diff-93a073116f214df77e256ba47aec2f3eL173)
+* ~~[moebius#209](https://github.com/MoonchildProductions/moebius/pull/209) (typo: Throws an error - `CloudSync` is not defined)~~
+  * ~~[moebius@commit#7ff17a254ae8ebc0e05132670fb695ed9ab71c2e](https://github.com/MoonchildProductions/moebius/commit/7ff17a254ae8ebc0e05132670fb695ed9ab71c2e#diff-93a073116f214df77e256ba47aec2f3eL173)~~
+  * ~~[UXP#259](https://github.com/MoonchildProductions/UXP/pull/259)~~
 * [moebius#228](https://github.com/MoonchildProductions/moebius/pull/228) (Application/Toolkit: [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227) - above - Installer bustage)
 * ~~[moebius#250](https://github.com/MoonchildProductions/moebius/pull/250) (DevTools: The cmd line - `-jsdebugger` - fix typo)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
@@ -1234,7 +1236,8 @@ TypeError: aSite.host is undefined  aboutPermissions.js:932:5
 ## 7) Old UXP-task
 * ~~[Pale-Moon#335](https://github.com/MoonchildProductions/Pale-Moon/pull/335) (Download API)~~
   * ~~Currently is implemented~~
-* [Pale-Moon#583](https://github.com/MoonchildProductions/Pale-Moon/pull/583) (Plugin placeholder image/text)
+* ~~[Pale-Moon#583](https://github.com/MoonchildProductions/Pale-Moon/pull/583) (Plugin placeholder image/text)~~
+  * ~~[UXP#260](https://github.com/MoonchildProductions/UXP/pull/260)~~
 * [Pale-Moon#588](https://github.com/MoonchildProductions/Pale-Moon/pull/588) (Print preview)
 * ~~[Pale-Moon#599](https://github.com/MoonchildProductions/Pale-Moon/pull/599) (Downloads - Implemented selection internet zone information on downloaded files - follow up)~~
   * ~~[UXP#215](https://github.com/MoonchildProductions/UXP/pull/215)~~
@@ -1253,7 +1256,8 @@ TypeError: aSite.host is undefined  aboutPermissions.js:932:5
 * [Pale-Moon#1049](https://github.com/MoonchildProductions/Pale-Moon/pull/1049) (`about:permissions`; ForgetAboutSite)
 * ~~[Pale-Moon#1069](https://github.com/MoonchildProductions/Pale-Moon/pull/1069) (`about:addons` - category icon)~~
   * ~~[UXP@commit#deea787c2efbb9c89caec8d9efc023ffafe75613](https://github.com/MoonchildProductions/UXP/commit/deea787c2efbb9c89caec8d9efc023ffafe75613)~~
-* [Pale-Moon#1071](https://github.com/MoonchildProductions/Pale-Moon/pull/1071) (Plugins - CSS)
+* ~~[Pale-Moon#1071](https://github.com/MoonchildProductions/Pale-Moon/pull/1071) (Plugins - CSS)~~
+  * ~~[UXP#260](https://github.com/MoonchildProductions/UXP/pull/260)~~
 * ~~[Pale-Moon#1164](https://github.com/MoonchildProductions/Pale-Moon/pull/1164) (JS - `SourceMap` header)~~
   * ~~[moebius@commit#f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e](https://github.com/MoonchildProductions/moebius/commit/f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e)~~
   * ~~[UXP@commit#d795f4c2c2dfee7d6c1f86116e3213c8cd7c109f](https://github.com/MoonchildProductions/UXP/commit/d795f4c2c2dfee7d6c1f86116e3213c8cd7c109f)~~
