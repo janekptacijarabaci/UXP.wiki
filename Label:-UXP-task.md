@@ -400,7 +400,8 @@
   * ~~[UXP#174](https://github.com/MoonchildProductions/UXP/pull/174)~~
 * ~~[moebius#137](https://github.com/MoonchildProductions/moebius/pull/137) (URL parser - stop preserving empty passwords - follow up)~~
   * ~~[UXP#175](https://github.com/MoonchildProductions/UXP/pull/175)~~
-* [moebius#138](https://github.com/MoonchildProductions/moebius/pull/138) (DOM - elements - optimize operations on root of deeply-nested frame tree)
+* ~~[moebius#138](https://github.com/MoonchildProductions/moebius/pull/138) (DOM - elements - optimize operations on root of deeply-nested frame tree)~~
+  * ~~[UXP#262](https://github.com/MoonchildProductions/UXP/pull/262)~~
 * ~~[moebius#140](https://github.com/MoonchildProductions/moebius/pull/140) (Fetch - headers should sort and combine)~~
   * ~~[UXP#167](https://github.com/MoonchildProductions/UXP/pull/167)~~
 * [moebius#146](https://github.com/MoonchildProductions/moebius/pull/146) (Build - `--enable-debug` - some warnings)
