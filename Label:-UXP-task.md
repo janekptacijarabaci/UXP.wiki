@@ -1211,6 +1211,7 @@ __Implemented:__
 
 ### 6) - 3)
 
+e.g. after opening a private window throws a warnings:
 ```
 Warning: ‘nsIOService::NewChannel()’ deprecated,
 please use ‘nsIOService::NewChannel2()’  browser.xml:153:14
