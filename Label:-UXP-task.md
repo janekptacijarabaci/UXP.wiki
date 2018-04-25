@@ -1218,6 +1218,7 @@ __Implemented:__
   - [x] The command `downloadsCmd_retry`
   - [x] Pausing a download fails when done after a retry
 - [x] The entire `application/palemoon/components/downloads/content/downloads.js` file
+  - [x] Pasting an invalid URL breaks the Downloads View in the Library
   - [x] The command `cmd_copy`
   - [x] The command `cmd_paste`
   - [x] The command `downloadsCmd_retry`
