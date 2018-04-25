@@ -1198,9 +1198,10 @@ __Implemented:__
 - [Bug 92737](https://bugzilla.mozilla.org/show_bug.cgi?id=92737) DnD of multiple shortcuts from desktop only opens one
 - [Bug 1243445](https://bugzilla.mozilla.org/show_bug.cgi?id=1243445) Pasting an invalid URL breaks the Downloads View in the Library
 - [Bug 945707](https://bugzilla.mozilla.org/show_bug.cgi?id=945707) Pausing a download fails when done after a retry
+
 - [ ] The entire `application/palemoon/base/content/browser.js`
   - [x] Drag & Drop file(s) to the main window
-  - [x] Drag & Drop file(s) to the home button
+  - [x] Drag & Drop file(s) and a link to the home button
   - [ ] etc.
 - [ ] ~~The entire `application/palemoon/base/content/openLocation.js` file~~
   - ~~Will not be tested (OSX)~~
@@ -1208,7 +1209,7 @@ __Implemented:__
   - [x] Drag & Drop file(s) to the main window
   - [ ] etc.
 - [ ] The entire `application/palemoon/base/content/urlbarBindings.xml` file
-  - [x] Drag & Drop file(s) (only one is used) to the url bar
+  - [x] Drag & Drop file(s) (only one is used) and a link to the url bar
   - [ ] etc.
 - [x] The entire `application/palemoon/components/downloads/content/allDownloadsViewOverlay.js` file
   - [x] Drag & Drop link(s) to the Library window
