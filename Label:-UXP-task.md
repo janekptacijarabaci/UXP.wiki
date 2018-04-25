@@ -1202,7 +1202,7 @@ __Implemented:__
   - [x] Drag & Drop file(s) to the main window
   - [x] Drag & Drop file(s) to the home button
   - [ ] etc.
-- ~~[ ] The entire `application/palemoon/base/content/openLocation.js` file~~
+- [ ] ~~The entire `application/palemoon/base/content/openLocation.js` file~~
   - ~~Will not be tested (OSX)~~
 - [ ] The entire `application/palemoon/base/content/tabbrowser.xml`
   - [x] Drag & Drop file(s) to the main window
