@@ -1233,6 +1233,17 @@ Visited pages (without special permissions) - permissions does not work and thro
 ```
 TypeError: aSite.host is undefined  aboutPermissions.js:932:5
 ```
+- [Bug 1173523](https://bugzilla.mozilla.org/show_bug.cgi?id=1173523) + depends on:
+  - https://hg.mozilla.org/mozilla-central/rev/253472f66911
+  - https://hg.mozilla.org/mozilla-central/rev/8d6abd7dccd4
+  - https://hg.mozilla.org/mozilla-central/rev/64a004bb6207
+  - https://hg.mozilla.org/mozilla-central/rev/88daaf531d7c
+  - https://hg.mozilla.org/mozilla-central/rev/8e34a3d0c309
+  - https://hg.mozilla.org/mozilla-central/rev/c980a7040d69
+  - https://hg.mozilla.org/mozilla-central/rev/2c75751cea07
+  - https://hg.mozilla.org/mozilla-central/rev/c5669c73fabd
+  - https://hg.mozilla.org/mozilla-central/rev/d0b65ea82348
+  - https://hg.mozilla.org/mozilla-central/rev/acc54d397653
 
 ## 7) Old UXP-task
 * ~~[Pale-Moon#335](https://github.com/MoonchildProductions/Pale-Moon/pull/335) (Download API)~~
