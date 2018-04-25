@@ -1234,7 +1234,7 @@ Visited pages (without special permissions) - permissions does not work and thro
 ```
 TypeError: aSite.host is undefined  aboutPermissions.js:932:5
 ```
-- [Bug 1173523](https://bugzilla.mozilla.org/show_bug.cgi?id=1165263) + depends on:
+- [Bug 1165263](https://bugzilla.mozilla.org/show_bug.cgi?id=1165263) + depends on:
   - https://hg.mozilla.org/mozilla-central/rev/d716c5d113d8
 - [Bug 1173523](https://bugzilla.mozilla.org/show_bug.cgi?id=1173523) + depends on:
   - https://hg.mozilla.org/mozilla-central/rev/253472f66911
