@@ -1196,6 +1196,35 @@ __Implemented:__
 - [Bug 1100291](https://hg.mozilla.org/mozilla-central/rev/5727e5db4bb1) Make getShortcutOrURIAndPostData() async by calling the passed callback off a zero timeout
 - [Bug 1100294](https://hg.mozilla.org/mozilla-central/rev/5541383f6c41) Turn getShortcutOrURIAndPostData() into a task that uses the new keywords API
 - [Bug 92737](https://bugzilla.mozilla.org/show_bug.cgi?id=92737) DnD of multiple shortcuts from desktop only opens one
+- [Bug 1243445](https://bugzilla.mozilla.org/show_bug.cgi?id=1243445) Pasting an invalid URL breaks the Downloads View in the Library
+- [Bug 945707](https://bugzilla.mozilla.org/show_bug.cgi?id=945707) Pausing a download fails when done after a retry
+- [ ] The entire `application/palemoon/base/content/browser.js`
+  - [x] Drag & Drop file(s) to the main window
+  - [x] Drag & Drop file(s) to the home button
+  - [ ] etc.
+- ~~[ ] The entire `application/palemoon/base/content/openLocation.js` file~~
+  - ~~Will not be tested (OSX)~~
+- [ ] The entire `application/palemoon/base/content/tabbrowser.xml`
+  - [x] Drag & Drop file(s) to the main window
+  - [ ] etc.
+- [ ] The entire `application/palemoon/base/content/urlbarBindings.xml` file
+  - [x] Drag & Drop file(s) (only one is used) to the url bar
+  - [ ] etc.
+- [x] The entire `application/palemoon/components/downloads/content/allDownloadsViewOverlay.js` file
+  - [x] Drag & Drop link(s) to the Library window
+  - [x] Pasting an invalid URL breaks the Downloads View in the Library
+  - [x] The command `cmd_copy`
+  - [x] The command `cmd_paste`
+  - [x] The command `downloadsCmd_retry`
+  - [x] Pausing a download fails when done after a retry
+- [x] The entire `application/palemoon/components/downloads/content/downloads.js` file
+  - [x] The command `cmd_copy`
+  - [x] The command `cmd_paste`
+  - [x] The command `downloadsCmd_retry`
+- [x] The entire `application/palemoon/components/downloads/content/indicator.js` file
+  - [x] Drag & Drop link(s) to the Download button
+- [x] The entire `application/palemoon/locales/en-US/chrome/browser/browser.properties` file
+  - [x] Drag & Drop file(s) or a link to the home button
 
 `Verification needed` - It was tested very briefly...
 
