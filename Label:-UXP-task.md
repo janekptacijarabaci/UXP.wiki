@@ -1236,9 +1236,7 @@ __Implemented:__
 
 ![box](https://user-images.githubusercontent.com/2373486/38770315-a29f7c1c-4000-11e8-8cd4-c7cef585e47c.png)
 
-![_undefined](https://user-images.githubusercontent.com/2373486/39203307-df15a1f4-47e3-11e8-9a30-c69aa2ddde28.png)
-
-([UXP#241](https://github.com/MoonchildProductions/UXP/pull/241))
+[UXP#241](https://github.com/MoonchildProductions/UXP/pull/241)
 
 ### 6) - 3)
 
@@ -1255,7 +1253,8 @@ please use ‘nsIAboutModule->newChannel(aURI, aLoadInfo)’  browser.xml:153:14
 
 #### 6) - 4) Pale Moon - resetting
 
-([UXP#212](https://github.com/MoonchildProductions/UXP/pull/212)) ([UXP#212#issuecomment-383033020](https://github.com/MoonchildProductions/UXP/pull/212#issuecomment-383033020))
+[UXP#212](https://github.com/MoonchildProductions/UXP/pull/212)
+[UXP#212#issuecomment-383033020](https://github.com/MoonchildProductions/UXP/pull/212#issuecomment-383033020)
 - No manual migration from Places
 - No migration from other browsers
 - No the cmd: `-migration`
@@ -1265,6 +1264,14 @@ Visited pages (without special permissions) - permissions does not work and thro
 ```
 TypeError: aSite.host is undefined  aboutPermissions.js:932:5
 ```
+
+\+ an example:
+http://www.wickham43.net/flashvideo.php:
+
+shows `undefined` instead of `[URL]`:
+
+![_undefined](https://user-images.githubusercontent.com/2373486/39203307-df15a1f4-47e3-11e8-9a30-c69aa2ddde28.png)
+
 - [Bug 1165263](https://bugzilla.mozilla.org/show_bug.cgi?id=1165263) + depends on:
   - https://hg.mozilla.org/mozilla-central/rev/d716c5d113d8
 - [Bug 1173523](https://bugzilla.mozilla.org/show_bug.cgi?id=1173523) + depends on:
@@ -1278,6 +1285,14 @@ TypeError: aSite.host is undefined  aboutPermissions.js:932:5
   - https://hg.mozilla.org/mozilla-central/rev/c5669c73fabd
   - https://hg.mozilla.org/mozilla-central/rev/d0b65ea82348
   - https://hg.mozilla.org/mozilla-central/rev/acc54d397653
+
+__A test branch:__
+[tree@pm_permissions_1](https://github.com/janekptacijarabaci/UXP/tree/pm_permissions_1)
+
+## 6) FullScreen - FullScreen - this feature does not work properly 
+
+[UXP#270](https://github.com/MoonchildProductions/UXP/issues/270)
+
 ## 7) Old UXP-task
 * ~~[Pale-Moon#335](https://github.com/MoonchildProductions/Pale-Moon/pull/335) (Download API)~~
   * ~~Currently is implemented~~
