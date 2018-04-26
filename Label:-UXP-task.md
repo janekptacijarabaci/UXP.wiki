@@ -1253,7 +1253,7 @@ please use ‘nsIAboutModule->newChannel(aURI, aLoadInfo)’  browser.xml:153:14
 
 #### 6) - 4) Pale Moon - resetting
 
-[UXP#212](https://github.com/MoonchildProductions/UXP/pull/212)
+[UXP#212](https://github.com/MoonchildProductions/UXP/pull/212), 
 [UXP#212#issuecomment-383033020](https://github.com/MoonchildProductions/UXP/pull/212#issuecomment-383033020)
 - No manual migration from Places
 - No migration from other browsers
@@ -1289,7 +1289,7 @@ shows `undefined` instead of `[URL]`:
 __A test branch:__
 [tree@pm_permissions_1](https://github.com/janekptacijarabaci/UXP/tree/pm_permissions_1)
 
-## 6) FullScreen - FullScreen - this feature does not work properly 
+### 6) - 6) FullScreen - FullScreen - this feature does not work properly 
 
 [UXP#270](https://github.com/MoonchildProductions/UXP/issues/270)
 
