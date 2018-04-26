@@ -1289,7 +1289,7 @@ shows `undefined` instead of `[URL]`:
 __A test branch:__
 [tree@pm_permissions_1](https://github.com/janekptacijarabaci/UXP/tree/pm_permissions_1)
 
-### 6) - 6) FullScreen - FullScreen - this feature does not work properly 
+### 6) - 6) FullScreen - this feature does not work properly 
 
 [UXP#270](https://github.com/MoonchildProductions/UXP/issues/270)
 
