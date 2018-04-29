@@ -1172,7 +1172,7 @@ console.log('"' + str + '"'); // '  foo'
 - No migration from other browsers
 - No the cmd: `-migration`
 
-### 6) - 2) FullScreen - this feature does not work properly 
+#### 6) - 2) FullScreen - this feature does not work properly 
 
 [UXP#270](https://github.com/MoonchildProductions/UXP/issues/270)
 
