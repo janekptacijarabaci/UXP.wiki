@@ -405,11 +405,14 @@
 * ~~[moebius#140](https://github.com/MoonchildProductions/moebius/pull/140) (Fetch - headers should sort and combine)~~
   * ~~[UXP#167](https://github.com/MoonchildProductions/UXP/pull/167)~~
 * [moebius#146](https://github.com/MoonchildProductions/moebius/pull/146) (Build - `--enable-debug` - some warnings)
-* [moebius#157](https://github.com/MoonchildProductions/moebius/pull/157) (DOM - the Performance Observer)
-* [moebius#158](https://github.com/MoonchildProductions/moebius/pull/158) (DOM - the Performance Resource Timing - 1/2)
+* ~~[moebius#157](https://github.com/MoonchildProductions/moebius/pull/157) (DOM - the Performance Observer)~~
+  * ~~[UXP#292](https://github.com/MoonchildProductions/UXP/pull/292)~~
+* ~~[moebius#158](https://github.com/MoonchildProductions/moebius/pull/158) (DOM - the Performance Resource Timing - 1/2)~~
+  * ~~[UXP#293](https://github.com/MoonchildProductions/UXP/pull/293)~~
 * ~~[moebius#159](https://github.com/MoonchildProductions/moebius/pull/159) (CSP - support for `frame-ancestors` in `Content-Security-Policy-Report-Only`)~~
   * ~~[UXP#169](https://github.com/MoonchildProductions/UXP/pull/169)~~
-* [moebius#161](https://github.com/MoonchildProductions/moebius/pull/161) (DOM - the Performance Resource Timing - 2/2)
+* ~~[moebius#161](https://github.com/MoonchildProductions/moebius/pull/161) (DOM - the Performance Resource Timing - 2/2)~~
+  * ~~[UXP#294](https://github.com/MoonchildProductions/UXP/pull/294)~~
 * ~~[moebius#169](https://github.com/MoonchildProductions/moebius/pull/169) (CSP 3 - support for `worker-src`)~~
   * ~~[UXP@commit#c3039dadd95f5487e84311a9719604fa901aacd7](https://github.com/MoonchildProductions/UXP/commit/c3039dadd95f5487e84311a9719604fa901aacd7)~~
 * ~~[moebius#187](https://github.com/MoonchildProductions/moebius/pull/187) (DOM - `nsIContentPolicy` - context (document))~~
@@ -1161,97 +1164,7 @@ console.log('"' + str + '"'); // '  foo'
 
 ## 6) Pale Moon (frontend vs backend)
 
-### 6) - 1) Files are not uploaded when drag and drop (to the browser area) is used:
-```
-Error: TypeError: aKeyword.toLowerCase is not a function
-Source File: resource://gre/modules/PlacesUtils.jsm
-Line: 1234
-```
-
----
-
-__Throws a warning:__
-```
-Error: DEPRECATION WARNING: getURLAndPostDataForKeyword() is deprecated,
-please use PlacesUtils.keywords.fetch() instead
-```
-
-and
-
-__Files are not uploaded when drag and drop (to the browser area) is used:__
-```
-Error: TypeError: aKeyword.toLowerCase is not a function
-Source File: resource://gre/modules/PlacesUtils.jsm
-Line: 1234
-```
-
----
-
-__A test branch e.g.:__
-[tree@pm_url_1](https://github.com/janekptacijarabaci/UXP/tree/pm_url_1)
-
-__Implemented:__
-- [Bug 846635](https://hg.mozilla.org/mozilla-central/rev/19845a51b863) Use asynchronous getCharsetForURI in getShortcutOrURI
-- [Bug 989984](https://hg.mozilla.org/mozilla-central/rev/336c25e3063e) getShortcutOrURIAndPostData should have a synchronous callback behavior
-- [Bug 1100291](https://hg.mozilla.org/mozilla-central/rev/5727e5db4bb1) Make getShortcutOrURIAndPostData() async by calling the passed callback off a zero timeout
-- [Bug 1100294](https://hg.mozilla.org/mozilla-central/rev/5541383f6c41) Turn getShortcutOrURIAndPostData() into a task that uses the new keywords API
-- [Bug 92737](https://bugzilla.mozilla.org/show_bug.cgi?id=92737) DnD of multiple shortcuts from desktop only opens one
-- [Bug 1243445](https://bugzilla.mozilla.org/show_bug.cgi?id=1243445) Pasting an invalid URL breaks the Downloads View in the Library
-- [Bug 945707](https://bugzilla.mozilla.org/show_bug.cgi?id=945707) Pausing a download fails when done after a retry
-
-- [ ] The entire `application/palemoon/base/content/browser.js`
-  - [x] Drag & Drop file(s) to the main window
-  - [x] Drag & Drop file(s) and a link to the home button
-  - [ ] etc.
-- [ ] ~~The entire `application/palemoon/base/content/openLocation.js` file~~
-  - ~~Will not be tested (OSX)~~
-- [ ] The entire `application/palemoon/base/content/tabbrowser.xml`
-  - [x] Drag & Drop file(s) to the main window
-  - [ ] etc.
-- [ ] The entire `application/palemoon/base/content/urlbarBindings.xml` file
-  - [x] Drag & Drop file(s) (only one is used) and a link to the url bar
-  - [ ] etc.
-- [x] The entire `application/palemoon/components/downloads/content/allDownloadsViewOverlay.js` file
-  - [x] Drag & Drop link(s) to the Library window
-  - [x] Pasting an invalid URL breaks the Downloads View in the Library
-  - [x] The command `cmd_copy`
-  - [x] The command `cmd_paste`
-  - [x] The command `downloadsCmd_retry`
-  - [x] Pausing a download fails when done after a retry
-- [x] The entire `application/palemoon/components/downloads/content/downloads.js` file
-  - [x] Pasting an invalid URL breaks the Downloads View in the Library
-  - [x] The command `cmd_copy`
-  - [x] The command `cmd_paste`
-  - [x] The command `downloadsCmd_retry`
-- [x] The entire `application/palemoon/components/downloads/content/indicator.js` file
-  - [x] Drag & Drop link(s) to the Download button
-- [x] The entire `application/palemoon/locales/en-US/chrome/browser/browser.properties` file
-  - [x] Drag & Drop file(s) or a link to the home button
-
-`Verification needed` - It was tested very briefly...
-
----
-
-### 6 - 2) The `Identity box` is not clickable:
-
-![box](https://user-images.githubusercontent.com/2373486/38770315-a29f7c1c-4000-11e8-8cd4-c7cef585e47c.png)
-
-[UXP#241](https://github.com/MoonchildProductions/UXP/pull/241)
-
-### 6) - 3)
-
-e.g. after opening a private window throws a warnings:
-```
-Warning: ‘nsIOService::NewChannel()’ deprecated,
-please use ‘nsIOService::NewChannel2()’  browser.xml:153:14
-
-Warning: ‘nsIAboutModule->newChannel(aURI)’ deprecated,
-please use ‘nsIAboutModule->newChannel(aURI, aLoadInfo)’  browser.xml:153:14
-```
-
-[Bug 1113431](https://bugzilla.mozilla.org/show_bug.cgi?id=1113431)
-
-#### 6) - 4) Pale Moon - resetting
+#### 6) - 1) Pale Moon - resetting
 
 [UXP#212](https://github.com/MoonchildProductions/UXP/pull/212), 
 [UXP#212#issuecomment-383033020](https://github.com/MoonchildProductions/UXP/pull/212#issuecomment-383033020)
@@ -1259,37 +1172,7 @@ please use ‘nsIAboutModule->newChannel(aURI, aLoadInfo)’  browser.xml:153:14
 - No migration from other browsers
 - No the cmd: `-migration`
 
-#### 6) - 5) Permission Manager
-Visited pages (without special permissions) - permissions does not work and throws an error:
-```
-TypeError: aSite.host is undefined  aboutPermissions.js:932:5
-```
-
-\+ an example:
-http://www.wickham43.net/flashvideo.php:
-
-shows `undefined` instead of `[URL]`:
-
-![_undefined](https://user-images.githubusercontent.com/2373486/39203307-df15a1f4-47e3-11e8-9a30-c69aa2ddde28.png)
-
-- [Bug 1165263](https://bugzilla.mozilla.org/show_bug.cgi?id=1165263) + depends on:
-  - https://hg.mozilla.org/mozilla-central/rev/d716c5d113d8
-- [Bug 1173523](https://bugzilla.mozilla.org/show_bug.cgi?id=1173523) + depends on:
-  - https://hg.mozilla.org/mozilla-central/rev/253472f66911
-  - https://hg.mozilla.org/mozilla-central/rev/8d6abd7dccd4
-  - https://hg.mozilla.org/mozilla-central/rev/64a004bb6207
-  - https://hg.mozilla.org/mozilla-central/rev/88daaf531d7c
-  - https://hg.mozilla.org/mozilla-central/rev/8e34a3d0c309
-  - https://hg.mozilla.org/mozilla-central/rev/c980a7040d69
-  - https://hg.mozilla.org/mozilla-central/rev/2c75751cea07
-  - https://hg.mozilla.org/mozilla-central/rev/c5669c73fabd
-  - https://hg.mozilla.org/mozilla-central/rev/d0b65ea82348
-  - https://hg.mozilla.org/mozilla-central/rev/acc54d397653
-
-__A test branch:__
-[tree@pm_permissions_1](https://github.com/janekptacijarabaci/UXP/tree/pm_permissions_1)
-
-### 6) - 6) FullScreen - this feature does not work properly 
+### 6) - 2) FullScreen - this feature does not work properly 
 
 [UXP#270](https://github.com/MoonchildProductions/UXP/issues/270)
 
@@ -1323,4 +1206,5 @@ __A test branch:__
   * ~~[moebius@commit#f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e](https://github.com/MoonchildProductions/moebius/commit/f4ea3af0c881dd9242d1c21dd2e83b9c8b0b6b0e)~~
   * ~~[UXP@commit#d795f4c2c2dfee7d6c1f86116e3213c8cd7c109f](https://github.com/MoonchildProductions/UXP/commit/d795f4c2c2dfee7d6c1f86116e3213c8cd7c109f)~~
 * [Pale-Moon#1278](https://github.com/MoonchildProductions/Pale-Moon/pull/1278) (Installer - style clean up)
-* [Pale-Moon#1351](https://github.com/MoonchildProductions/Pale-Moon/pull/1351) (Urlbar - switch to tab (`alt`, `shift`))
+* ~~[Pale-Moon#1351](https://github.com/MoonchildProductions/Pale-Moon/pull/1351) (Urlbar - switch to tab (`alt`, `shift`))~~
+  * ~~Currently is implemented~~
