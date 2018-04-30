@@ -5,9 +5,10 @@
   * ~~[UXP@commit#b884cfd05e35ba96f26a864408d9cd67b913a13b](https://github.com/MoonchildProductions/UXP/commit/b884cfd05e35ba96f26a864408d9cd67b913a13b)~~
 * [UXP@tree#_native_52ESR_instanceof_negations_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_instanceof_negations_1)
   * [Pale-Moon#1173](https://github.com/MoonchildProductions/Pale-Moon/pull/1173) (Application/Toolkit: Unsafe `instanceof` negations)
-* [UXP@tree#_native_52ESR_events_auxclick_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_events_auxclick_1)
-  * [Pale-Moon#1175](https://github.com/MoonchildProductions/Pale-Moon/pull/1175) (Core: UI Events - support for `auxclick`)
-    * [Bug 1304044](https://bugzilla.mozilla.org/show_bug.cgi?id=1304044)
+* ~~[UXP@tree#_native_52ESR_events_auxclick_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_events_auxclick_1)~~
+  * ~~[Pale-Moon#1175](https://github.com/MoonchildProductions/Pale-Moon/pull/1175) (Core: UI Events - support for `auxclick`)~~
+    * ~~[Bug 1304044](https://bugzilla.mozilla.org/show_bug.cgi?id=1304044)~~
+    * ~~[UXP#295](https://github.com/MoonchildProductions/UXP/pull/295)~~
 * ~~[UXP@tree#_native_52ESR_xulWidgets_menulist_editable_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_xulWidgets_menulist_editable_1)~~
   * ~~[Pale-Moon#1203](https://github.com/MoonchildProductions/Pale-Moon/pull/1203) (Application/Toolkit: Places - livemarks - `menulist.xml`)~~
     * ~~[Bug 1142224](https://bugzilla.mozilla.org/show_bug.cgi?id=1142224)~~
@@ -328,13 +329,14 @@
   * ~~[UXP@commit#ea44e60b7ed5f674b6de65fad669ac43a45438cc](https://github.com/MoonchildProductions/UXP/commit/ea44e60b7ed5f674b6de65fad669ac43a45438cc)~~
   * ~~[UXP#commitcomment-28047433](https://github.com/MoonchildProductions/UXP/commit/6be9e507077bfdd2b8c82c203cf70f010ecce086#commitcomment-28047433)~~
     * ~~[UXP#147](https://github.com/MoonchildProductions/UXP/pull/147)~~
-* [UXP@tree#js_dom_animationcancel_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_animationcancel_1) (JS - DOM - support for `animationcancel` event)
-  * [moebius#89](https://github.com/MoonchildProductions/moebius/pull/89)
-  * \+ [Bug 1202333](https://bugzilla.mozilla.org/show_bug.cgi?id=1202333)
-  * \+ [Bug 1264125](https://bugzilla.mozilla.org/show_bug.cgi?id=1264125)
-  * Currently not implemented: [UXP#55](https://github.com/MoonchildProductions/UXP/issues/55)
-* [UXP@tree#css_text-justify_1](https://github.com/janekptacijarabaci/UXP/tree/css_text-justify_1) (CSS - support for `text-justify` property)
-  * [moebius#90](https://github.com/MoonchildProductions/moebius/pull/90)
+* ~~[UXP@tree#js_dom_animationcancel_1](https://github.com/janekptacijarabaci/UXP/tree/js_dom_animationcancel_1) (JS - DOM - support for `animationcancel` event)~~
+  * ~~[moebius#89](https://github.com/MoonchildProductions/moebius/pull/89)~~
+  * ~~\+ [Bug 1202333](https://bugzilla.mozilla.org/show_bug.cgi?id=1202333)~~
+  * ~~\+ [Bug 1264125](https://bugzilla.mozilla.org/show_bug.cgi?id=1264125)~~
+  * ~~[UXP#296](https://github.com/MoonchildProductions/UXP/pull/296)~~
+* ~~[UXP@tree#css_text-justify_1](https://github.com/janekptacijarabaci/UXP/tree/css_text-justify_1) (CSS - support for `text-justify` property)~~
+  * ~~[moebius#90](https://github.com/MoonchildProductions/moebius/pull/90)~~
+  * ~~[UXP#297](https://github.com/MoonchildProductions/UXP/pull/297)~~
 * ~~[UXP@tree#html_input_datetime_1](https://github.com/janekptacijarabaci/UXP/tree/html_input_datetime_1) (HTML - input - support for `datetime`)~~
   * ~~[moebius#92](https://github.com/MoonchildProductions/moebius/pull/92)~~
   * ~~[Bug 1317600](https://bugzilla.mozilla.org/show_bug.cgi?id=1317600)~~
