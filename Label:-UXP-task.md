@@ -369,8 +369,9 @@
   * ~~[moebius#72](https://github.com/MoonchildProductions/moebius/pull/72) (tests: Marionette's DateTimeValue)~~
   * ~~[moebius#110](https://github.com/MoonchildProductions/moebius/pull/110) (HTML - input - datetime - Datepicker shows incorrect month)~~
   * ~~[UXP#162](https://github.com/MoonchildProductions/UXP/issues/162)~~
-  * \+ [Bug 1341029](https://bugzilla.mozilla.org/show_bug.cgi?id=1341029)
-    * [datetimepopup.xml](https://hg.mozilla.org/mozilla-central/diff/6055065a2ed5/toolkit/content/widgets/datetimepopup.xml) First day in week is `Monday`/`Sunday`?
+  * ~~\+ [Bug 1341029](https://bugzilla.mozilla.org/show_bug.cgi?id=1341029)~~
+    * ~~[datetimepopup.xml](https://hg.mozilla.org/mozilla-central/diff/6055065a2ed5/toolkit/content/widgets/datetimepopup.xml) First day in week is `Monday`/`Sunday`?~~
+    * ~~[UXP#301](https://github.com/MoonchildProductions/UXP/pull/301)~~
 * ~~[moebius#97](https://github.com/MoonchildProductions/moebius/pull/97) (JS - Object - TypeError mentioning file and property name)~~
   * ~~[UXP@commit#c43c8f17629f2dde26f91d69f241fa7bd2165dab](https://github.com/MoonchildProductions/UXP/commit/c43c8f17629f2dde26f91d69f241fa7bd2165dab)~~
 * ~~[moebius#99](https://github.com/MoonchildProductions/moebius/pull/99) (CSP 2 - ignore `(x-)frame-options` if CSP with frame-ancestors directive exists)~~
@@ -1154,8 +1155,8 @@ console.log('"' + str + '"'); // '  foo'
 
 * `[drive]:\[path]\toolkit\mozapps\webextensions\content/extensions.js: WARNING: no preprocessor directives found`
   * [UXP#161](https://github.com/MoonchildProductions/UXP/pull/161)
-* `[drive]:\[path]\application\palemoon\base\content/autocomplete.css: WARNING: no preprocessor directives found`
 * `[drive]:\[path]\application\palemoon\base\content/autocomplete.xml: WARNING: no preprocessor directives found`
+  * [UXP#300#issuecomment-385325335](https://github.com/MoonchildProductions/UXP/pull/300#issuecomment-385325335)
 * `warning: interface 'nsISelectionPrivate' is scriptable but derives from non-scriptable 'nsISelection', ../../../dist/idl/nsISelectionPrivate.idl`
   * [Bug 1216885](https://bugzilla.mozilla.org/show_bug.cgi?id=1216885)
   * [Bug 338865](https://bugzilla.mozilla.org/show_bug.cgi?id=338865)
