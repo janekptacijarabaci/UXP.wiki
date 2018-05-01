@@ -418,6 +418,7 @@
   * ~~[UXP@commit#c3039dadd95f5487e84311a9719604fa901aacd7](https://github.com/MoonchildProductions/UXP/commit/c3039dadd95f5487e84311a9719604fa901aacd7)~~
 * ~~[moebius#187](https://github.com/MoonchildProductions/moebius/pull/187) (DOM - `nsIContentPolicy` - context (document))~~
   * ~~[UXP#231](https://github.com/MoonchildProductions/UXP/pull/231)~~
+  * ~~[UXP#311](https://github.com/MoonchildProductions/UXP/pull/311)~~
 * ~~[moebius#191](https://github.com/MoonchildProductions/moebius/pull/191) (HTML - table - editor (contenteditable))~~
   * ~~[UXP#173](https://github.com/MoonchildProductions/UXP/pull/173)~~
 * ~~[moebius#195](https://github.com/MoonchildProductions/moebius/pull/195) (DOM - PointerEvent)~~
@@ -426,12 +427,16 @@
   * ~~[UXP@commit#83c4b04a70d2319d4c292e7aa0c8872e7c1cd7fa](https://github.com/MoonchildProductions/UXP/commit/83c4b04a70d2319d4c292e7aa0c8872e7c1cd7fa)~~
 * ~~[moebius#223](https://github.com/MoonchildProductions/moebius/pull/223) (DOM - consider blocking top level window data: URIs - 1/5)~~
   * ~~[UXP#231](https://github.com/MoonchildProductions/UXP/pull/231)~~
+  * ~~[UXP#311](https://github.com/MoonchildProductions/UXP/pull/311)~~
 * ~~[moebius#224](https://github.com/MoonchildProductions/moebius/pull/224) (DOM - consider blocking top level window data: URIs - 2/5)~~
   * ~~[UXP#231](https://github.com/MoonchildProductions/UXP/pull/231)~~
+  * ~~[UXP#311](https://github.com/MoonchildProductions/UXP/pull/311)~~
 * ~~[moebius#226](https://github.com/MoonchildProductions/moebius/pull/226) (DOM - consider blocking top level window data: URIs - 3/5)~~
   * ~~[UXP#231](https://github.com/MoonchildProductions/UXP/pull/231)~~
+  * ~~[UXP#311](https://github.com/MoonchildProductions/UXP/pull/311)~~
 * ~~[moebius#230](https://github.com/MoonchildProductions/moebius/pull/230) (DOM - consider blocking top level window data: URIs - 4/5)~~
   * ~~[UXP#231](https://github.com/MoonchildProductions/UXP/pull/231)~~
+  * ~~[UXP#311](https://github.com/MoonchildProductions/UXP/pull/311)~~
 * [moebius#231](https://github.com/MoonchildProductions/moebius/pull/231) (DOM - consider blocking top level window data: URIs - 5/5)
 * ~~[moebius#243](https://github.com/MoonchildProductions/moebius/pull/243) (XPCOM - `exportFunction()` - wrong `.length` attribute)~~
   * ~~[UXP#168](https://github.com/MoonchildProductions/UXP/pull/168)~~
@@ -1157,9 +1162,10 @@ console.log('"' + str + '"'); // '  foo'
   * [UXP#161](https://github.com/MoonchildProductions/UXP/pull/161)
 * `[drive]:\[path]\application\palemoon\base\content/autocomplete.xml: WARNING: no preprocessor directives found`
   * [UXP#300#issuecomment-385325335](https://github.com/MoonchildProductions/UXP/pull/300#issuecomment-385325335)
-* `warning: interface 'nsISelectionPrivate' is scriptable but derives from non-scriptable 'nsISelection', ../../../dist/idl/nsISelectionPrivate.idl`
-  * [Bug 1216885](https://bugzilla.mozilla.org/show_bug.cgi?id=1216885)
-  * [Bug 338865](https://bugzilla.mozilla.org/show_bug.cgi?id=338865)
+* ~~`warning: interface 'nsISelectionPrivate' is scriptable but derives from non-scriptable 'nsISelection', ../../../dist/idl/nsISelectionPrivate.idl`~~
+  * ~~[Bug 1216885](https://bugzilla.mozilla.org/show_bug.cgi?id=1216885)~~
+  * ~~[Bug 338865](https://bugzilla.mozilla.org/show_bug.cgi?id=338865)~~
+  * ~~[UXP#309](https://github.com/MoonchildProductions/UXP/pull/309)~~
 
 ---
 
