@@ -84,7 +84,7 @@
 
 * [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227)
 * [appname.bmp](http://xref.palemoon.org/uxp-trunk/find?string=appname.bmp)
-
+  * [UXP#314](https://github.com/MoonchildProductions/UXP/pull/314)
 * __\+__
 
 * [UXP@tree#bustage_installer_1](https://github.com/janekptacijarabaci/UXP/tree/bustage_installer_1)
