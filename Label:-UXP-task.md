@@ -1183,6 +1183,9 @@ console.log('"' + str + '"'); // '  foo'
 
 [UXP#270](https://github.com/MoonchildProductions/UXP/issues/270)
 
+#### 6) - 3) Places - Bookmarks
+- "Keyword" reset (to an empty value) does not work
+
 ## 7) Old UXP-task
 * ~~[Pale-Moon#335](https://github.com/MoonchildProductions/Pale-Moon/pull/335) (Download API)~~
   * ~~Currently is implemented~~
