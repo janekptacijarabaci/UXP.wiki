@@ -86,30 +86,30 @@
 
 ---
 
-https://github.com/MoonchildProductions/UXP/pull/314
+- https://github.com/MoonchildProductions/UXP/pull/314
 
-https://github.com/MoonchildProductions/UXP/pull/314#issuecomment-385717916
+- https://github.com/MoonchildProductions/UXP/pull/314#issuecomment-385717916
 
 ---
 
 Tags:
-https://github.com/MoonchildProductions/moebius/issues/227
-https://github.com/MoonchildProductions/moebius/pull/241
-https://github.com/MoonchildProductions/moebius/issues/228
+- https://github.com/MoonchildProductions/moebius/issues/227
+- https://github.com/MoonchildProductions/moebius/pull/241
+- https://github.com/MoonchildProductions/moebius/issues/228
 
-`Basilisk` and `Pale Moon` - where it has not yet been done:
+- `Basilisk` and `Pale Moon` - where it has not yet been done:
 
-`firefox.js`
-`firefox-branding.js`
-`firefox-l10n.js`
-`firefox.ico`
-`firefox.icns`
+  - `firefox.js`
+  - `firefox-branding.js`
+  - `firefox-l10n.js`
+  - `firefox.ico`
+  - `firefox.icns`
 
 ---
 
 __I suggest to change this files:__
-http://xref.palemoon.org/uxp-trunk/source/browser/branding/unofficial/appname.bmp
-http://xref.palemoon.org/uxp-trunk/source/browser/branding/official/appname.bmp
+- http://xref.palemoon.org/uxp-trunk/source/browser/branding/unofficial/appname.bmp
+- http://xref.palemoon.org/uxp-trunk/source/browser/branding/official/appname.bmp
 
 __Also:__
 
@@ -119,9 +119,9 @@ __Also:__
 
 ---
 
-I've created the new build (x32, Windows) - `Basilisk` / `Pale Moon UXP` - and tested.
+- I've created the new build (x32, Windows) - `Basilisk` / `Pale Moon UXP` - and tested.
 
-Mac OS: __not tested__
+- Mac OS: __not tested__
 
 ---
 
