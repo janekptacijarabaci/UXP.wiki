@@ -83,6 +83,9 @@
 ## 1) Installer bustage (Basilisk, then Pale Moon)
 
 * [UXP@tree#_testBranch_firefox_name](https://github.com/janekptacijarabaci/UXP/tree/_testBranch_firefox_name)
+  * [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227)
+  * [moebius#228](https://github.com/MoonchildProductions/moebius/issues/228)
+  * [UXP#314](https://github.com/MoonchildProductions/UXP/pull/314)
 
 * __\+__
 
@@ -207,7 +210,9 @@
 * ~~[moebius#209](https://github.com/MoonchildProductions/moebius/pull/209) (typo: Throws an error - `CloudSync` is not defined)~~
   * ~~[moebius@commit#7ff17a254ae8ebc0e05132670fb695ed9ab71c2e](https://github.com/MoonchildProductions/moebius/commit/7ff17a254ae8ebc0e05132670fb695ed9ab71c2e#diff-93a073116f214df77e256ba47aec2f3eL173)~~
   * ~~[UXP#259](https://github.com/MoonchildProductions/UXP/pull/259)~~
-* [moebius#228](https://github.com/MoonchildProductions/moebius/pull/228) (Application/Toolkit: [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227) - above - Installer bustage)
+* ~~[moebius#228](https://github.com/MoonchildProductions/moebius/pull/228) (Application/Toolkit: [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227) - above - Installer bustage)~~
+  * ~~[UXP@tree#_testBranch_firefox_name](https://github.com/janekptacijarabaci/UXP/tree/_testBranch_firefox_name)~~
+    * ~~[UXP#314](https://github.com/MoonchildProductions/UXP/pull/314)~~
 * ~~[moebius#250](https://github.com/MoonchildProductions/moebius/pull/250) (DevTools: The cmd line - `-jsdebugger` - fix typo)~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#255](https://github.com/MoonchildProductions/moebius/pull/255) (Application/Toolkit: Style clean up)~~
