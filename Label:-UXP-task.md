@@ -83,9 +83,47 @@
 ## 1) Installer bustage (Basilisk, then Pale Moon)
 
 * [UXP@tree#_testBranch_firefox_name](https://github.com/janekptacijarabaci/UXP/tree/_testBranch_firefox_name)
-  * [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227)
-  * [moebius#228](https://github.com/MoonchildProductions/moebius/issues/228)
-  * [UXP#314](https://github.com/MoonchildProductions/UXP/pull/314)
+
+---
+
+https://github.com/MoonchildProductions/UXP/pull/314
+
+https://github.com/MoonchildProductions/UXP/pull/314#issuecomment-385717916
+
+---
+
+Tags:
+https://github.com/MoonchildProductions/moebius/issues/227
+https://github.com/MoonchildProductions/moebius/pull/241
+https://github.com/MoonchildProductions/moebius/issues/228
+
+`Basilisk` and `Pale Moon` - where it has not yet been done:
+
+`firefox.js`
+`firefox-branding.js`
+`firefox-l10n.js`
+`firefox.ico`
+`firefox.icns`
+
+---
+
+__I suggest to change this files:__
+http://xref.palemoon.org/uxp-trunk/source/browser/branding/unofficial/appname.bmp
+http://xref.palemoon.org/uxp-trunk/source/browser/branding/official/appname.bmp
+
+__Also:__
+
+* Are `Software\Mozilla\` and `Software\\Mozilla\\` correct?
+  * [xref#"Software\\Mozilla\\"](http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5CMozilla%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk)
+  * [xref#"Software\\\\Mozilla\\\\"](http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5C%5C%5CMozilla%5C%5C%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk)
+
+---
+
+I've created the new build (x32, Windows) - `Basilisk` / `Pale Moon UXP` - and tested.
+
+Mac OS: __not tested__
+
+---
 
 * __\+__
 
