@@ -82,15 +82,11 @@
 
 ## 1) Installer bustage (Basilisk, then Pale Moon)
 
-* [moebius#227](https://github.com/MoonchildProductions/moebius/issues/227)
-* [appname.bmp](http://xref.palemoon.org/uxp-trunk/find?string=appname.bmp)
-  * [UXP#314](https://github.com/MoonchildProductions/UXP/pull/314)
+* [UXP@tree#_testBranch_firefox_name](https://github.com/janekptacijarabaci/UXP/tree/_testBranch_firefox_name)
+
 * __\+__
 
-* [UXP@tree#bustage_installer_1](https://github.com/janekptacijarabaci/UXP/tree/bustage_installer_1)
-  * Are `Software\Mozilla\` and `Software\\Mozilla\\` correct?
-    * [xref#"Software\\Mozilla\\"](http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5CMozilla%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk)
-    * [xref#"Software\\\\Mozilla\\\\"](http://xref.palemoon.org/uxp-trunk/search?string=Software%5C%5C%5C%5CMozilla%5C%5C%5C%5C&filter=%5E%5B%5E%5C0%5D*%24&tree=uxp-trunk)
+* ~~[UXP@tree#bustage_installer_1](https://github.com/janekptacijarabaci/UXP/tree/bustage_installer_1)~~
   * ~~[UXP@commit#3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981](https://github.com/MoonchildProductions/UXP/commit/3bcc6548c41f96878c8d0e0c8efe8632fcce16ba#commitcomment-27489981)~~
     * ~~[UXP@commit#170b82c2e254d3aa9b4e5f31f26dc89283a472a6](https://github.com/MoonchildProductions/UXP/commit/170b82c2e254d3aa9b4e5f31f26dc89283a472a6#diff-096f7eaa9671b01708fe874bab3a25d8R15)~~
 
