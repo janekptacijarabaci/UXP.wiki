@@ -3,8 +3,9 @@
   * ~~[Pale-Moon#1055](https://github.com/MoonchildProductions/Pale-Moon/pull/1055) (Core: Security - TLS 1.3 - base - 1/2)~~
     * ~~[Bug 1340164](https://bugzilla.mozilla.org/show_bug.cgi?id=1340164)~~
   * ~~[UXP@commit#b884cfd05e35ba96f26a864408d9cd67b913a13b](https://github.com/MoonchildProductions/UXP/commit/b884cfd05e35ba96f26a864408d9cd67b913a13b)~~
-* [UXP@tree#_native_52ESR_instanceof_negations_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_instanceof_negations_1)
-  * [Pale-Moon#1173](https://github.com/MoonchildProductions/Pale-Moon/pull/1173) (Application/Toolkit: Unsafe `instanceof` negations)
+* ~~[UXP@tree#_native_52ESR_instanceof_negations_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_instanceof_negations_1)~~
+  * ~~[Pale-Moon#1173](https://github.com/MoonchildProductions/Pale-Moon/pull/1173) (Application/Toolkit: Unsafe `instanceof` negations)~~
+  * ~~[UXP#320](https://github.com/MoonchildProductions/UXP/pull/320)~~
 * ~~[UXP@tree#_native_52ESR_events_auxclick_1](https://github.com/janekptacijarabaci/UXP/tree/_native_52ESR_events_auxclick_1)~~
   * ~~[Pale-Moon#1175](https://github.com/MoonchildProductions/Pale-Moon/pull/1175) (Core: UI Events - support for `auxclick`)~~
     * ~~[Bug 1304044](https://bugzilla.mozilla.org/show_bug.cgi?id=1304044)~~
@@ -444,7 +445,8 @@ __Also:__
   * ~~[UXP#262](https://github.com/MoonchildProductions/UXP/pull/262)~~
 * ~~[moebius#140](https://github.com/MoonchildProductions/moebius/pull/140) (Fetch - headers should sort and combine)~~
   * ~~[UXP#167](https://github.com/MoonchildProductions/UXP/pull/167)~~
-* [moebius#146](https://github.com/MoonchildProductions/moebius/pull/146) (Build - `--enable-debug` - some warnings)
+* ~~[moebius#146](https://github.com/MoonchildProductions/moebius/pull/146) (Build - `--enable-debug` - some warnings)~~
+  * ~~[UXP#319](https://github.com/MoonchildProductions/UXP/pull/319)~~
 * ~~[moebius#157](https://github.com/MoonchildProductions/moebius/pull/157) (DOM - the Performance Observer)~~
   * ~~[UXP#292](https://github.com/MoonchildProductions/UXP/pull/292)~~
 * ~~[moebius#158](https://github.com/MoonchildProductions/moebius/pull/158) (DOM - the Performance Resource Timing - 1/2)~~
@@ -1221,9 +1223,6 @@ console.log('"' + str + '"'); // '  foo'
 #### 6) - 2) FullScreen - this feature does not work properly 
 
 [UXP#270](https://github.com/MoonchildProductions/UXP/issues/270)
-
-#### 6) - 3) Places - Bookmarks
-- `Keyword` reset (to an empty value) does not work
 
 ## 7) Old UXP-task
 * ~~[Pale-Moon#335](https://github.com/MoonchildProductions/Pale-Moon/pull/335) (Download API)~~
