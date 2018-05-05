@@ -232,6 +232,7 @@ __Also:__
   * ~~[UXP#213](https://github.com/MoonchildProductions/UXP/pull/213)~~
 * ~~[moebius#154](https://github.com/MoonchildProductions/moebius/pull/154) (Application/Toolkit: Notifications - user settings)~~
   * ~~[UXP#132](https://github.com/MoonchildProductions/UXP/pull/132)~~
+  * ~~[UXP#333](https://github.com/MoonchildProductions/UXP/pull/333)~~
 * ~~[moebius#162](https://github.com/MoonchildProductions/moebius/pull/162) (DevTools: Throws an error - `String contains an invalid character`))~~
   * ~~[UXP#34](https://github.com/MoonchildProductions/UXP/pull/34)~~
 * ~~[moebius#166](https://github.com/MoonchildProductions/moebius/pull/166) (DevTools: gcli commands - screenshot - the vertical mode)~~
