@@ -1196,6 +1196,64 @@ str = str.trimRight();
 console.log(str.length);      // 6
 console.log('"' + str + '"'); // '  foo'
 ```
+* [UXP@tree#svg_side_path_1](https://github.com/janekptacijarabaci/UXP/tree/svg_side_path_1) (SVG - support for `side` and `path` attributes for textPath [SVG2 - draft])
+  * [Bug 1446650](https://bugzilla.mozilla.org/show_bug.cgi?id=1446650)
+    * \+ [Bug 1448774 - Part 2](https://hg.mozilla.org/mozilla-central/rev/dd2e77e4957e)
+  * [Bug 1446617](https://bugzilla.mozilla.org/show_bug.cgi?id=1446617)
+```
+<!--
+  side="left"
+  side="right"
+-->
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- to hide the path, it is usually wrap into a <defs> element -->
+  <!-- <defs -->
+  <path id="MyPath1" fill="none" stroke="red"
+          d="M10,90 Q90,90 90,45 Q90,10 50,10 Q10,10 10,40 Q10,70 45,70 Q70,70 75,50" />
+  <!-- </defs> -->
+  <text>
+    <textPath href="#MyPath1" side="left">
+      The quick brown fox jumps over the lazy dog.
+    </textPath>
+  </text>
+</svg>
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- to hide the path, it is usually wrap into a <defs> element -->
+  <!-- <defs -->
+  <path id="MyPath2" fill="none" stroke="red"
+          d="M10,90 Q90,90 90,45 Q90,10 50,10 Q10,10 10,40 Q10,70 45,70 Q70,70 75,50" />
+  <!-- </defs> -->
+  <text>
+    <textPath href="#MyPath2" side="right">
+      The quick brown fox jumps over the lazy dog.
+    </textPath>
+  </text>
+</svg>
+```
+```
+<!--
+  path="..."
+-->
+<svg xmlns="http://www.w3.org/2000/svg">
+  <title>Testcase for path attribute on textPath</title>
+  <defs>
+    <path id="path" d="M 100 100 h 400"/>
+  </defs>
+  <text font-size="20">
+    <textPath path="M 100 100 h 400">Text on path with path attribute</textPath>
+  </text>
+  <text transform="translate(0,50)" font-size="20">
+    <textPath>Animate the path attribute into place
+      <set attributeName="path" to="M 100 100 h 400"/>
+    </textPath>
+  </text>
+  <text transform="translate(0,100)" font-size="20">
+    <textPath path="M 400 100 h 400" href="#path">Ensure path is preferred over href
+      <set attributeName="path" to=""/>
+    </textPath>
+  </text>
+</svg>
+```
 
 ---
 
