@@ -1205,6 +1205,8 @@ console.log('"' + str + '"'); // '  foo'
   * [UXP#161](https://github.com/MoonchildProductions/UXP/pull/161)
 * `[drive]:\[path]\application\palemoon\base\content/autocomplete.xml: WARNING: no preprocessor directives found`
   * [UXP#300#issuecomment-385325335](https://github.com/MoonchildProductions/UXP/pull/300#issuecomment-385325335)
+* `[drive]:\[path]\dom/inputmethod/Keyboard.jsm: WARNING: no preprocessor directives found`
+* `[drive]:\[path]\toolkit/identity/FirefoxAccounts.jsm: WARNING: no preprocessor directives found`
 * ~~`warning: interface 'nsISelectionPrivate' is scriptable but derives from non-scriptable 'nsISelection', ../../../dist/idl/nsISelectionPrivate.idl`~~
   * ~~[Bug 1216885](https://bugzilla.mozilla.org/show_bug.cgi?id=1216885)~~
   * ~~[Bug 338865](https://bugzilla.mozilla.org/show_bug.cgi?id=338865)~~
