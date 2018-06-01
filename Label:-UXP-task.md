@@ -1254,6 +1254,77 @@ console.log('"' + str + '"'); // '  foo'
   </text>
 </svg>
 ```
+* [UXP@tree#html_dialog_1](https://github.com/janekptacijarabaci/UXP/tree/html_dialog_1) (HTML - support for `<dialog>` element [HTML 5.1+])
+  * [Bug 1322938](https://bugzilla.mozilla.org/show_bug.cgi?id=1322938)
+    * \+ [Bug 1379728](https://bugzilla.mozilla.org/show_bug.cgi?id=1379728)
+    * \+ [depends on]
+```
+<!--
+dom.dialog_element.enabled = true
+
+https://mdn.github.io/dom-examples/htmldialogelement-basic/
++ see also:
+https://bug840640.bmoattachments.org/attachment.cgi?id=720266
+-->
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>HTMLDialogElement example</title>
+</head>
+<body>
+  <!-- Simple pop-up dialog box, containing a form -->
+  <dialog id="favDialog">
+    <form method="dialog">
+      <section>
+        <p><label for="favAnimal">Favorite animal:</label>
+        <select id="favAnimal" name="favAnimal">
+          <option></option>
+          <option>Brine shrimp</option>
+          <option>Red panda</option>
+          <option>Spider monkey</option>
+        </select></p>
+      </section>
+      <menu>
+        <button id="cancel" type="reset">Cancel</button>
+        <button type="submit">Confirm</button>
+      </menu>
+    </form>
+  </dialog>
+  <menu>
+    <button id="updateDetails">Update details</button>
+  </menu>
+  <script>
+    (function() {
+      var updateButton = document.getElementById('updateDetails');
+      var cancelButton = document.getElementById('cancel');
+      var dialog = document.getElementById('favDialog');
+      dialog.returnValue = 'favAnimal';
+
+      function openCheck(dialog) {
+        if(dialog.open) {
+          console.log('Dialog open');
+        } else {
+          console.log('Dialog closed');
+        }
+      }
+
+      // Update button opens a modal dialog
+      updateButton.addEventListener('click', function() {
+        dialog.showModal();
+        openCheck(dialog);
+      });
+
+      // Form cancel button closes the dialog box
+      cancelButton.addEventListener('click', function() {
+        dialog.close('animalNotChosen');
+        openCheck(dialog);
+      });
+
+    })();
+  </script>
+</body>
+</html>
+```
 
 ---
 
