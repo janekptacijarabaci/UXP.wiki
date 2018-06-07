@@ -761,7 +761,7 @@ str = str.trimRight();
 console.log(str.length);      // 6
 console.log('"' + str + '"'); // '  foo'
 ```
-* [UXP@tree#svg_side_path_1](https://github.com/janekptacijarabaci/UXP/tree/svg_side_path_1) (SVG - support for `side` and `path` attributes for textPath [SVG2 - draft])
+* [UXP@tree#svg_side_path_1](https://github.com/janekptacijarabaci/UXP/tree/svg_side_path_1) (SVG - support for `side` and `path` attributes for textPath [SVG2 (draft)])
   * [Bug 1446650](https://bugzilla.mozilla.org/show_bug.cgi?id=1446650)
     * \+ [Bug 1448774 - Part 2](https://hg.mozilla.org/mozilla-central/rev/dd2e77e4957e)
   * [Bug 1446617](https://bugzilla.mozilla.org/show_bug.cgi?id=1446617)
@@ -890,6 +890,9 @@ https://bug840640.bmoattachments.org/attachment.cgi?id=720266
 </body>
 </html>
 ```
+* [UXP@tree#css_column-gap_percent_1](https://github.com/janekptacijarabaci/UXP/tree/css_column-gap_percent_1) (CSS - support for `column-gap:<percentage>` in multicol layout [CSS3 Align (Draft)])
+  * [Bug 1398537](https://bugzilla.mozilla.org/show_bug.cgi?id=1398537)
+    * \+ [Bug 1266268](https://bugzilla.mozilla.org/show_bug.cgi?id=1266268) - partially for `nsRuleNode.cpp`
 
 ---
 
