@@ -913,6 +913,9 @@ https://bug840640.bmoattachments.org/attachment.cgi?id=720266
 
 [UXP#212](https://github.com/MoonchildProductions/UXP/pull/212), 
 [UXP#212#issuecomment-383033020](https://github.com/MoonchildProductions/UXP/pull/212#issuecomment-383033020)
+
+[UXP#413](https://github.com/MoonchildProductions/UXP/issues/413)
+
 - No manual migration from Places
 - No migration from other browsers
 - No the cmd: `-migration`
