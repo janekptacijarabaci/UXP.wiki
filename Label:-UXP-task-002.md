@@ -921,6 +921,7 @@ https://bug840640.bmoattachments.org/attachment.cgi?id=720266
 - No the cmd: `-migration`
 
 ## 7) Old UXP-task
-* [Pale-Moon#588](https://github.com/MoonchildProductions/Pale-Moon/pull/588) (Print preview)
+* ~~[Pale-Moon#588](https://github.com/MoonchildProductions/Pale-Moon/pull/588) (Print preview)~~
+  * ~~Currently is implemented~~
 * [Pale-Moon#669](https://github.com/MoonchildProductions/Pale-Moon/pull/669) (`about:licence`)
 * [Pale-Moon#1278](https://github.com/MoonchildProductions/Pale-Moon/pull/1278) (Installer - style clean up)
