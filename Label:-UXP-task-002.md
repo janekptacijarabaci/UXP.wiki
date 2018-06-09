@@ -917,10 +917,6 @@ https://bug840640.bmoattachments.org/attachment.cgi?id=720266
 - No migration from other browsers
 - No the cmd: `-migration`
 
-#### 6) - 2) FullScreen - this feature does not work properly 
-
-[UXP#270](https://github.com/MoonchildProductions/UXP/issues/270)
-
 ## 7) Old UXP-task
 * [Pale-Moon#588](https://github.com/MoonchildProductions/Pale-Moon/pull/588) (Print preview)
 * [Pale-Moon#669](https://github.com/MoonchildProductions/Pale-Moon/pull/669) (`about:licence`)
