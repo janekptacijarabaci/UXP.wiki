@@ -898,12 +898,13 @@ https://bug840640.bmoattachments.org/attachment.cgi?id=720266
 
 ## 5) Build warnings
 
-* `[drive]:/[path]/toolkit/mozapps/webextensions/content/extensions.js: WARNING: no preprocessor directives found`
-  * [UXP#161](https://github.com/MoonchildProductions/UXP/pull/161)
 * `[drive]:/[path]/application/palemoon/base/content/autocomplete.xml: WARNING: no preprocessor directives found`
   * [UXP#300#issuecomment-385325335](https://github.com/MoonchildProductions/UXP/pull/300#issuecomment-385325335)
 * `[drive]:/[path]/dom/inputmethod/Keyboard.jsm: WARNING: no preprocessor directives found`
+* `[drive]:/[path]/services/sync/modules/service.js: WARNING: no preprocessor directives found`
 * `[drive]:/[path]/toolkit/identity/FirefoxAccounts.jsm: WARNING: no preprocessor directives found`
+* `[drive]:/[path]/toolkit/mozapps/webextensions/content/extensions.js: WARNING: no preprocessor directives found`
+  * [UXP#161](https://github.com/MoonchildProductions/UXP/pull/161)
 
 ---
 
