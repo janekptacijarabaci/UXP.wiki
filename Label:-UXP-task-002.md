@@ -893,6 +893,13 @@ https://bug840640.bmoattachments.org/attachment.cgi?id=720266
 * [UXP@tree#css_column-gap_percent_1](https://github.com/janekptacijarabaci/UXP/tree/css_column-gap_percent_1) (CSS - support for `column-gap:<percentage>` in multicol layout [CSS3 Align (Draft)])
   * [Bug 1398537](https://bugzilla.mozilla.org/show_bug.cgi?id=1398537)
     * \+ [Bug 1266268](https://bugzilla.mozilla.org/show_bug.cgi?id=1266268) - partially for `nsRuleNode.cpp`
+* [UXP@tree#fetch_api_request_destination_1](https://github.com/janekptacijarabaci/UXP/tree/fetch_api_request_destination_1) (Fetch - API - support for `Request.destination` [Fetch - Live Standard])
+  * [Bug 1402892](https://bugzilla.mozilla.org/show_bug.cgi?id=1402892)
+```
+// https://fetch.spec.whatwg.org/#concept-request-destination
+
+// I have no example for the moment
+```
 
 ---
 
