@@ -54,7 +54,7 @@ __Also:__
 ## 3) WebExtensions
 
 ## 4) The core
-* [UXP@tree#js_template_literals_1](https://github.com/janekptacijarabaci/UXP/tree/js_template_literals_1) (JS - support for `Template Literals Revision / Lifting Template Literal Restriction` [ECMAScript 2018 (Draft)])
+* [UXP@tree#js_template_literals_1](https://github.com/janekptacijarabaci/UXP/tree/js_template_literals_1) (JS - support for `Template Literals Revision / Lifting Template Literal Restriction` [ECMAScript 2018])
   * [Bug 1317375](https://bugzilla.mozilla.org/show_bug.cgi?id=1317375)
     * \+ [Bug 1326454](https://bugzilla.mozilla.org/show_bug.cgi?id=1326454)
 ``` javascript
@@ -544,7 +544,7 @@ Expected results:
 [no error]
 */
 ```
-* [UXP@tree#js_promise_finally_1](https://github.com/janekptacijarabaci/UXP/tree/js_promise_finally_1) (JS - promise - support for finally method [ECMAScript 2018 (Draft)])
+* [UXP@tree#js_promise_finally_1](https://github.com/janekptacijarabaci/UXP/tree/js_promise_finally_1) (JS - promise - support for finally method [ECMAScript 2018])
   * [Bug 1019116](https://bugzilla.mozilla.org/show_bug.cgi?id=1019116)
     * \+ [Bug 1336705](https://bugzilla.mozilla.org/show_bug.cgi?id=1336705)
       * \+ [Bug 1323324](https://bugzilla.mozilla.org/show_bug.cgi?id=1323324)
