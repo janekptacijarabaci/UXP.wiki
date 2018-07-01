@@ -622,7 +622,7 @@ fetchAndDisplay({
   url: someUrl
 });
 ```
-* [UXP@tree#js_try_catch_binding_1](https://github.com/janekptacijarabaci/UXP/tree/js_try_catch_binding_1) (JS - support for optional catch binding [ECMAScript Next])
+* [UXP@tree#js_try_catch_binding_1](https://github.com/janekptacijarabaci/UXP/tree/js_try_catch_binding_1) (JS - support for optional catch binding [ECMAScript 2019 (Draft)])
   * [Bug 1380881](https://bugzilla.mozilla.org/show_bug.cgi?id=1380881)
 ``` javascript
 function assertEq(a, b) {
