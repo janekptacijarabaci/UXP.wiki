@@ -677,6 +677,9 @@ true == true: true
 ```
 * [UXP@tree#js_array_flat_flatMap_1](https://github.com/janekptacijarabaci/UXP/tree/js_array_flat_flatMap_1) (JS - support for `Array.prototype.flat` and `Array.prototype.flatMap` [ECMAScript Next])
   * [Bug 1421398](https://bugzilla.mozilla.org/show_bug.cgi?id=1421398)
+  * \+ [Bug 1465039](https://bugzilla.mozilla.org/show_bug.cgi?id=1465039)
+  * \+ [Bug 1443086](https://bugzilla.mozilla.org/show_bug.cgi?id=1443086)
+  * \+ [Bug 1435813](https://bugzilla.mozilla.org/show_bug.cgi?id=1435813)
 ``` javascript
 var arr1 = [1, 2, [3, 4]];
 console.log(arr1.flat());
