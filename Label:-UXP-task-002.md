@@ -903,7 +903,24 @@ https://bug840640.bmoattachments.org/attachment.cgi?id=720266
 
 // I have no example for the moment
 ```
+* [UXP@tree#js_Reflect_defineProperty_set_typed-array-indexes_out-of-bounds_1](https://github.com/janekptacijarabaci/UXP/tree/js_Reflect_defineProperty_set_typed-array-indexes_out-of-bounds_1) (JS - `Reflect.defineProperty` and `Reflect.set` needs to be able to return `false` in some cases [Standards Compliance])
+  * [Bug 1308735](https://bugzilla.mozilla.org/show_bug.cgi?id=1308735)
+    * \+ [Bug 1329321](https://bugzilla.mozilla.org/show_bug.cgi?id=1329321)
+``` javascript
+"use strict";
 
+var arr = new Uint8Array(0);
+
+// Actual results: true
+// Expected results: false
+console.log(Reflect.defineProperty(arr, -1, {value:2}));
+console.log(Reflect.defineProperty(arr, 1, {value:2}));
+console.log(Reflect.set(arr, -1, 2));
+console.log(Reflect.set(arr, 1, 2));
+
+// 2
+console.log(arr[1] = 2);
+```
 ---
 
 ## 5) Build warnings
