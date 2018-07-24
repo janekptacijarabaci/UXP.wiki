@@ -1,6 +1,7 @@
 ## 1) Installer bustage (Basilisk, then Pale Moon)
 
-* [UXP@tree#_testBranch_firefox_name](https://github.com/janekptacijarabaci/UXP/tree/_testBranch_firefox_name)
+* [UXP@tree#_testBranch_firefox_name_1_basilisk](https://github.com/janekptacijarabaci/UXP/tree/_testBranch_firefox_name_1_basilisk)
+* [UXP@tree#_testBranch_firefox_name_1_palemoon](https://github.com/janekptacijarabaci/UXP/tree/_testBranch_firefox_name_1_palemoon)
 
 ---
 
